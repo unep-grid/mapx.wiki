@@ -1,0 +1,27 @@
+
+
+### MapX list of url parameters
+
+* requestMembership
+
+```js
+/**
+* Display a modal dialog with a membership request form
+* @param {Boolean|String} <value> true|false or email. If email, the form will be pre-loaded with this email
+* @example `app.mapx.org?requestMembership=true`
+*/
+```
+
+
+
+*  showProjectsList
+
+```js
+/**
+* Display a modal dialog at the beginning of a session with filtered project
+*
+* @param {string} <group> One of ['any','member','publisher','admin']
+* @example `app.mapx.org?showProjectList=any`
+*/
+```
+
