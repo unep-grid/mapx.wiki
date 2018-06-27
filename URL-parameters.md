@@ -14,14 +14,26 @@
 
 
 
-*  showProjectsList
+*  showProjectsListByRole
 
 ```js
 /**
 * Display a modal dialog at the beginning of a session with filtered project
 *
 * @param {string} <group> One of ['any','member','publisher','admin']
-* @example `app.mapx.org?showProjectList=any`
+* @example `app.mapx.org?showProjectListByRole=any`
 */
 ```
+
+*  showProjectsListByTitle
+
+```js
+/**
+* Display a modal dialog at the beginning of a session with filtered project
+*
+* @param {string} <title> project title in english
+* @example `app.mapx.org?showProjectListByTitle=wcmc*`
+*/
+```
+
 
