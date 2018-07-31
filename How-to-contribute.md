@@ -2,6 +2,9 @@
 
 MapX can be translated very easily. To do so, you will have to [fork](https://help.github.com/articles/fork-a-repo/) this project, edit the JSON files in `/app/src/data/dict*.json`, and make a pull request. If the changes are well formated, they will be integrated to MapX. 
 
+## Walk through video
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/hFWvk_6wyYI/0.jpg)](http://www.youtube.com/watch?v=hFWvk_6wyYI "MapX fork it and translate it")
+
 ### Structure of dict files
 
 The dict_* JSON structure is quite simple:
