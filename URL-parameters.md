@@ -14,7 +14,7 @@
 
 
 
-*  showProjectsListByRole
+* showProjectsListByRole
 
 ```js
 /**
@@ -25,7 +25,7 @@
 */
 ```
 
-*  showProjectsListByTitle
+* showProjectsListByTitle
 
 ```js
 /**
@@ -36,7 +36,7 @@
 */
 ```
 
-*  collectionsSelectOperator
+* collectionsSelectOperator
 
 ```js
 /**
@@ -47,7 +47,7 @@
 */
 ```
 
-*  lockProject
+* lockProject
 
 ```js
 /**
@@ -58,7 +58,7 @@
 */
 ```
 
-*  noViews
+* noViews
 
 ```js
 /**
@@ -66,5 +66,16 @@
 * 
 * @param {Boolean|String} <value> true|false.  
 * @example `app.mapx.org?noViews=true*`
+*/
+```
+
+* storyAutoStart
+
+```js
+/**
+* Loads a specific storymap without the usual interface and directly plays it.
+* 
+* @param {Boolean|String} <value> true|false. It must be associated to the parameter "views", which should be equal to 1 only view of story map type.  
+* @example `app.mapx.org?views=XXX&storyAutoStart=true*`
 */
 ```
