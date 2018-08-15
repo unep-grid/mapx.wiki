@@ -36,4 +36,13 @@
 */
 ```
 
+*  collectionsSelectOperator
 
+```js
+/**
+* Define how the combination of collections in the url must be used in order to filter views in the panel. Use only when filtering according to more than one collection.
+*
+* @param {string} <value> ANY|ALL. "ANY" is the default value. MapX loads the views that are tagged with at least one of the collections stated in the url. The use of "ANY" is equivalent to not stating "collectionsSelectOperator" in the url. "ALL" forces the filter criteria to only load the views that are tagged with all the stated collections. 
+* @example `app.mapx.org?collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL*`
+*/
+```
