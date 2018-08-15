@@ -36,6 +36,17 @@
 */
 ```
 
+* collections
+
+```js
+/**
+* Filter the views in the panel according to the collections they are tagged with. If more than one collection is stated, the views tagged with at least one of them are loaded. It requires "project" parameter to be stated in the url.
+*
+* @param {string} <values> The name of one or more collection must be stated, separated by a comma.
+* @example `app.mapx.org?collections=unbiodiversitylab,pollution`
+*/
+```
+
 * collectionsSelectOperator
 
 ```js
@@ -43,7 +54,7 @@
 * Define how the combination of collections in the url must be used in order to filter views in the panel. Use only when filtering according to more than one collection. Requires the "project" parameter to be stated.
 *
 * @param {string} <value> ANY|ALL. "ANY" is the default value. MapX loads the views that are tagged with at least one of the collections stated in the url. The use of "ANY" is equivalent to not stating "collectionsSelectOperator" in the url. "ALL" forces the filter criteria to only load the views that are tagged with all the stated collections. 
-* @example `app.mapx.org?collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL*`
+* @example `app.mapx.org?collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL`
 */
 ```
 
@@ -54,7 +65,7 @@
 * Disable the click function on the project button. The consequence is that the user can't change project from the MapX page. Requires the "project" parameter to be stated.
 *
 * @param {Boolean|String} <value> true|false.  
-* @example `app.mapx.org?lockProject=true*`
+* @example `app.mapx.org?lockProject=true`
 */
 ```
 
@@ -65,7 +76,7 @@
 * Loads a specific project in MapX with no views displayed on the views panel. This parameter stands above the filtering process operated through other parameters such as "collections", "collectionsSelectOperator", "views". Requires the "project" parameter to be stated.
 * 
 * @param {Boolean|String} <value> true|false.  
-* @example `app.mapx.org?noViews=true*`
+* @example `app.mapx.org?noViews=true`
 */
 ```
 
@@ -76,6 +87,6 @@
 * Loads a specific storymap without the usual interface and directly plays it.
 * 
 * @param {Boolean|String} <value> true|false. It must be associated to the parameter "views", which should be equal to 1 only view of story map type.  
-* @example `app.mapx.org?views=XXX&storyAutoStart=true*`
+* @example `app.mapx.org?views=XXX&storyAutoStart=true`
 */
 ```
