@@ -36,6 +36,18 @@
 */
 ```
 
+* project
+
+```js
+/**
+* Loads a specific project page in MapX. If not specified, MapX loads the "World" project page by default, or the last project that was visualized by the logged user.
+*
+* @param {string} <values> The ID of one project.
+* @example `app.mapx.org?project=YYY`
+*/
+```
+
+
 * views
 
 ```js
