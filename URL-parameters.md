@@ -46,3 +46,14 @@
 * @example `app.mapx.org?collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL*`
 */
 ```
+
+*  lockProject
+
+```js
+/**
+* Disable the click function on the project button. The consequence is that the user can't change project from the MapX page.
+*
+* @param {Boolean|String} <value> true|false.  
+* @example `app.mapx.org?lockProject=true*`
+*/
+```
