@@ -42,3 +42,5 @@ In any case, if you plan to make multiple edits or plan to stay up to date with 
 * Do not use Microsoft Word, Apple Pages, OpenOffice, LibreOffice: those are not text editors, but word processors. If you edit any MapX source code file with a word processor, it may explode. 
 * Do not enter any [quotation mark](https://en.wikipedia.org/wiki/Quotation_mark).
 * Translate every sentence with something of similar length (to fit it in its given case in the app).
+* Don't change the "id" value of any word.
+* Don't change the code and special characters used in a translation.
