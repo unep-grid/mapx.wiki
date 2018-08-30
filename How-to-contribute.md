@@ -31,6 +31,8 @@ Example: `Hello %1$s. \\n Your email is <email>` should be translated in french 
 > Hello John.<br>
 > Your email is john@email.com
 
+Be aware that plural are defined by an `s` at the end of the translation key: `views` means that there are more than one view. So the translation should reflect this: `Views`, `Vues`, `Vistas` will be the correct translation of the key `views`.
+
 ### How to edit 
 
 - Using github, you just have to press the edit button, in your forked project. Quite simple.
