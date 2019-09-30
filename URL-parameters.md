@@ -102,3 +102,47 @@
 * @example `app.mapx.org?views=XXX&storyAutoStart=true`
 */
 ```
+
+* lat
+
+```js
+/**
+* Defines the latitude of the centroid of the map when MapX is loaded (in EPSG:4326). It overwrites the default spatial parameters associated to a project for the specific session.
+* 
+* @param {numeric} <values>  min: -90, max: 90. Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
+* @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
+*/
+```
+
+* lng
+
+```js
+/**
+* Defines the longitude of the centroid of the map when MapX is loaded (in EPSG:4326). It overwrites the default spatial parameters associated to a project for the specific session.
+* 
+* @param {numeric} <values> min: -180, max: 180.  Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
+* @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
+*/
+```
+
+* zoom
+
+```js
+/**
+* Defines the zoom level of the map when MapX is loaded. It overwrites the default spatial parameters associated to a project for the specific session.
+* 
+* @param {numeric} <values>  min: 0, max: 22.  Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
+* @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
+*/
+```
+
+* action
+
+```js
+/**
+* Internal method for passing encrypted actions
+*
+* @param {string} <action> Encrypted string
+* @example `app.mapx.org?action=xxxxx`
+*/
+```
