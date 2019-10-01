@@ -44,7 +44,7 @@
 * Filter the views in the panel according to their ID. It accepts multiple IDs. It requires the parameter "project" to be stated.
 *
 * @param {string} <values> The ID of a number of views, separated by a comma.
-* @example `app.mapx.org?project=YYY,views=XXX`
+* @example `app.mapx.org?project=YYY&views=XXX`
 */
 ```
 
@@ -66,7 +66,7 @@
 * Define how the combination of collections in the url must be used in order to filter views in the panel. Use only when filtering according to more than one collection. Requires the "project" parameter to be stated.
 *
 * @param {string} <value> ANY|ALL. "ANY" is the default value. MapX loads the views that are tagged with at least one of the collections stated in the url. The use of "ANY" is equivalent to not stating "collectionsSelectOperator" in the url. "ALL" forces the filter criteria to only load the views that are tagged with all the stated collections. 
-* @example `app.mapx.org?project=YYY,collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL`
+* @example `app.mapx.org?project=YYY&collections=unbiodiversitylab,pollution&collectionsSelectOperator=ALL`
 */
 ```
 
