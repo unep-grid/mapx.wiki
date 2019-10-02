@@ -10,7 +10,7 @@
 * Display a modal dialog at the beginning of a session with filtered project
 *
 * @param {string} <group> One of ['any','member','publisher','admin']
-* @example `app.mapx.org?showProjectsListByRole=any`
+* @example `app.mapx.org?showProjectsListByRole=member`
 */
 ```
 
@@ -21,7 +21,7 @@
 * Display a modal dialog at the beginning of a session with filtered project
 *
 * @param {string} <title> project title in english
-* @example `app.mapx.org?showProjectsListByTitle=wcmc*`
+* @example `app.mapx.org?showProjectsListByTitle=WESR*`
 */
 ```
 
