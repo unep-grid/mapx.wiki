@@ -4,7 +4,7 @@ MapX enables users to access the attribute table of vector views from the data c
 
 ## General description
 
-The attribute table is an interactive workspace allowing to access the tabular data of the view. Each row in the table represents a feature displayed in the map and each column contains a specific information about the feature. Features in the table can be easily sorted and/or filtered. The filter effect is also reproduced on-the-fly on map, so far allowing the user to inspect a subset of the data.
+The attribute table is an interactive workspace allowing to access the tabular data of the view. Each row in the table represents a feature displayed in the map and each column contains a specific information about the feature. Features in the table can be easily sorted and/or filtered. The filter effect is also reproduced on-the-fly on map, so far allowing the user to display a subset of the data.
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/QEFQR8oOYgFcqFx/download">
