@@ -152,3 +152,14 @@
 * @example `app.mapx.org?action=xxxxx`
 */
 ```
+
+* language
+
+```js
+/**
+* Loads the app on a specific language. Content that does not exist in the selected language will be displayed in english. If not specified, the default language "english" is used.
+*
+* @param {string} <language> 2 digits code among "en", "fr, "es", "de", "ru", "fa", "ps", "bn", "zh". 
+* @example `app.mapx.org/?language=fr`
+*/
+```
