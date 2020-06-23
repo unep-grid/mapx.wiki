@@ -6,8 +6,8 @@
   - If any problem persists, contact us or write an issue in our issue tracker.   
 
 - MapX is slow : impossible to navigate in the map 🐌 
-  - If you deactivated "hardware acceleration", try to reactivate it,
-  - Update your browser : MapX will not work well on browsers older than 2 years,
+  - If you deactivated "hardware acceleration", try to reactivate it.
+  - Update your browser : MapX will not work well on browsers older than 2 years.
   - Some browser extensions could interfere with MapX resources. Try deactivate them. 
 
 - MapX always disconnect after the same amount of time 🔌 
