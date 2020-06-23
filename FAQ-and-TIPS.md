@@ -1,8 +1,9 @@
 - MapX does not work 😢 
   - Is it a technical issue in your browser or network ? Try https://probe.mapx.org/ and send us the report if anything looks bad.
-  - Some browser extensions could interfere with MapX resources. Try deactivate them. 
+  - If you deactivated "WebGL", try to reactivate it.
+  - Some browser extensions could interfere with MapX resources. Try deactivate them.
   - Clean your cache. If available : MapX > settings tab > clear cache button. Or in Chrome, after launching MapX, More > More tools > Developer Tools > Application > clear site data. Or More > More tools > Clear browsing data 
-  - If the problem persists, contact us or write an issue in our issue tracker.   
+  - If any problem persists, contact us or write an issue in our issue tracker.   
 
 - MapX is slow : impossible to navigate in the map 🐌 
   - If you deactivated "hardware acceleration", try to reactivate it,
