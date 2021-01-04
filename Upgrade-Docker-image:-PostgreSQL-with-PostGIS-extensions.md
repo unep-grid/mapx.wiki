@@ -26,8 +26,9 @@ docker-compose up -d --scale pg=0
 # Move the folder using a base image. Shared volume name depend on your config: `docker volume list`
 docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/postgres /shared/postgres_orig
 
-# Alternative, if shared from a folder named "_shared"
-docker run --rm -v $(pwd)/_shared:/shared alpine:3.12 mv /shared/postgres /shared/postgres_orig
+# If 'shared' is not a docker volume, but a folder named "_shared", just do :
+mv _shared/postgres _shared/postgres_orig
+
 ```
 
 4. Update Docker image in docker-compose.yml
