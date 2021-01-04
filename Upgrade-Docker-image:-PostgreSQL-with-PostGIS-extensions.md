@@ -1,6 +1,6 @@
 ## Upgrade instructions
 
-:warning: Commands must be executed with the full stack running. :warning:
+:warning: Commands must be executed with the full MapX stack, running with docker-compose. :warning:
 
 1. Export dump
 
@@ -8,10 +8,14 @@
 docker-compose exec pg pg_dumpall -U postgres | gzip > {filename.gz}
 ```
 
-2. Backup the postgres data folder (optional, in case no backup solution exists)
+2. Move the postgres data folder
+
+The data folder of postgres must be empty when the volume is imported in the new container. That folder could be moved or simply removed.
 
 ```sh
+# shut down postgres to avoid read/write 
 docker-compose up -d --scale pg=0
+# Access to the folder using `app`. Any container, even empty, with access to the volume will do. 
 docker-compose exec app /bin/bash
 > mv /shared/postgres /shared/postgres_orig
 > exit
@@ -28,7 +32,9 @@ docker-compose exec app /bin/bash
 4. Restart pg service and reimport dump
 
 ```sh
+# Apply change in detached mode
 docker-compose up -d
+# Pipe decompressed sql to psql. (-T = no TTY)
 gunzip < {filename.gz} | docker-compose exec -T pg psql -U postgres -d mapx
 ```
 
