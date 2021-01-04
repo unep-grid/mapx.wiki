@@ -4,16 +4,28 @@
 
 1. Shutdown services
 ```sh
-# Scale to 0 all services that require postgres
-docker-compose up -d --scale app=0
-docker-compose up -d --scale api=0
-docker-compose up -d --scale geoserver=0
+# Stop all services to avoid write on pg
+docker-compose down
+
+# Optionally, set 'maintenance mode' on app ( env file ) and restart it
+# docker-compose up -d app
 ```
 
 2. Export dump
 
 ```sh
-docker-compose exec pg pg_dumpall -U postgres | gzip > {filename.gz}
+# Start pg service and wait for the service to be listening ~ 1 min
+docker-compose up -d pg
+
+# Dump postgres entire cluster ~ 20-50 min for 11 GB ( -c = clean db instruction, used at re-import time ) 
+docker-compose exec pg pg_dumpall -U postgres -c | gzip > {filename}.gz
+
+# Alternative with uncompressed output
+# docker-compose exec pg pg_dumpall -U postgres -c  > {filename}.sql
+
+
+# Shut down pg
+docker-compose stop pg
 ```
 
 3. Move the postgres data folder
@@ -21,31 +33,35 @@ docker-compose exec pg pg_dumpall -U postgres | gzip > {filename.gz}
 The data folder of postgres must be empty when the volume is imported in the new container. That folder could be moved or simply removed.
 
 ```sh
-# Shut down postgres, too
-docker-compose up -d --scale pg=0
-# Move the folder using a base image. Shared volume name depend on your config: `docker volume list`
+# Move / backup the postgres data folder.
+
+# Using volume and a base image. Shared volume name depend on your config: `docker volume list`.
 docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/postgres /shared/postgres_orig
 
-# If 'shared' is not a docker volume, but a folder named "_shared", just do :
-mv _shared/postgres _shared/postgres_orig
+# Alternatively, using a folder. With a shared folder named "_shared", just do :
+# mv _shared/postgres _shared/postgres_orig
 
 ```
 
-4. Update Docker image in docker-compose.yml
+4. Update Docker image in the file `docker-compose.yml`
 
 ```yml
 ...
-  pg: image: postgis/postgis:12-3.0-alpine
+  pg: image: postgis/postgis:13-3.1-alpine
 ...
 ```
 
 5. Restart pg service and reimport dump
 
 ```sh
-# Apply change in detached mode
-docker-compose up -d
-# Pipe decompressed sql to psql. (-T = no TTY)
-gunzip < {filename.gz} | docker-compose exec -T pg psql -U postgres -d mapx
+# Instantiate pg & wait for the db to be ready ~1 min
+docker-compose up -d pg
+
+# Re import archive file (-T = no TTY)
+gunzip < {filename}.gz | docker-compose exec -T pg psql -U postgres -d mapx
+
+# Import uncompressed sql to psql. 
+# cat {filename}.sql | docker-compose exec -T pg psql -U postgres -d mapx
 ```
 
 6. Restart all services
@@ -55,6 +71,9 @@ docker-compose restart
 ```
 
 ## Known Issues / Errors
+
+
+
 
 When You encounter errors due to PostGIS upgrade:
 
