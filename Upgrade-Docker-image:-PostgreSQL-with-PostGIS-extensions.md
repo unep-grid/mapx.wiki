@@ -1,6 +1,6 @@
 ## Upgrade instructions
 
-:warning: Commands must be executed with the full MapX stack, running with docker-compose. :warning:
+:warning: Commands below expect a MapX stack running with docker-compose :warning:
 
 1. Export dump
 
