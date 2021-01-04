@@ -8,7 +8,7 @@
 docker-compose exec pg pg_dumpall -U postgres | gzip > {filename.gz}
 ```
 
-2. Move the postgres data folder
+2. Backup the postgres data folder (optional, in case no backup solution exists)
 
 ```sh
 docker-compose up -d --scale pg=0
