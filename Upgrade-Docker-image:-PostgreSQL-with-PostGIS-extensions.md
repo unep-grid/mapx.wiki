@@ -2,26 +2,35 @@
 
 :warning: Commands below expect a MapX stack running with docker-compose :warning:
 
-1. Export dump
+1. Shutdown services
+```sh
+# Scale to 0 all services that require postgres
+docker-compose up -d --scale app=0
+docker-compose up -d --scale api=0
+docker-compose up -d --scale geoserver=0
+```
+
+2. Export dump
 
 ```sh
 docker-compose exec pg pg_dumpall -U postgres | gzip > {filename.gz}
 ```
 
-2. Move the postgres data folder
+3. Move the postgres data folder
 
 The data folder of postgres must be empty when the volume is imported in the new container. That folder could be moved or simply removed.
 
 ```sh
-# shut down postgres to avoid read/write 
+# Shut down postgres, too
 docker-compose up -d --scale pg=0
-# Access to the folder using `app`. Any container, even empty, with access to the volume will do. 
-docker-compose exec app /bin/bash
-> mv /shared/postgres /shared/postgres_orig
-> exit
+# Move the folder using a base image. Shared volume name depend on your config: `docker volume list`
+docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/postgres /shared/postgres_orig
+
+# Alternative, if shared from a folder named "_shared"
+docker run --rm -v $(pwd)/_shared:/shared alpine:3.12 mv /shared/postgres /shared/postgres_orig
 ```
 
-3. Update Docker image in docker-compose.yml
+4. Update Docker image in docker-compose.yml
 
 ```yml
 ...
@@ -29,7 +38,7 @@ docker-compose exec app /bin/bash
 ...
 ```
 
-4. Restart pg service and reimport dump
+5. Restart pg service and reimport dump
 
 ```sh
 # Apply change in detached mode
@@ -38,7 +47,7 @@ docker-compose up -d
 gunzip < {filename.gz} | docker-compose exec -T pg psql -U postgres -d mapx
 ```
 
-5. Restart all services
+6. Restart all services
 
 ```sh
 docker-compose restart
