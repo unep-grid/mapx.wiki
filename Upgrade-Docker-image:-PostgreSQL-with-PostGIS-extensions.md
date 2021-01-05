@@ -67,7 +67,7 @@ gunzip < {filename}.gz | docker-compose exec -T pg psql -U postgres -d mapx
 6. Restart all services
 
 ```sh
-docker-compose restart
+docker-compose up
 ```
 
 ## Known Issues / Errors
