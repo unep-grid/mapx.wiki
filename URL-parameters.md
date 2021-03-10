@@ -1,8 +1,15 @@
-
-
 ### MapX list of url parameters
 
+* closePanels
 
+```js
+/**
+* Close all panels at init time.
+* 
+* @param {Boolean|String} <value> true|false.
+* @example `app.mapx.org?closePanels=true`
+*/
+```
 * showProjectsListByRole
 
 ```js
