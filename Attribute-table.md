@@ -17,7 +17,7 @@ The attribute table is an interactive workspace allowing to access the tabular d
 Only vector type views provide the ability to access their attribute table. They are identifiable in the data catalog by their green color (circle to the left of their title). Once a vector view is open, its attribute table can be accessed via the dedicated button in the options bar.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/JkZySZOQsQUsqkw/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/LgWfhozTdGZztXr/download">
   <br>
   <i>Figure 2: Attribute table icon</i>
 </p>
