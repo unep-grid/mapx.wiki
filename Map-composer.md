@@ -15,7 +15,7 @@ The map composer is an interactive workspace allowing to define the dimensions a
 
 ## How do I use the map composer?
 
-The _Map Composer_ tool can be accessed from the menu located on the right of your screen.
+The _Map Composer_ tool can be accessed from the menu located on the right-side of your screen.
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/iNngvlYfO12zjxM/download">
