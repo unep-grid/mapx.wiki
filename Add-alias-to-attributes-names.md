@@ -4,4 +4,4 @@ To do so, use the `Edit sources metadata` tool available in the toolbox, and mod
 
 Here is a quick video of the process:
 
-![alias](https://user-images.githubusercontent.com/19908801/99792228-16225600-2b27-11eb-84fe-f294e92535c7.gif)
+![demo_labels](https://user-images.githubusercontent.com/19908801/124259127-77cf8780-db2e-11eb-8ede-1b6cd4976c45.gif)
