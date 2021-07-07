@@ -1,3 +1,5 @@
+# :warning: work in progress :warning:
+
 The `Search tool` enables users to do a full-text search on the MapX public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e. publisher, admin).
 
 ## General description
@@ -52,3 +54,34 @@ To perform a search, enter a series of keywords in the search field separated by
 * red: time interval covered by the view (start year & end year)
 
 ### How can I filter the results?
+
+There are two methods to filter the results returned by the search tool: dynamic items in the list of results and the advanced filtering options. Whatever method is used, filters can be combined to reduce the list of results. When a filter is activated, a red circle is displayed in the upper right corner of the `Advanced filtering options` button.
+
+#### Advanced filtering options
+
+The `Advanced filtering options` allows users to filter the results of a search according to five different criteria:
+1. temporal range: start and end year can be defined
+2. thematic keywords
+3. thematic keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/about/) thesaurus
+4. geographic keywords (generally corresponding to the spatial extent of the data)
+5. type of view
+
+By activating the `Advanced filtering by date` option, users can make more precise filters on dates than with the temporal range.
+
+#### List of results
+
+Some items in the interface are dynamic and allow users to filter the results with a single click:
+* thematic keywords
+* geographic keywords
+* type of view
+* start and end year
+
+If an item is clicked to activate a filter, its font becomes bold. A filter can be removed simply by clicking again on the item.
+
+In the example below (Figure 5), a click on "Man-Made" triggers a filter equal to `keywords = "Man-Made"`.
+
+<p align="center">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/fUgalTovUcEFF9t/download">
+  <br>
+  <i>Figure 5: Filter from results</i>
+</p>
