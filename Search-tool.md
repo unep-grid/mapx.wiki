@@ -30,5 +30,25 @@ To perform a search, enter a series of keywords in the search field separated by
 
 ### Structure of a result
 
+<p align="center">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/0ki8eIDx6qkBhac/download">
+  <br>
+  <i>Figure 3: Result</i>
+</p>
+
+* orange: title of the view followed by text elements matching the search criteria.
+* green: list of tools available for a view.
+  1. `Direct link`: generate a share link to the view in a new tab
+  2. `Metadata`: opens a panel containing the metadata of the view and the data source
+  3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` are indicated with a badge (orange circle in Figue 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` tool (red circle in Figue 4).
+
+<p align="center">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/exSJ3AkBHM7OEzC/download">
+  <br>
+  <i>Figure 4: Shared view from the search tool</i>
+</p>
+
+* blue: list of thematic and geographic keywords and type of view
+* red: time interval covered by the view (start year & end year)
 
 ### How can I filter the results?
