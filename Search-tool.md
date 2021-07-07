@@ -2,7 +2,7 @@ The `Search tool` enables users to do a full-text search on the MapX public cata
 
 ## General description
 
-Users regardless of their privileges have access to the `search tool` from the left panel. The tool consists of five elements:
+Users regardless of their privileges can access the `search tool` from the left panel. The tool consists of five elements:
 
 1. a field where search keywords can be specified
 2. a button to reset the search criteria
@@ -20,7 +20,7 @@ Users regardless of their privileges have access to the `search tool` from the l
 
 ## How do I use the search tool?
 
-To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The `Search tool` is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a user adds a character in the search field.
+To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The `Search tool` is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a new character is added in the search field.
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/Xx6ztWZYgQ5WIga/download">
