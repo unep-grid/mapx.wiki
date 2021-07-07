@@ -40,7 +40,7 @@ To perform a search, enter a series of keywords in the search field separated by
 * green: list of tools available for a view.
   1. `Direct link`: generate a share link to the view in a new tab
   2. `Metadata`: opens a panel containing the metadata of the view and the data source
-  3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` are indicated with a badge (orange circle in Figue 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` tool (red circle in Figue 4).
+  3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` (called temporary views in MapX) are indicated with a badge (orange circle in Figue 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` tool (red circle in Figue 4).
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/exSJ3AkBHM7OEzC/download">
