@@ -30,7 +30,7 @@ curl '<search engine host>/indexes/<index>/search' \
 --compressed > index.json;
 ```
 
-⚠  The number of requests during a time range is limited by user. Above a limit, request will be denied until the next time-frame.
+⚠  The number of requests is limited by user during a specific time range. If the limit is reached, request will be denied until the next time-frame.
 
 ## Indexes
 
