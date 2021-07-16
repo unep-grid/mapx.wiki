@@ -21,6 +21,15 @@ curl '<search engine host>/indexes/<index>/search' \
 
 To learn more about how to use the search parameters, refer directly to the [MeiliSearch documentation](https://docs.meilisearch.com/reference/features/search_parameters.html#query-q).
 
+Special case: using the correct parameters, it is possible to extract an entire index:
+
+```sh
+curl '<search engine host>/indexes/<index>/search' \
+-H 'X-Meili-API-Key: <search engine API key>' \
+--data-raw '{"q":"", "limit"=10000}' \
+--compressed > index.json;
+```
+
 ## Indexes
 
 Indexes referencing MapX public views are updated hourly using a automatic [routine](https://github.com/unep-grid/map-x-mgl/blob/master/api/routines.js). This means that a newly created view will appear in the MapX Search tool only after the execution of the next routine. The same reasoning applies to view deletion.
