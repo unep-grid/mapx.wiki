@@ -122,3 +122,8 @@ rankingRules: [
  ```
 
 Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/learn/core_concepts/relevancy.html#ranking-rules).
+
+
+***
+
+Contact us in case of technical questions: info@mapx.org 
