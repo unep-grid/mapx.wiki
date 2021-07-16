@@ -30,6 +30,8 @@ curl '<search engine host>/indexes/<index>/search' \
 --compressed > index.json;
 ```
 
+⚠  The number of requests during a time range is limited by user. Above a limit, request will be denied until the next time-frame.
+
 ## Indexes
 
 Indexes referencing MapX public views are updated hourly using a automatic [routine](https://github.com/unep-grid/map-x-mgl/blob/master/api/routines.js). This means that a newly created view will appear in the MapX Search tool only after the execution of the next routine. The same reasoning applies to view deletion.
