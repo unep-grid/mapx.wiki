@@ -27,6 +27,17 @@ Once the tool is activated, users must first choose the type of geometries that 
 7. Save the dataset client side in the current project.
 8. Quick access to the tool's documentation (this page).
 
+Once the creation of the dataset is done, users can click on <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/LP9Re1hwmJiBNLt/download"> to save their view (Figure 3):
+
+<p align="center">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/DYJA7qwlk8uv68B/download">
+  <br>
+  <i>Figure 3: Panel to save the dataset in the current project.</i>
+</p>
+
+- _Close the tool_ allows users to save their dataset in the current project and to close the tool at the same time. Once this option has been chosen, the dataset can no longer be edited in MapX.
+- _Continue editing_ allows users to save their dataset in the current project and then continue editing it to create another dataset. This option is useful for saving intermediate or alternative versions of a dataset.
+
 ### Example of use
 
 <p align="center">
