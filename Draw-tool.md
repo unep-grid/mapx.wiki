@@ -38,7 +38,7 @@ Once the creation of the dataset is done, users can click on <img style="float: 
 - _Close the tool_ allows users to save their dataset in the current project and to close the tool at the same time. Once this option has been chosen, the dataset can no longer be edited in MapX.
 - _Continue editing_ allows users to save their dataset in the current project and then continue editing it to create another dataset. This option is useful for saving intermediate or alternative versions of a dataset.
 
-### Example of use
+## Example of use
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/q5JgjeqJoO531yW/download">
