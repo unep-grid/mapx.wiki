@@ -30,7 +30,7 @@ Once the tool is activated, users must first choose the type of geometries that 
 ### Example of use
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/yHjJsv7b27IxB9H/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/q5JgjeqJoO531yW/download">
   <br>
-  <i>Figure 3: Creating a dataset with the Draw tool.</i>
+  <i>Figure 4: Creating a dataset with the Draw tool.</i>
 </p>
