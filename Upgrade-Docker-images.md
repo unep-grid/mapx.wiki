@@ -1,3 +1,5 @@
+# PostgreSQL with PostGIS extension
+
 ## Upgrade instructions
 
 :warning: Commands below expect a MapX stack running with docker-compose :warning:
