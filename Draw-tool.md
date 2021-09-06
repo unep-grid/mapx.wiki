@@ -1,8 +1,6 @@
-# :warning: Drafting in progress :warning:
-
 The `Draw tool` enables users to create new datasets by drawing features on the map, to download them once saved and to added them to the current project if their privileges allow it (i.e. publisher, admin).
 
-## How to create a new vector layer from scratch in MapX
+## How to create a new vector layer from scratch in MapX?
 
 Users regardless of their privileges can access the `Draw tool` from the tool bar located in the top-right corner of the application (red circle in Figure 1).
 
