@@ -12,7 +12,7 @@ Users regardless of their privileges can access the `Draw tool` from the tool ba
   <i>Figure 1: Location of the Draw tool in the tool bar</i>
 </p>
 
-Once the tool is activated, users must first choose the type of geometries that will compose their dataset (no mixing allowed) and as well as its name. Once done, the options specific to the draw tool appear in the tool bar. Depending on the type of geometries selected, there are 7 or 8 buttons allowing to perform the following actions (Figure 2, left to right):
+Once the tool is activated, users must first choose the type of geometries that will compose their dataset (no mixing allowed) as well as its name. Once done, the options specific to the draw tool appear in the tool bar. Depending on the type of geometries selected, there are 7 or 8 buttons allowing to perform the following actions (Figure 2, left to right):
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/CBRHNBGRiAs5Ca3/download">
