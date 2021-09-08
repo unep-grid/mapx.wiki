@@ -8,7 +8,7 @@ Users regardless of their privileges can access the `Search tool` from the left 
 2. a button to reset the search criteria
 3. a button allowing access to advanced filter options
 4. a list of results returned by the search tool
-5. a footer where the number of views matching the search criteria and pagination elements to access the different results are displayed
+5. a footer where the number of views matching the search criteria is displayed
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/Msr5mzjPLckY1MB/download">
