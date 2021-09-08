@@ -11,7 +11,7 @@ Users regardless of their privileges can access the `Search tool` from the left 
 5. a footer where the number of views matching the search criteria is displayed
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/Msr5mzjPLckY1MB/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/Msr5mzjPLckY1MB/download" width=450>
   <br>
   <i>Figure 1: Search tool layout</i>
 </p>
@@ -31,7 +31,7 @@ To perform a search, enter a series of keywords in the search field separated by
 ### Structure of a result
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/0ki8eIDx6qkBhac/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/0ki8eIDx6qkBhac/download" width=400>
   <br>
   <i>Figure 3: Result</i>
 </p>
@@ -43,7 +43,7 @@ To perform a search, enter a series of keywords in the search field separated by
   3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` (called temporary views in MapX) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` button (red circle in Figure 4).
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/exSJ3AkBHM7OEzC/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/exSJ3AkBHM7OEzC/download" width=400>
   <br>
   <i>Figure 4: Shared view from the search tool (temporary views)</i>
 </p>
