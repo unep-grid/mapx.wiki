@@ -23,7 +23,7 @@ Users regardless of their privileges can access the `Search tool` from the left 
 To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The `Search tool` is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a new character is added in the search field.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/Xx6ztWZYgQ5WIga/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/Xx6ztWZYgQ5WIga/download" width=450>
   <br>
   <i>Figure 2: Full-text search</i>
 </p>
@@ -65,7 +65,7 @@ The `Advanced filtering options` allows users to filter the results of a search 
 5. type of view
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/hdmejay0aIMGwW9/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/hdmejay0aIMGwW9/download" width=450>
   <br>
   <i>Figure 5: Filter from the advanced filtering options</i>
 </p>
@@ -82,10 +82,10 @@ Some items in the interface are dynamic and allow users to filter the results wi
 
 If an item is clicked to activate a filter, its font becomes bold. A filter can be removed by clicking again on the item (in bold) or from the `Advanced filtering options`.
 
-In the example below (Figure 6), a click on "Man-Made" triggers a filter equal to `keywords = "Man-Made"`.
+In the example below (Figure 6), a click on "Man-Made" triggers a filter equal to `keywords = "man-made"`.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/fUgalTovUcEFF9t/download">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/fUgalTovUcEFF9t/download" width=450>
   <br>
   <i>Figure 6: Filter from the list of results</i>
 </p>
