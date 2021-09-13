@@ -53,7 +53,7 @@ To perform a search, enter a series of keywords in the search field separated by
 
 ### How can I filter the results?
 
-There are two methods to filter the results returned by the search tool: the advanced filtering options and dynamic items in the list of results. Whatever method is used, filters can be combined to reduce the list of results. When a filter is activated, a red circle is displayed in the upper right corner of the `Advanced filtering options` button and the font of the matching items in the list of results becomes bold.
+There are two methods to filter the results returned by the search tool: the advanced filtering options and dynamic items in the list of results. Whatever method is used, filters can be combined to reduce the list of results. When a filter is activated, a red circle is displayed in the upper right corner of the `Advanced filtering options` button and matching items in the list of results are underlined.
 
 #### Advanced filtering options
 
@@ -80,7 +80,7 @@ Some items in the interface are dynamic and allow users to filter the results wi
 * <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/dOP4JgLzMA0aFzi/download"> type of view
 * <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/9Ltwabb2tbyVF9D/download"> start and <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/E36HnoUicdOXYpT/download"> end year
 
-If an item is clicked to activate a filter, its font becomes bold. A filter can be removed by clicking again on the item (in bold) or from the `Advanced filtering options`.
+If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the `Advanced filtering options`.
 
 In the example below (Figure 6), a click on "Man-Made" triggers a filter equal to `keywords = "man-made"`.
 
