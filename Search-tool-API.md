@@ -83,7 +83,8 @@ searchableAttributes: [
     'range_start_at_year', // year extracted from range_start_at
     'range_end_at_year', // year extracted from range_end_at
     'range_years', // generate_series(range_start_at_year, range_end_at_year)
-    'projects_data' // information related to projects where the view has been shared
+    'projects_data', // information related to projects where the view has been shared
+    'projects_id' // list of project ids containing the view
 ]
  ```
 
@@ -110,6 +111,23 @@ GREATEST(
 ```
 
 Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/reference/features/field_properties.html#searchable-fields).
+
+## Attributes for faceting
+
+`attributesForFaceting` designates the fields that can be used in the `filter` search parameter.
+
+```js
+attributesForFaceting: [
+      'view_type',
+      'source_keywords',
+      'source_keywords_m49',
+      'source_keywords_gemet',
+      'projects_id'
+    ]
+```
+
+Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/reference/features/filtering_and_faceted_search.html#using-filters).
+
 
 ## Ranking rules
 
