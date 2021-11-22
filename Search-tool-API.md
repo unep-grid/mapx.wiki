@@ -154,7 +154,7 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/learn
 
 ## Response structure
 
-| field                 | Description                              | type     |
+| Field                 | Description                              | Type     |
 |-----------------------|------------------------------------------|----------|
 | hits                  | Results of the query                     | [result] |
 | offset                | Number of documents skipped              | number   |
@@ -167,6 +167,30 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/learn
 | query                 | Query originating the response           | string   |
 
 Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/reference/api/search.html#search).
+
+### Results structure
+
+| Field                 | Description                                                                                                                                                              | Type     |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| view_id               | View id                                                                                                                                                                  | string   |
+| view_type             | View type coded as follows: `vt = vector`, `cc = custom code`, `rt = raster`, and `sm = story map`                                                                       | string   |
+| source_keywords       | List of user-defined keywords                                                                                                                                            | [string] |
+| source_keywords_m49   | List of geographic keywords: countries are coded using ISO 3166-1 alpha-3, regions using [m49](https://unstats.un.org/unsd/methodology/m49/) codes (prefixed by "m49_") | [string] |
+| source_keywords_gemet | List of keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/themes/) thesaurus                                                                               | [string] |
+| view_modified_at      | Last modified date of the view                                                                                                                                           | integer  |
+| view_title            | View title                                                                                                                                                               | string   |
+| view_abstract         | View abstract                                                                                                                                                            | string   |
+| source_title          | Source title _(several views can be based on the same source)_                                                                                                            | string   |
+| source_abstract       | Source abstract                                                                                                                                                          | string   |
+| project_id            | Project id in which the view was published                                                                                                                               | string   |
+| view_created_at       | Creation date of the view                                                                                                                                                | integer  |
+| source_start_at       | Start date if the data has a temporal component                                                                                                                          | integer  |
+| source_end_at         | End date if the data has a temporal component                                                                                                                            | integer  |
+| source_released_at    | Creation date of the source                                                                                                                                              | integer  |
+| source_modified_at    | Last modified date of the source                                                                                                                                         | integer  |
+| range_start_at_year   | Start year of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes) for more details)                                                                      | integer  |
+| range_end_at_year     | End year of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes) for more details)                                                                        | integer  |
+| _formatted          | Fields formatted for use in the MapX UI                                                                                                                                  | object   |
 
 ***
 
