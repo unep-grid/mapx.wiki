@@ -152,6 +152,21 @@ rankingRules: [
 
 Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/learn/core_concepts/relevancy.html#ranking-rules).
 
+## Response structure
+
+| field                 | Description                              | type     |
+|-----------------------|------------------------------------------|----------|
+| hits                  | Results of the query                     | [result] |
+| offset                | Number of documents skipped              | number   |
+| limit                 | Number of documents to take              | number   |
+| nbHits                | Total number of matches                  | number   |
+| exhaustiveNbHits      | Whether nbHits is exhaustive             | boolean  |
+| facetsDistribution    | Distribution of the given facets         | object   |
+| exhaustiveFacetsCount | Whether facetsDistribution is exhaustive | boolean  |
+| processingTimeMs      | Processing time of the query             | number   |
+| query                 | Query originating the response           | string   |
+
+Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/reference/api/search.html#search).
 
 ***
 
