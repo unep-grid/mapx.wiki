@@ -192,6 +192,8 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 | range_end_at_year     | End year of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes) for more details)                                                                        | integer  |
 | _formatted          | Fields formatted for use in the MapX UI                                                                                                                                  | object   |
 
+#### projects_data structure
+
 ***
 
 Contact us in case of technical questions: info@mapx.org 
