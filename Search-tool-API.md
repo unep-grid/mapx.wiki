@@ -170,27 +170,35 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 
 ### Results structure
 
-| Field                 | Description                                                                                                                                                              | Type     |
-|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| view_id               | View id                                                                                                                                                                  | string   |
-| view_type             | View type coded as follows: `vt = vector`, `cc = custom code`, `rt = raster`, and `sm = story map`                                                                       | string   |
-| source_keywords       | List of user-defined keywords                                                                                                                                            | [string] |
-| source_keywords_m49   | List of geographic keywords: countries are coded using ISO 3166-1 alpha-3, regions using [m49](https://unstats.un.org/unsd/methodology/m49/) codes (prefixed by "m49_") | [string] |
-| source_keywords_gemet | List of keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/themes/) thesaurus                                                                               | [string] |
-| view_modified_at      | Last modified date of the view                                                                                                                                           | integer  |
-| view_title            | View title                                                                                                                                                               | string   |
-| view_abstract         | View abstract                                                                                                                                                            | string   |
-| source_title          | Source title _(several views can be based on the same source)_                                                                                                            | string   |
-| source_abstract       | Source abstract                                                                                                                                                          | string   |
-| project_id            | Project id in which the view was published                                                                                                                               | string   |
-| view_created_at       | Creation date of the view                                                                                                                                                | integer  |
-| source_start_at       | Start date if the data has a temporal component                                                                                                                          | integer  |
-| source_end_at         | End date if the data has a temporal component                                                                                                                            | integer  |
-| source_released_at    | Creation date of the source                                                                                                                                              | integer  |
-| source_modified_at    | Last modified date of the source                                                                                                                                         | integer  |
-| range_start_at_year   | Start year of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes) for more details)                                                                      | integer  |
-| range_end_at_year     | End year of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes) for more details)                                                                        | integer  |
-| _formatted          | Fields formatted for use in the MapX UI                                                                                                                                  | object   |
+|Field                |Description                                                                                                                                                            |Type     |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+|view_id              |View id                                                                                                                                                                |string   |
+|view_type            |View type coded as follows: vt = vector, cc = custom code, rt = raster, and sm = story map                                                                             |string   |
+|source_keywords      |List of user-defined keywords                                                                                                                                          |[string] |
+|source_keywords_m49  |List of geographic keywords: countries are coded using ISO 3166-1 alpha-3, regions using [m49](https://unstats.un.org/unsd/methodology/m49/) codes (prefixed by "m49_")|[string] |
+|source_keywords_gemet|List of keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/themes/) thesaurus                                                                             |[string] |
+|view_modified_at     |Last modified date of the view                                                                                                                                         |integer  |
+|view_title           |View title                                                                                                                                                             |string   |
+|view_abstract        |View abstract                                                                                                                                                          |string   |
+|source_title         |Source title (several views can be based on the same source)                                                                                                           |string   |
+|source_abstract      |Source abstract                                                                                                                                                        |string   |
+|source_notes         |Source note                                                                                                                                                            |string   |
+|project_id           |Project id in which the view was published                                                                                                                             |string   |
+|view_created_at      |Creation date of the view                                                                                                                                              |integer  |
+|source_start_at      |Start date if the data has a temporal component                                                                                                                        |integer  |
+|source_end_at        |End date if the data has a temporal component                                                                                                                          |integer  |
+|source_released_at   |Creation date of the source                                                                                                                                            |integer  |
+|source_modified_at   |Last modified date of the source                                                                                                                                       |integer  |
+|range_start_at       |Start date of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                    |integer  |
+|range_end_at         |End date of the time range(see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                       |integer  |
+|range_start_at_year  |Start year of the time range                                                                                                                                           |integer  |
+|range_end_at_year    |End year of the time range                                                                                                                                             |integer  |
+|range_years          |List of years between `range_start_at_year`and `range_end_at_year`                                                                                                     |[integer]|
+|projects_data        |Information on projects where the view is present (see [projects_data structure](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API#projects_data-structure)) |object   |
+|projects_id          |List of project ids where the view is present                                                                                                                          |[string] |
+|_formatted           |Fields formatted for use in the MapX UI                                                                                                                                |object   |
+
+
 
 #### projects_data structure
 
