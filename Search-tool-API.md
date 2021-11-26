@@ -199,8 +199,15 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 |_formatted           |Fields formatted for use in the MapX UI                                                                                                                                |object   |
 
 
-
 #### projects_data structure
+
+|Field                |Description                                                                                                                                                            |Type     |
+|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
+|title                |Project title                                                                                                                                                          |string   |
+|origin               |Origin of the view coded as follows: project = the view was published in this project; exported or imported = the view has been shared to this project                 |string   |
+|id_project           |Project id                                                                                                                                                             |string   |
+|description          |Project description                                                                                                                                                    |string   |
+
 
 ***
 
