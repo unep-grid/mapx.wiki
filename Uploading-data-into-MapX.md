@@ -22,8 +22,29 @@ GPX | yes<sup>1</sup> | yes<sup>1</sup> | no<sup>2</sup>
 - Drag and drop: WGS 84 (EPSG: 4326)
 - Upload module: this tool offers a reprojection option. If your dataset is not in WGS 84, simply specify its SRS during the upload process.
 
-#### Geometry
-- geometry primitives: Point, LineString & Polygon
-- multipart geometries: MultiPoint, MultiLineString & MultiPolygon
+#### Types of geometry
+- Geometry primitives: Point, LineString & Polygon
+- Multipart geometries: MultiPoint, MultiLineString & MultiPolygon
 
 MapX only partially supports GeometryCollection. For this reason, the MapX team recommends that you do not use this type of geometry to upload your data into the platform.
+
+## A few tricks to import ESRI Shapefiles
+
+### Structure for a successful import
+
+ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded in MapX. The files (at least: `.shp`, `.shx`, `.dbf` & `.prj`) should be located at the first level of the archive. 
+
+If the files are not at the top level of the zip archive, the importation process will end up with an error that will be forwarded to you by email and in MapX's interface.
+
+### Column format might not be respected
+
+In a ESRI Shapefile, the column format in the dbf file may not be respected in the data. This can be problematic during the upload process in MapX. In PostgreSQL, the table will be created according to what is specified in the dbf headers. If the data stored in the dbf doesn't respect the format, the upload will most certainly fail.
+
+**Example**
+- header: Shape_Area,N,19,11
+- value found in the dbf: 62124125000.00000000000
+
+**Solutions (user side)**
+- open & save the dbf in `R`
+- delete problematic columns for the ESRI Shapefile
+- save the ESRI Shapefile in another format such as GeoJSON
