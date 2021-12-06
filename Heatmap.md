@@ -1,9 +1,5 @@
 ## How to create heatmaps in MapX 
 
-![image](https://user-images.githubusercontent.com/1196833/36435245-6e81d8b2-1661-11e8-846e-f2bcac8f0dc8.png)
-
-https://owncloud.unepgrid.ch/index.php/s/wHceVEIDlGnBVkG/download
-
 1. Create a vector view
 2. Set title, abstract, source and attributes (and alternative attributes)
 3. In edit style, add a `JSON` like this in `Custom style` (here, we weight on 'fatalities'):
@@ -81,5 +77,12 @@ https://owncloud.unepgrid.ch/index.php/s/wHceVEIDlGnBVkG/download
 
 ```
 
+<p align="center">
+  <img src="https://owncloud.unepgrid.ch/index.php/s/wHceVEIDlGnBVkG/download">
+  <br>
+  <i>Figure 1: Edit style panel</i>
+</p>
+
 Based on example : https://www.mapbox.com/mapbox-gl-js/example/heatmap-layer/
+
 Doc : https://www.mapbox.com/mapbox-gl-js/style-spec/#layers-heatmap
