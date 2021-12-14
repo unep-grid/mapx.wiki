@@ -49,7 +49,7 @@ docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/post
 
 ```yml
 ...
-  pg: image: postgis/postgis:13-3.1-alpine
+  pg: image: postgis/postgis:14-3.1-alpine
 ...
 ```
 
