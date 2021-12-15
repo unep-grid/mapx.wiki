@@ -12,7 +12,7 @@ Here are some examples to illustrate this manipulation.
   <i>Figure 1: Metadata replication</i>
 </p>
 
-
+For metadata replication, the `Attributes description` and `Alias for attributes names` sections are specific to data sources. When you copy / paste metadata, only the attributes present in both sources are updated for these two sections.
 
 ## Style
 
