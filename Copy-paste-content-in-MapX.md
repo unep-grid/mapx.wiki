@@ -22,6 +22,8 @@ For metadata replication, the `Attributes description` and `Alias for attributes
   <i>Figure 2: Style replication</i>
 </p>
 
+When you replicate a style, be careful that the data type is the same between the two views (categorical or continuous).
+
 ## Story maps
 
 <p align="center">
@@ -30,3 +32,4 @@ For metadata replication, the `Attributes description` and `Alias for attributes
   <i>Figure 3: Story map content replication</i>
 </p>
 
+In the story map editor, the different sections of a step can be copied to be reused later. This is particularly useful for keeping the position of the map from one step to another or for reproducing the map animations or the layout of a step.
