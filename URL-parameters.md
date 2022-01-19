@@ -55,6 +55,40 @@
 */
 ```
 
+* viewsListFilterActivated
+
+```js
+/**
+* Hide other views than those specified in `views`. Same effect as if the button "Filter Activated Views" was active.
+*
+* @param {boolean} <value> 
+* @example `app.mapx.org?project=YYY&views=XXX&viewsListFilterActivated=true`
+*/
+```
+
+* viewsListFlatMode
+
+```js
+/**
+* Display the views list outside the categories tree structure, if any. Everything will be on the base level.  
+*
+* @param {boolean} <value> 
+* @example `app.mapx.org?project=YYY&views=XXX&viewsListFlatMode=true`
+*/
+```
+
+* zoomToViews
+
+```js
+/**
+* Automatically zoom on the views extent after everything is loaded
+*
+* @param {boolean} <value> 
+* @example `app.mapx.org?project=YYY&views=XXX&zoomToViews=true`
+*/
+```
+
+
 * collections
 
 ```js
