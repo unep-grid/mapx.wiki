@@ -26,7 +26,7 @@ Special case: using the correct parameters, it is possible to extract an entire 
 ```sh
 curl '<search engine host>/indexes/<index>/search' \
 -H 'X-Meili-API-Key: <search engine API key>' \
---data-raw '{"q":"", "limit"=10000}' \
+--data-raw '{"q":"", "limit": 10000}' \
 --compressed > index.json;
 ```
 
