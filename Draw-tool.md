@@ -27,7 +27,7 @@ Once the tool is activated, users must first choose the type of geometries that 
 7. Save the dataset client side in the current project.
 8. Quick access to the tool's documentation (this page).
 
-Once the creation of the dataset is done, users can click on <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/LP9Re1hwmJiBNLt/download"> to save their view (Figure 3):
+Once the creation of the dataset is done, users can click on <img src="https://owncloud.unepgrid.ch/index.php/s/LP9Re1hwmJiBNLt/download"> to save their view (Figure 3):
 
 <p align="center">
   <img src="https://owncloud.unepgrid.ch/index.php/s/DYJA7qwlk8uv68B/download">
