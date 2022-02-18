@@ -7,7 +7,7 @@ The `Sharing manager` enables users to create and customize links to MapX conten
 Users regardless of their privileges can access the `Sharing manager` from the tool bar located in the top-right corner of the application (red circle in Figure 1).
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/qcdm5UYdPKUwHlu/download">
+  <img width="600" src="https://owncloud.unepgrid.ch/index.php/s/qcdm5UYdPKUwHlu/download">
   <br>
   <i>Figure 1: Location of the Sharing manager in the tool bar</i>
 </p>
