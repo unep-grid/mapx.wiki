@@ -41,7 +41,7 @@ This drop-down list allows users to define the content that will be shared in th
 
 In most cases, only the 'All active views' option is available. In that case, views activated in the catalog will be displayed by default in the map when a user consults the link. If no view is selected in the catalog, the whole project is shared.
 
-In 'static' mode, as there is no catalog strictly speaking, only the views displayed in the map can be shared using the 'Views set in the current URL' option.
+When MapX content is consulted using the 'static' mode, as there is no catalog strictly speaking, only the views displayed in the map can be shared using the 'Views set in the current URL' option.
 
 When reading a story map, it is possible to use the sharing manager to either share the story map itself ('This Story Map') or share all views displayed in the map at a given step ('Active views in the current step').
 
