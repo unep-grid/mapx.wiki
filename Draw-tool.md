@@ -5,15 +5,16 @@ The `Draw tool` enables users to create new datasets by drawing features on the 
 Users regardless of their privileges can access the `Draw tool` from the tool bar located in the top-right corner of the application (red circle in Figure 1).
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/UlNUYxrxczLkNYe/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176111843-6ae6a1bd-cbb9-41c7-ac7f-ccca6da13f42.png">
   <br>
-  <i>Figure 1: Location of the Draw tool in the tool bar</i>
+  <i>Figure 1: Location of
+ the Draw tool in the tool bar</i>
 </p>
 
 Once the tool is activated, users must first choose the type of geometries that will compose their dataset (no mixing allowed) as well as its name. Once done, the options specific to the draw tool appear in the tool bar. Depending on the type of geometries selected, there are 7 or 8 buttons allowing to perform the following actions (Figure 2, left to right):
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/CBRHNBGRiAs5Ca3/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176111917-48d10660-f1ce-41b2-904c-98e7308454eb.png">
   <br>
   <i>Figure 2: Draw tool options</i>
 </p>
@@ -27,10 +28,11 @@ Once the tool is activated, users must first choose the type of geometries that 
 7. Save the dataset client side in the current project.
 8. Quick access to the tool's documentation (this page).
 
-Once the creation of the dataset is done, users can click on <img src="https://owncloud.unepgrid.ch/index.php/s/LP9Re1hwmJiBNLt/download"> to save their view (Figure 3):
+Once the creation of the dataset is done, users can click on <img src="https://user-images.githubusercontent.com/19908801/176112005-b2dcf017-92b1-4637-ae89-f56f34a34ff3.png"> to save their view (Figure 3):
+
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/DYJA7qwlk8uv68B/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176112122-e6adc59d-6a2e-4207-b437-00be750c39fa.png">
   <br>
   <i>Figure 3: Panel to save the dataset in the current project.</i>
 </p>
@@ -41,7 +43,8 @@ Once the creation of the dataset is done, users can click on <img src="https://o
 ## Example of use
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/q5JgjeqJoO531yW/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176112205-3d31c4ee-4cc0-4699-b1f0-bd86e09cf830.gif">
   <br>
-  <i>Figure 4: Creating a dataset with the Draw tool.</i>
+  <i>Figure 4: 
+Creating a dataset with the Draw tool.</i>
 </p>
