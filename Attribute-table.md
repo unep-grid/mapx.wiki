@@ -7,7 +7,7 @@ MapX enables users to access the attribute table of vector views from the data c
 The attribute table is an interactive workspace allowing to access the tabular data of the view. Each row in the table represents a feature displayed in the map and each column contains a specific information about the feature. Features in the table can be easily sorted and/or filtered. The filter effect is also reproduced on-the-fly on map, so far allowing the user to display a subset of the data.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/QEFQR8oOYgFcqFx/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176105557-b6bf36f9-fe3c-4a28-b2e9-7e48d31eb70b.png" width="800px">
   <br>
   <i>Figure 1: Attribute table layout</i>
 </p>
@@ -17,7 +17,7 @@ The attribute table is an interactive workspace allowing to access the tabular d
 Only vector type views provide the ability to access their attribute table. They are identifiable in the data catalog by their green color (circle to the left of their title). Once a vector view is open, its attribute table can be accessed via the dedicated button in the options bar.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/LgWfhozTdGZztXr/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176105815-452d1485-7d96-4849-bf58-ba0603520a8d.png">
   <br>
   <i>Figure 2: Attribute table icon</i>
 </p>
@@ -34,7 +34,7 @@ To filter, please:
 The attribute table also allows users to filter the data by specifying conditions on multiple columns. To do so, simply repeat steps 1 to 3 for each column.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/SycYkAXK4Xvn1mn/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176108399-a90c7572-9c4c-4575-a2fb-278a611f4a08.gif">
 </p>
 
 Columns with an active filter are identifiable by the red color of the filter button.
@@ -53,7 +53,7 @@ Click on the header of the column. Depending on the type of your data, sorting w
 - numerical order (lower to higher OR higher to lower values)
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/AeaKC6OkNQewJqP/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176108513-c4726d76-f0d7-4383-b946-749bac07e008.gif">
 </p>
 
 ### How do I export the data I just filtered?
