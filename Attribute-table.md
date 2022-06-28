@@ -42,8 +42,9 @@ Columns with an active filter are identifiable by the red color of the filter bu
 A "Clear filter" button is present at the bottom of the modal panel to erase all filters and thus return the data to their initial state.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/nL1gs2fkJVqvflC/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176108955-363d0e8b-d534-4a5f-a8e1-6400c3470e6a.gif">
 </p>
+
 
 ### How can I sort the data?
 
