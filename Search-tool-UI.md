@@ -11,7 +11,7 @@ Users regardless of their privileges can access the `Search tool` from the left 
 5. a footer where the number of views matching the search criteria is displayed
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/Msr5mzjPLckY1MB/download" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/176604191-b1973b57-e335-494f-bf69-292a0fbe12f4.png" width=450>
   <br>
   <i>Figure 1: Search tool layout</i>
 </p>
@@ -23,7 +23,7 @@ Users regardless of their privileges can access the `Search tool` from the left 
 To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The `Search tool` is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a new character is added in the search field.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/Xx6ztWZYgQ5WIga/download" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/176605055-73ffe3eb-65ee-4edd-a258-93b1f7c063ea.gif" width=450>
   <br>
   <i>Figure 2: Full-text search</i>
 </p>
@@ -31,19 +31,19 @@ To perform a search, enter a series of keywords in the search field separated by
 ### Structure of a result
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/0ki8eIDx6qkBhac/download" width=400>
+  <img src="https://user-images.githubusercontent.com/19908801/176606319-3ac3f262-beb2-4cb3-95af-5ccaacd843a8.png" width=400>
   <br>
   <i>Figure 3: Result</i>
 </p>
 
-* orange: title of the view followed by text elements matching the search criteria
+* yellow: title of the view followed by text elements matching the search criteria
 * green: list of tools available for a view:
   1. `Direct link`: generates a share link to the view in a new tab
   2. `Metadata`: opens a panel containing the metadata of the view and the data source
   3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` (called temporary views in MapX) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` button (red circle in Figure 4).
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/exSJ3AkBHM7OEzC/download" width=400>
+  <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
   <br>
   <i>Figure 4: Shared view from the search tool (temporary views)</i>
 </p>
@@ -65,7 +65,7 @@ The `Advanced filtering options` allows users to filter the results of a search 
 5. type of view
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/hdmejay0aIMGwW9/download" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/176607907-5141bd47-2b26-4e03-b910-c6b8b6f5155c.gif" width=450>
   <br>
   <i>Figure 5: Filter from the advanced filtering options</i>
 </p>
@@ -75,17 +75,17 @@ The `Advanced filtering options` allows users to filter the results of a search 
 #### Filtering from the list of results
 
 Some items in the interface are dynamic and allow users to filter the results with a single click:
-* <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/XHdD2CxnCBpxzuT/download"> thematic keywords
-* <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/8zPXN34HEYBPIBo/download"> geographic keywords
-* <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/dOP4JgLzMA0aFzi/download"> type of view
-* <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/9Ltwabb2tbyVF9D/download"> start and <img style="float: right;" src="https://owncloud.unepgrid.ch/index.php/s/E36HnoUicdOXYpT/download"> end year
+* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176609625-efd62c1e-617a-47cb-b35a-5d4105fbb5bf.png"> GEMET thematic keywords
+* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608196-094eada9-d091-449d-b794-774a299a3102.png"> geographic keywords
+* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
+* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
 
 If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the `Advanced filtering options`.
 
-In the example below (Figure 6), a click on "Man-Made" triggers a filter equal to `keywords = "man-made"`.
+In the example below (Figure 6), a click on "Water quality" triggers a filter equal to `keywords GEMET = "Water quality"`.
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/fUgalTovUcEFF9t/download" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/176611577-6b5ebeb3-54e7-466a-8cfe-29695adb6dd9.gif" width=450>
   <br>
   <i>Figure 6: Filter from the list of results</i>
 </p>
