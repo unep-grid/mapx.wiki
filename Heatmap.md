@@ -78,7 +78,7 @@
 ```
 
 <p align="center">
-  <img src="https://owncloud.unepgrid.ch/index.php/s/wHceVEIDlGnBVkG/download">
+  <img src="https://user-images.githubusercontent.com/19908801/176601340-851ac340-c819-496f-9823-206a768e9f75.png">
   <br>
   <i>Figure 1: Edit style panel</i>
 </p>
