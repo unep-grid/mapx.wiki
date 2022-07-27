@@ -1,1 +1,0 @@
-#Multi users table edition in MapX : overview
