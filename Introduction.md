@@ -1,10 +1,9 @@
-# Introduction
-
 [MapX](https://www.mapx.org/) is an open-source online application which was initially developed by [UN Environment](https://www.unep.org/), the [World Bank](https://www.worldbank.org/en/home) and the [Global Resource Information Database](https://unepgrid.ch/en) (GRID-Geneva) to capitalize on the use of new digital technologies and cloud computing in the sustainable management of natural resources. One of the founding principles was to equalize information held by different stakeholders as a prerequisite to better dialogue, decision making and monitoring. MapX evolved from an initial focus on extractive resources to include a range of different resource types and themes (e.g. chemicals management, disaster risk reduction, biodiversity planning, land use planning, renewable energy and environmental security). Since January 1, 2020, the management of MapX was transferred to UNEP/GRID-Geneva.
 
-## Some facts about MapX
+## MapX highlights
 
 - Most of MapX content (tools or data) is publicly available without the need to register in the application.
+- As of September 21, 2022, nearly 1,700 public data layers have been published in MapX
 - It is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto.
 - No programming capacity is required for accessing geospatial data, conducting basic data analysis, and building story maps.
 - MapX has been optimized for low Internet bandwidths and connectivity.
