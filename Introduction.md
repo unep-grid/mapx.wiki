@@ -1,4 +1,4 @@
-[MapX](https://www.mapx.org/) is an open-source online application which was initially developed by [UN Environment](https://www.unep.org/), the [World Bank](https://www.worldbank.org/en/home) and the [Global Resource Information Database](https://unepgrid.ch/en) (GRID-Geneva) to capitalize on the use of new digital technologies and cloud computing in the sustainable management of natural resources. One of the founding principles was to equalize information held by different stakeholders as a prerequisite to better dialogue, decision making and monitoring. MapX evolved from an initial focus on extractive resources to include a range of different resource types and themes (e.g. chemicals management, disaster risk reduction, biodiversity planning, land use planning, renewable energy and environmental security). Since January 1, 2020, the management of MapX was transferred to UNEP/GRID-Geneva.
+[MapX](https://www.mapx.org/) is an open-source online application which was initially developed by [UN Environment Programme](https://www.unep.org/), the [World Bank](https://www.worldbank.org/en/home) and the [Global Resource Information Database](https://unepgrid.ch/en) (GRID-Geneva) to capitalize on the use of new digital technologies and cloud computing in the sustainable management of natural resources. One of the founding principles was to equalize information held by different stakeholders as a prerequisite to better dialogue, decision making and monitoring. MapX evolved from an initial focus on extractive resources to include a range of different resource types and themes (e.g. chemicals management, disaster risk reduction, biodiversity planning, land use planning, renewable energy and environmental security). Since January 1, 2020, the management of MapX was transferred to UNEP/GRID-Geneva.
 
 ## MapX highlights
 
@@ -8,7 +8,7 @@
 - No programming capacity is required for accessing geospatial data, conducting basic data analysis, and building story maps.
 - MapX has been optimized for low Internet bandwidths and connectivity.
 - MapX has been developed following interoperability standards.
-- An [SDK](https://github.com/unep-grid/map-x-mgl/tree/master/app/src/js/sdk/) has been developed to ease the integration of MapX into a webpage and to allow user interface customization.
+- A [Software Development Kit](https://github.com/unep-grid/map-x-mgl/tree/master/app/src/js/sdk/) (SDK) has been developed to ease the integration of MapX into a webpage and to allow user interface customization.
 - The source code is provided under [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) license.
 
 ## MapX key concepts
