@@ -1,17 +1,71 @@
 ### Training Material
 
-#### [1. Introduction](Introduction)
+#### 1. [Introduction](Introduction)
+
+- 1.1 [MapX highlights](Introduction#mapx-highlights)
+- 1.2 [MapX key concepts](Introduction#mapx-key-concepts)
 
 #### 2. MapX user interface
 
 - 2.1 Data catalog
-
+  - 2.4.1 Login
+  - 2.4.2 Filtering
+  - 2.4.3 Sorting and organizing
+  - 2.4.4 Language change
 - 2.2 Toolbox (basics)
-
+  - 2.2.1 Utilities
+  - 2.2.2 Theme configuration
+  - 2.2.3 MapX version and change-log
 - 2.3 [Search tool](Search-tool-UI)
-
 - 2.4 Menu bar
+  - 2.4.1 Navigation buttons
+  - 2.4.2 [Map composer](Map-composer)
+  - 2.4.3 [Draw tool](Draw-tool)
+  - 2.4.4 [Sharing manager](Sharing-Manager)
+  - 2.4.5 Highlight features
+  - 2.4.6 Others
 
-  - 2.4.1 [Map composer](Map-composer)
-  - 2.4.2 [Draw tool](Draw-tool)
-  - 2.4.3 [Sharing manager](Sharing-Manager)
+#### 3. Views
+
+- 3.1 Definition
+- 3.2 Badges
+- 3.3 Tools
+  - 3.3.1 Download
+  - 3.3.2 [Code template](Code-share)
+  - 3.3.3 [Attribute table](Attribute-table)
+  - 3.3.4 Others
+- 3.4 Query and filter data
+- 3.5 Dashboards
+  - 3.5.1 Interaction with dashboards
+  - 3.5.2 Development of dashboards
+- 3.6 Publication of new views
+- 3.7 Sharing views between projects
+
+#### 4. Metadata
+
+- 4.1 Structure
+- 4.2 Editing metadata
+
+#### 5. Sources
+
+- 5.1 Adding a new source
+  - 5.1.1 Supported formats
+  - 5.1.2 Drag and drop
+  - 5.1.3 Upload module
+- 5.2 Managing sources
+
+#### 6. Story maps
+
+- _To be completed_
+
+#### 7. Advanced tools
+
+- 7.1 Geometry validation
+- 7.2 Area intersection tools
+- 7.3 API SQL query maker
+
+#### 8. Project management
+
+- 8.1 Views panel organisation
+- 8.2 Project configuration
+- 8.3 Management of members/roles
