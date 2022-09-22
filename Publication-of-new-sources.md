@@ -124,7 +124,7 @@ You will be notified in two different ways when the upload process is completed:
   <img src="https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png" width=225>
 </p>
 
-## Tips and tricks
+## Tips & tricks
 
 ### ESRI Shapefiles import 
 
