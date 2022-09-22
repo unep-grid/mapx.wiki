@@ -48,45 +48,81 @@ For its part, the **Add a source layer** module offers a **reprojection option**
 
 ### Upload tool
 
-1. Click on the **Add a source layer** button in **Toolbox** and, then, specify (1) a name for your dataset and (2) -_optionally_- its EPSG code, (3) click on **Browse…**, (4) select the file to upload to MapX database, and (5) click on **Open**.
+Click on the **Add a source layer** button in the **Toolbox** and, then:
 
-![image](https://user-images.githubusercontent.com/30286565/186213288-eeaad01c-8655-4796-b6f5-622b55aab357.png)
-![image](https://user-images.githubusercontent.com/30286565/186213358-ebef2f90-8c2c-41c0-b5b5-b4ac055b1f2f.png)
+1. specify a name for your dataset
+2. set its EPSG code _[optional]_
+3. click on **Browse…**
+4. select the file to upload to the MapX database
+5. click on **Open**
 
-2. You will be notified in two different ways when the upload process is completed: 1 - a message will be sent to you in the MapX interface, and 2 - an email will be sent to your inbox.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186213288-eeaad01c-8655-4796-b6f5-622b55aab357.png" width=400>
+  <br>
+</p>
 
-![image](https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186213358-ebef2f90-8c2c-41c0-b5b5-b4ac055b1f2f.png" width=600>
+</p>
+
+You will be notified in two different ways when the upload process is completed:
+
+1. a message will be sent to you in the MapX interface
+2. an email will be sent to your inbox
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png" width=450>
+</p>
 
 ### Drag and drop
 
-1. Drag and drop your file from your computer to the map in MapX
+1. Drag and drop your file from your computer to the map in MapX.
 
-![image](https://user-images.githubusercontent.com/30286565/186212561-47574b02-ac95-45bd-89da-735d2e04364d.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212561-47574b02-ac95-45bd-89da-735d2e04364d.png" width=650>
+</p>
 
 2. A progress bar indicates the status of loading.
 
-![image](https://user-images.githubusercontent.com/30286565/186212546-544e519e-2388-41cb-81b1-7e2f5741d047.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212546-544e519e-2388-41cb-81b1-7e2f5741d047.png" width=1000>
+</p>
 
-3. Once your file is loaded, it will appear in the left panel on top of the list of views. An orange circle on the left side of the box, indicates that this specific type of view (item) is “Local GeoJSON”. It means that it is a dataset that was loaded in MapX and was temporarily saved in the local storage of your web browser. Your data can be viewed on map but a style cannot be associated with it.
+3. Once your file is loaded, it will appear in the data catalog on top of the list of views. An orange circle on the left side of the view indicates that its type is **Local GeoJSON**. This means that the data linked to the view has been temporarily stored in the local storage of your web browser and **not** in the MapX database.
 
-![image](https://user-images.githubusercontent.com/30286565/186212518-b284a777-6695-4f14-aea5-dfc4c81417cd.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212518-b284a777-6695-4f14-aea5-dfc4c81417cd.png" width=400>
+</p>
 
-4. To add your dataset as a source to MapX (your dataset will be stored in the MapX database) (1) click on the view corresponding to your dataset, and (2) click on **Upload**.
+4. To add your dataset as a source to MapX (your dataset will be stored in the MapX database):
 
-![image](https://user-images.githubusercontent.com/30286565/186212500-f1e74f2a-e3b2-43a0-bd01-899335696269.png)
+    1. click on the view corresponding to your dataset
+    2. click on **Upload**.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212500-f1e74f2a-e3b2-43a0-bd01-899335696269.png" width=200>
+</p>
 
 5. A pop-up appears. You must specify a name for your dataset and click on **Upload**.
 
-![image](https://user-images.githubusercontent.com/30286565/186212445-fe49444a-cd5d-4eb1-9d22-9f83717252b7.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212445-fe49444a-cd5d-4eb1-9d22-9f83717252b7.png" width=450>
+</p>
 
-6. You will be notified in two different ways when the upload process is completed: 1 - a message will be sent to you in the MapX interface, and 2 - an email will be sent to your inbox.
+6. You will be notified in two different ways when the upload process is completed:
 
-![image](https://user-images.githubusercontent.com/30286565/186212409-f5e10708-b491-4968-983a-89a0df313614.png)
+    1. a message will be sent to you in the MapX interface
+    2. an email will be sent to your inbox
 
-7. Once your dataset has been imported into the MapX database, it still appears in the left panel. If you want, you can delete the “Local GeoJSON” (view with the orange circle) by clicking on **Delete**, as your dataset is now stored in the database.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212409-f5e10708-b491-4968-983a-89a0df313614.png" width=450>
+</p>
 
-![image](https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png)
+7. Once your dataset has been imported into the MapX database, it still appears in the data catalog. To avoid duplicates, you can delete the **Local GeoJSON** by clicking on **Delete**.
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png" width=225>
+</p>
 
 ## Tips and tricks
 
