@@ -48,10 +48,11 @@
 
 #### 5. Sources
 
-- 5.1 Adding a new source
-  - 5.1.1 Supported formats
-  - 5.1.2 Drag and drop
-  - 5.1.3 Upload module
+- 5.1 [Publication of new sources](Publication-of-new-sources)
+  - 5.1.1 [Data preparation](Publication-of-new-sources#data-preparation)
+  - 5.1.2 [Supported formats](Publication-of-new-sources#supported-formats)
+  - 5.1.3 [Data publication](Publication-of-new-sources#data-publication)
+  - 5.1.4 [Tips & tricks](Publication-of-new-sources#tips-and-tricks)
 - 5.2 Managing sources
 
 #### 6. Story maps
