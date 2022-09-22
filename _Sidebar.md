@@ -1,6 +1,6 @@
 ### Training Material
 
-#### [1. Introduction](Introduction#public)
+#### [1. Introduction](Introduction)
 
 #### 2. MapX user interface
 
