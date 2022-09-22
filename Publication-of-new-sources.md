@@ -1,0 +1,147 @@
+## Data preparation
+
+Before adding a new source to MapX, it is necessary to prepare the spatial dataset to be compatible with the application. A  geographic information system (GIS) software such as [QGIS](https://www.qgis.org/en/site/) (cross-platform, free & open-source) or [ArcGIS Desktop](https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview) can be used to check the compatibility of your spatial dataset, to edit it and to convert it into another format if necessary.
+
+Users should pay attention that:
+- the geometries of the spatial dataset are valid
+- the attribute table is encoded in UTF-8
+- the columns of the attribute table are associated to the right data type (e.g. text attributes don't offer the same styling possibilities as numerical ones)
+- the dataset is stored in a format supported by MapX
+
+## Supported formats
+
+Here is a list of formats supported by MapX for importing and exporting data:
+
+Format | Import: drag and drop | Import: module | Export
+-- | -- | -- | --
+GeoJSON | yes | yes | yes
+GeoPackage *(vector only)* | no<sup>3</sup>  | yes | yes
+SQLite | no<sup>3</sup> | yes | yes
+KML | yes<sup>1</sup> | yes<sup>1</sup>  | yes<sup>1</sup>
+ESRI Shapefile | yes<sup>1</sup>| yes<sup>1</sup> | yes
+DXF | no<sup>3</sup> | yes<sup>1,</sup><sup>4</sup>  | yes<sup>1</sup>
+CSV *(tabular only)* | no<sup>3</sup> | yes<sup>1</sup>  | yes<sup>1</sup>
+GPX | yes<sup>1</sup> | yes<sup>1</sup> | no<sup>2</sup>
+
+<sup>1</sup> partial support, data could be altered, missing attribute, missing geometry<br>
+<sup>2</sup> driver error<br>
+<sup>3</sup> not yet available<br>
+<sup>4</sup> need SRS assignation
+
+### Types of geometry
+- Geometry primitives: Point, LineString & Polygon
+- Multipart geometries: MultiPoint, MultiLineString & MultiPolygon
+
+MapX only partially supports GeometryCollection. For this reason, the MapX team recommends that you do not use this type of geometry to upload your data into the platform.
+
+## Data publication
+
+_:warning: Sources are linked to the project in which they were uploaded and will only be accessible from there. Be careful to be in the right project when uploading sources._
+
+There are two different ways to upload datasets to a project in MapX:
+1. the **Add a source layer** tool (also called **Upload tool**)
+2. the **drag and drop** method
+
+The **drag and drop** method only allows to upload spatial datasets with a Spatial Reference System (SRS) equal to [WGS 84](https://epsg.io/4326) (EPSG:4326).
+
+For its part, the **Add a source layer** module offers a **reprojection option** which allows users to specify the SRS of their spatial dataset at upload time.
+
+### Upload tool
+
+1. Click on the **Add a source layer** button in **Toolbox** and, then, specify (1) a name for your dataset and (2) -_optionally_- its EPSG code, (3) click on **Browse…**, (4) select the file to upload to MapX database, and (5) click on **Open**.
+
+![image](https://user-images.githubusercontent.com/30286565/186213288-eeaad01c-8655-4796-b6f5-622b55aab357.png)
+![image](https://user-images.githubusercontent.com/30286565/186213358-ebef2f90-8c2c-41c0-b5b5-b4ac055b1f2f.png)
+
+2. You will be notified in two different ways when the upload process is completed: 1 - a message will be sent to you in the MapX interface, and 2 - an email will be sent to your inbox.
+
+![image](https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png)
+
+### Drag and drop
+
+1. Drag and drop your file from your computer to the map in MapX
+
+![image](https://user-images.githubusercontent.com/30286565/186212561-47574b02-ac95-45bd-89da-735d2e04364d.png)
+
+2. A progress bar indicates the status of loading.
+
+![image](https://user-images.githubusercontent.com/30286565/186212546-544e519e-2388-41cb-81b1-7e2f5741d047.png)
+
+3. Once your file is loaded, it will appear in the left panel on top of the list of views. An orange circle on the left side of the box, indicates that this specific type of view (item) is “Local GeoJSON”. It means that it is a dataset that was loaded in MapX and was temporarily saved in the local storage of your web browser. Your data can be viewed on map but a style cannot be associated with it.
+
+![image](https://user-images.githubusercontent.com/30286565/186212518-b284a777-6695-4f14-aea5-dfc4c81417cd.png)
+
+4. To add your dataset as a source to MapX (your dataset will be stored in the MapX database) (1) click on the view corresponding to your dataset, and (2) click on **Upload**.
+
+![image](https://user-images.githubusercontent.com/30286565/186212500-f1e74f2a-e3b2-43a0-bd01-899335696269.png)
+
+5. A pop-up appears. You must specify a name for your dataset and click on **Upload**.
+
+![image](https://user-images.githubusercontent.com/30286565/186212445-fe49444a-cd5d-4eb1-9d22-9f83717252b7.png)
+
+6. You will be notified in two different ways when the upload process is completed: 1 - a message will be sent to you in the MapX interface, and 2 - an email will be sent to your inbox.
+
+![image](https://user-images.githubusercontent.com/30286565/186212409-f5e10708-b491-4968-983a-89a0df313614.png)
+
+7. Once your dataset has been imported into the MapX database, it still appears in the left panel. If you want, you can delete the “Local GeoJSON” (view with the orange circle) by clicking on **Delete**, as your dataset is now stored in the database.
+
+![image](https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png)
+
+
+## Tips and tricks
+
+### ESRI Shapefiles import 
+
+1. Structure for a successful import
+
+    ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded in MapX. The files (at least: `.shp`, `.shx`, `.dbf` & `.prj`) should be located at the first level of the archive.
+
+    If the files are not at the top level of the zip archive, the importation process will end up with an error that will be forwarded to you by email and in MapX's interface.
+
+2. Column format might not be respected
+
+    In a ESRI Shapefile, the column format in the dbf file may not be respected in the data. This can be problematic during the upload process in MapX. In PostgreSQL, the table will be created according to what is specified in the dbf headers. If the data stored in the dbf doesn't respect the format, the upload will most certainly fail.
+
+    **Example**
+    - header: Shape_Area,N,19,11
+    - value found in the dbf: 62124125000.00000000000
+
+    **Solutions (user side)**
+    - open & save the dbf in `R`
+    - delete problematic columns for the ESRI Shapefile
+    - save the ESRI Shapefile in another format such as GeoPackage
+
+### Layer cleaning and simplification
+
+Mapping performance and visualization experience could be heavily impacted by the quality and shape of the uploaded data. The simpler and cleaner the layer is, the smoother the experience will be. Sometimes, complexity is not negotiable and simplification is only advisable at render time, at a given zoom level. MapX handle this automatically. In other cases, the data can be poorly optimized and can be simplified without losing any meaningful information. In all cases, it is recommended to pre-process the data to improve the final user experience. There is a lot of tools to help: any GIS software have solutions. However, some specialized tools outperform all others, in terms of simplicity, quality and speed.
+
+#### Mapshaper
+
+One of those tool that will help tremendously is [mapshaper](https://mapshaper.org). There is a lot of options and it has a nice GUI and a very performant command-line version. Here is a use case and a single command line to solve most of the issues encountered within a layer. 
+
+The layer `CobVeg_180615.shp` has > 100'000 features, 75 classes in the main attribute (`Simbolo`), ~10 attributes and many polygons are vectorised rasters, at high resolution. The original file size is > 600MB. There are also encoding issues and line artefacts in many polygons. The strategy will be to simplify the arcs as much as possible without losing data and merge all geometries into a multi-features per class, and then convert back into cleaned single features. MapX requires data to have a specific projection type. Our layer has a `.prj' file, so we can handle the re-projection in the same step: 
+
+```sh 
+mapshaper-xl \
+  CobVeg_180615.shp \
+  -simplify 20% keep-shapes \
+  -dissolve Simbolo copy-fields=Simbolo,CobVeg2013 \
+  -explode \
+  -clean \
+  -proj EPSG:4326 \
+  -o out/mapa_cobertura_vegetal_2015.shp
+```
+-> ~100'000 features, ~ 137MB
+
+The option -explode is not required, but the upload and validation will be slower. However, the rendering time online for the end user will be faster : 
+
+```sh 
+mapshaper-xl \
+  CobVeg_180615.shp \
+  -simplify 20% keep-shapes \
+  -dissolve Simbolo copy-fields=Simbolo,CobVeg2013 \
+  -clean \
+  -proj EPSG:4326 \
+  -o out/mapa_cobertura_vegetal_2015.shp
+```
+-> ~75 multi features,  ~ 132MB
