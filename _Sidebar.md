@@ -5,13 +5,13 @@
 - 1.1 [MapX highlights](Introduction#mapx-highlights)
 - 1.2 [MapX key concepts](Introduction#mapx-key-concepts)
 
-#### 2. MapX user interface
-
+#### 2. [MapX user interface](MapX-user-interface)
 - 2.1 Data catalog
-  - 2.4.1 Login
-  - 2.4.2 Filtering
-  - 2.4.3 Sorting and organizing
-  - 2.4.4 Language change
+  - 2.4.1 [Project](MapX-user-interface#project)
+  - 2.4.2 [Login](MapX-user-interface#login)
+  - 2.4.3 [Language change](MapX-user-interface#language-of-the-interface)
+  - 2.4.4 [Filtering](MapX-user-interface#filtering-views)
+  - 2.4.5 [Sorting and organizing](MapX-user-interface#sorting-views)
 - 2.2 Toolbox (basics)
   - 2.2.1 Utilities
   - 2.2.2 Theme configuration
