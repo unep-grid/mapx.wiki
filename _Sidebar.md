@@ -6,7 +6,7 @@
 - 1.2 [MapX key concepts](Introduction#mapx-key-concepts)
 
 #### 2. [MapX user interface](MapX-user-interface)
-- 2.1 Data catalog
+- 2.1 [Data catalog](MapX-user-interface#data-catalog)
   - 2.4.1 [Project](MapX-user-interface#project)
   - 2.4.2 [Login](MapX-user-interface#login)
   - 2.4.3 [Language change](MapX-user-interface#language-of-the-interface)
