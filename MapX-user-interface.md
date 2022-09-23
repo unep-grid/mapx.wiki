@@ -47,7 +47,16 @@ No password to remember! To login in MapX, users only have to provide their emai
   <i>Figure 4: Login panel</i>
 </p>
 
-### Interface language
+### Language of the interface
 
-Available languages can be changed with a simple click. This will show the interface translated but the data will remain in the language in which they were compiled by the publishers.
+The MapX user interface is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto. It can be changed simply by clicking on the dedicated button (Figure 5). Note that only the interface is translated into these languages. The data itself remains in the language provided by the publishers.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/191956765-8a3e154a-8698-4ac3-8576-86c2dfeb9985.png" width=600>
+  <br>
+  <i>Figure 5: Language panel</i>
+</p>
+
+
+
 
