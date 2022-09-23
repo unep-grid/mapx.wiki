@@ -57,6 +57,6 @@ The MapX user interface is currently available in all the UN's six official lang
   <i>Figure 5: Language panel</i>
 </p>
 
+### Data catalog
 
-
-
+In a project, the data catalog is available in the **Project’s views** tab. The list of views in the data catalog depends on the user's role in the project. Each of these views can be consulted by clicking either on its title or on the colored circle next to the title. This action will display the geospatial layer on the map and will expose data specific functionalities and settings to the users. Views in catalog can be filtered by keyword(s) or using one of the available filters under **Advanced filter**.
