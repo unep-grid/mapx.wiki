@@ -1,1 +1,0 @@
-A complete FAQ is available on the MapX website and can be accessed from this link: [https://www.mapx.org/faq/](https://www.mapx.org/faq/).
