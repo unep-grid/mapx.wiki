@@ -70,3 +70,11 @@
 - 8.1 Views panel organisation
 - 8.2 Project configuration
 - 8.3 Management of members/roles
+
+#### 9. Information for developers
+
+- 9.1 [How to contribute](How-to-contribute)
+- 9.2 [Upgrade Docker images](Upgrade-Docker-images)
+- 9.3 [Search tool API](Search-tool-API)
+- 9.4 [URL parameters](URL-parameters)
+- 9.5 [SDK recipes](SDK-recipes)
