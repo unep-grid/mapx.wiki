@@ -45,6 +45,5 @@ Once the creation of the dataset is done, users can click on <img src="https://u
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176112205-3d31c4ee-4cc0-4699-b1f0-bd86e09cf830.gif">
   <br>
-  <i>Figure 4: 
-Creating a dataset with the Draw tool.</i>
+  <i>Figure 4: Creating a dataset with the Draw tool.</i>
 </p>
