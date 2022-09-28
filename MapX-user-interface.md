@@ -127,3 +127,53 @@ The **Search tool** enables users to do a full-text search on the MapX public ca
 
 The **Search tool** and its use are documented in detail [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-UI).
 
+## Menu bar
+
+The right-side **Menu bar** contains the **Navigation buttons** that allow interaction with the map and provides access to some of the MapX tools. All of these buttons/tools are accessible to users regardless of their role in MapX.
+
+### Navigation buttons
+
+|Button                                                                                                    |Description                                                                                          |
+|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+|![](https://user-images.githubusercontent.com/19908801/192723136-e42c0bea-8ea1-4660-8683-8eb23402eca9.png)|Restore default map northing and tilting                                                             |
+|![](https://user-images.githubusercontent.com/19908801/192728411-74d9b63c-ad2e-4afc-b51f-c2742c6ed5d8.png)|Zoom in                                                                                              |
+|![](https://user-images.githubusercontent.com/19908801/192729630-354499a8-b900-4262-b67e-4ba44e9f2f99.png)|Zoom out                                                                                             |
+|![](https://user-images.githubusercontent.com/19908801/192728420-e5a14b8d-4989-4879-b1e8-ffc9f51b6509.png)|Rotate the map to the left                                                                           |
+|![](https://user-images.githubusercontent.com/19908801/192728421-e4465951-d54c-4a56-8416-0bdfc732aad0.png)|Rotate the map to the right                                                                          |
+|![](https://user-images.githubusercontent.com/19908801/192728430-6f2a923d-5748-44c1-8d05-b9c83df85c07.png)|Enable/disable 3D terrain mode in the map                                                            |
+|![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png)|Enable/disable the aerial photography theme                                                          |
+|![](https://user-images.githubusercontent.com/19908801/192728440-d2d0cb9a-fb24-4f6e-9d3f-ccc0bb36627b.png)|Change MapX theme. This will change the appearance of the basemap as well as the MapX user interface.|
+
+### Tools
+
+|Button                                                                                                    |Description                                                                                          |Link to the specific documentation                                 |
+|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
+|![](https://user-images.githubusercontent.com/19908801/192738448-dfc2cab9-c3dc-42f3-8e60-31393b1e4725.png)|Map composer                                                                                         |[link](https://github.com/unep-grid/map-x-mgl/wiki/Map-composer)   |
+|![](https://user-images.githubusercontent.com/19908801/192738455-657b2f83-bebe-470b-9ec0-c5be48e73314.png)|Draw tool                                                                                            |[link](https://github.com/unep-grid/map-x-mgl/wiki/Draw-tool)      |
+|![](https://user-images.githubusercontent.com/19908801/192738456-9ab68d3d-9c19-4af5-82b1-56c93515e2fa.png)|Sharing manager                                                                                      |[link](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager)|
+|![](https://user-images.githubusercontent.com/19908801/192738450-cf09b822-cce9-419c-ba5a-14a21c30a3ec.png)|Highlight vector features                                                                            |link                                                           |
+
+### Others
+
+|Button                                                                                                    |Description                                                                                          |
+|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+|![](https://user-images.githubusercontent.com/19908801/192728425-6a463947-2428-42b1-a89b-0e0ae84cf9b8.png)|Enable/disable fullscreen mode                                                                       |
+|![](https://user-images.githubusercontent.com/19908801/192728438-143cd675-94a1-4067-b1cd-27742b1ebb31.png)|Geolocalize tool (zoom to user location)                                                             |
+|![](https://user-images.githubusercontent.com/19908801/192728443-ee333ecd-45ba-4802-80a9-884f80fcb234.png)|Terms of use                                                                                         |
+|![](https://user-images.githubusercontent.com/19908801/192728446-ce622239-1733-4a53-b957-61cb7cda42cf.png)|Report a bug / feature request (link to the MapX GitHub repository)                                  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
