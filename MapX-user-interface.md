@@ -157,7 +157,7 @@ In addition to the navigation buttons, some interactions with the map can also b
 |![](https://user-images.githubusercontent.com/19908801/192738448-dfc2cab9-c3dc-42f3-8e60-31393b1e4725.png)|Map composer                                                                                         |[link](https://github.com/unep-grid/map-x-mgl/wiki/Map-composer)   |
 |![](https://user-images.githubusercontent.com/19908801/192738455-657b2f83-bebe-470b-9ec0-c5be48e73314.png)|Draw tool                                                                                            |[link](https://github.com/unep-grid/map-x-mgl/wiki/Draw-tool)      |
 |![](https://user-images.githubusercontent.com/19908801/192738456-9ab68d3d-9c19-4af5-82b1-56c93515e2fa.png)|Sharing manager                                                                                      |[link](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager)|
-|![](https://user-images.githubusercontent.com/19908801/192738450-cf09b822-cce9-419c-ba5a-14a21c30a3ec.png)|Highlight vector features                                                                            |link                                                           |
+|![](https://user-images.githubusercontent.com/19908801/192738450-cf09b822-cce9-419c-ba5a-14a21c30a3ec.png)|Highlight vector features                                                                            |[link](https://github.com/unep-grid/map-x-mgl/wiki/Highlight-vector-features)                                                           |
 
 ### Others
 
@@ -167,19 +167,3 @@ In addition to the navigation buttons, some interactions with the map can also b
 |![](https://user-images.githubusercontent.com/19908801/192728438-143cd675-94a1-4067-b1cd-27742b1ebb31.png)|Geolocalize tool (zoom to user location)                                                             |
 |![](https://user-images.githubusercontent.com/19908801/192728443-ee333ecd-45ba-4802-80a9-884f80fcb234.png)|Terms of use                                                                                         |
 |![](https://user-images.githubusercontent.com/19908801/192728446-ce622239-1733-4a53-b957-61cb7cda42cf.png)|Report a bug / feature request (link to the MapX GitHub repository)                                  |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
