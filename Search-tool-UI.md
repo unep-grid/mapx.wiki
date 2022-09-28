@@ -1,8 +1,8 @@
-The `Search tool` enables users to do a full-text search on the MapX public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e. publisher, admin).
+The **Search tool** enables users to do a full-text search on the **MapX** public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e. publisher, admin).
 
 ## General description
 
-Users regardless of their privileges can access the `Search tool` from the left panel by clicking on the `🔍 Catalog` tab. The tool consists of five elements:
+Users regardless of their privileges can access the **Search tool** from the left panel by clicking on the **🔍 Catalog** tab. The tool consists of five elements:
 
 1. a field where search keywords can be specified
 2. a button to reset the search criteria
@@ -16,11 +16,11 @@ Users regardless of their privileges can access the `Search tool` from the left 
   <i>Figure 1: Search tool layout</i>
 </p>
 
-:information_source: In the `Project's views` tab, the search field allows users to filter views within the current project, while the `Search tool` available in the `🔍 Catalog` tab allows users to search the MapX public catalog (cross-projects).
+:information_source: In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **🔍 Catalog** tab allows users to search the **MapX** public catalog (cross-projects).
 
 ## How do I use the Search tool?
 
-To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The `Search tool` is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a new character is added in the search field.
+To perform a search, enter a series of keywords in the search field separated by a space. These keywords can be related to a specific topic, a geographic entity (e.g. country, region) or even a date. The **Search tool** is dynamic meaning that the list of views matching the search criteria is re-evaluated each time a new character is added in the search field.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176605055-73ffe3eb-65ee-4edd-a258-93b1f7c063ea.gif" width=450>
@@ -38,9 +38,9 @@ To perform a search, enter a series of keywords in the search field separated by
 
 * yellow: title of the view followed by text elements matching the search criteria
 * green: list of tools available for a view:
-  1. `Direct link`: generates a share link to the view in a new tab
-  2. `Metadata`: opens a panel containing the metadata of the view and the data source
-  3. `Display on map`: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the `Search tool` (called temporary views in MapX) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the `Remove / unlink this temporary view` button (red circle in Figure 4).
+  1. **Direct link**: generates a share link to the view in a new tab
+  2. **Metadata**: opens a panel containing the metadata of the view and the data source
+  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in **MapX**) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in Figure 4).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
@@ -53,11 +53,11 @@ To perform a search, enter a series of keywords in the search field separated by
 
 ### How can I filter the results?
 
-There are two methods to filter the results returned by the search tool: the advanced filtering options and dynamic items in the list of results. Whatever method is used, filters can be combined to reduce the list of results. When a filter is activated, a red circle is displayed in the upper right corner of the `Advanced filtering options` button and matching items in the list of results are underlined.
+There are two methods to filter the results returned by the **Search tool**: the advanced filtering options and dynamic items in the list of results. Whatever method is used, filters can be combined to reduce the list of results. When a filter is activated, a red circle is displayed in the upper right corner of the **Advanced filtering options** button and matching items in the list of results are underlined.
 
 #### Advanced filtering options
 
-The `Advanced filtering options` allows users to filter the results of a search according to five different criteria:
+The **Advanced filtering options** allows users to filter the results of a search according to five different criteria:
 1. temporal range: start and end year can be defined independently
 2. thematic keywords
 3. thematic keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/about/) thesaurus
@@ -70,7 +70,7 @@ The `Advanced filtering options` allows users to filter the results of a search 
   <i>Figure 5: Filter from the advanced filtering options</i>
 </p>
 
-:information_source: Advanced users can make more precise filters on dates (all those recorded in the views metadata) than with the temporal range by activating the `Advanced filtering by date` option.
+:information_source: Advanced users can make more precise filters on dates (all those recorded in the views metadata) than with the temporal range by activating the **Advanced filtering by date** option.
 
 #### Filtering from the list of results
 
@@ -80,7 +80,7 @@ Some items in the interface are dynamic and allow users to filter the results wi
 * <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
 * <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
 
-If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the `Advanced filtering options`.
+If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the **Advanced filtering options**.
 
 In the example below (Figure 6), a click on "Water quality" triggers a filter equal to `keywords GEMET = "Water quality"`.
 
