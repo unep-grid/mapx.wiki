@@ -1,4 +1,4 @@
-Most forms in MapX allow their content to be easily copied and pasted from the GUI to save time when publishing data, styling views, or even creating story maps.
+Most forms in **MapX** allow their content to be easily copied and pasted from the GUI to save time when publishing data, styling views, or even creating story maps.
 
 The <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176109831-b0f6ec8c-9d1d-4f6a-8b56-50143a70c2f9.png" height="15"> icon allows you to access the JSON code of an entire form or a specific section, to copy it and then to paste it at the desired location.
 
@@ -35,4 +35,4 @@ For metadata replication, the `Attributes description` and `Alias for attributes
 </p>
 
 
-In the story map editor, the different sections of a step can be copied to be reused later. This is particularly useful for keeping the position of the map from one step to another and for reproducing the map animations or the layout of a step.
+In the **Story map editor**, the different sections of a step can be copied to be reused later. This is particularly useful for keeping the position of the map from one step to another and for reproducing the map animations or the layout of a step.
