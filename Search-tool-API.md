@@ -1,16 +1,16 @@
-The MapX Search tool API was built on top of [MeiliSearch](https://www.meilisearch.com/), an open source ([MIT License](https://github.com/meilisearch/MeiliSearch/blob/release-v0.21.0/LICENSE)) search-engine.
+The **MapX Search tool API** was built on top of [MeiliSearch](https://www.meilisearch.com/), an open source ([MIT License](https://github.com/meilisearch/MeiliSearch/blob/release-v0.21.0/LICENSE)) search-engine.
 
-The [configuration](https://github.com/unep-grid/map-x-mgl/blob/master/api/modules/search/config.js) of MeiliSearch specific to MapX as well as an example of API usage are described in this document.
+The [configuration](https://github.com/unep-grid/map-x-mgl/blob/master/api/modules/search/config.js) of MeiliSearch specific to **MapX** as well as an example of `API` usage are described in this document.
 
-⚠ Take a few minutes to read the [MeiliSearch documentation](https://docs.meilisearch.com/), you'll find everything you need to learn about the search-engine and its use.
+⚠️ Take a few minutes to read the [MeiliSearch documentation](https://docs.meilisearch.com/), you'll find everything you need to learn about the search-engine and its use.
 
 ## How to use the MapX search tool via the API?
 
-The Search tool `API key` and `host` required to search the MapX public data catalog from the API can be retrieved in the `toolbox` -> `Get search API Key and configuration`. To access this information, you must be logged into MapX with a valid account.
+The **Search tool** `API key` and `host` required to search the **MapX** public data catalog from the `API` can be retrieved in the **Toolbox** -> **Get search API Key and configuration**. To access this information, you must be logged into MapX with a valid account.
 
-The `index` referencing MapX public views used in the query is dependent on the language of the search (see next section for more details).
+The `index` referencing **MapX** public views used in the query is dependent on the language of the search (see next section for more details).
 
-Once all parameters have been retrieved, it is possible to query the API like this (basic example using `cURL`):
+Once all parameters have been retrieved, it is possible to query the `API` like this (basic example using `cURL`):
 
 ```sh
 curl '<search engine host>/indexes/<index>/search' \
@@ -30,13 +30,13 @@ curl '<search engine host>/indexes/<index>/search' \
 --compressed > index.json;
 ```
 
-⚠  The number of requests per user is limited during a specific time range. If the limit is reached, request will be denied until the next time-frame.
+⚠️ The number of requests per user is limited during a specific time range. If the limit is reached, request will be denied until the next time-frame.
 
 ## Indexes
 
-Indexes referencing MapX public views are updated hourly using a automatic [routine](https://github.com/unep-grid/map-x-mgl/blob/master/api/routines.js). This means that a newly created view will appear in the MapX Search tool only after the execution of the next routine. The same reasoning applies to view deletion.
+Indexes referencing **MapX** public views are updated hourly using a automatic [routine](https://github.com/unep-grid/map-x-mgl/blob/master/api/routines.js). This means that a newly created view will appear in the **MapX Search tool** only after the execution of the next routine. The same reasoning applies to view deletion.
 
-An index is generated per language supported by MapX thus allowing users to specify the language when searching. When generating indexes from the database, if a field in the view or source metadata is not filled in for a given language, the fallback is English.
+An index is generated per language supported by **MapX** thus allowing users to specify the language when searching. When generating indexes from the database, if a field in the view or source metadata is not filled in for a given language, the fallback is English.
 
 Indexes (format = `views_{language ISO 639-1 codes}`) are available for the following languages:
 
@@ -55,7 +55,7 @@ Indexes (format = `views_{language ISO 639-1 codes}`) are available for the foll
 
 `searchableAttributes` designates the fields that are searchable in the indexes.
 
-In MapX, some fields are more relevant to search than others. The attributes' order in `searchableAttributes` determines their impact on relevancy, from most impactful to least.
+In **MapX**, some fields are more relevant to search than others. The attributes' order in `searchableAttributes` determines their impact on relevancy, from most impactful to least.
 
 ```js
 searchableAttributes: [
@@ -88,7 +88,7 @@ searchableAttributes: [
 ]
  ```
 
- In MapX metadata, it is possible that some date fields were not filled in by publishers. This would have had a negative impact when filtering results by date in the MapX UI. In our initial tests, many views were not returned thus distorting the search. Therefore, the MapX team decided to generate new date fields to overcome this situation:
+ In **MapX** metadata, it is possible that some date fields were not filled in by publishers. This would have had a negative impact when filtering results by date in the **MapX UI**. In our initial tests, many views were not returned thus distorting the search. Therefore, the **MapX** team decided to generate new date fields to overcome this situation:
 
 ```sql
 LEAST(
@@ -190,7 +190,7 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 |source_released_at   |Creation date of the source                                                                                                                                            |integer  |
 |source_modified_at   |Last modified date of the source                                                                                                                                       |integer  |
 |range_start_at       |Start date of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                    |integer  |
-|range_end_at         |End date of the time range(see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                       |integer  |
+|range_end_at         |End date of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                       |integer  |
 |range_start_at_year  |Start year of the time range                                                                                                                                           |integer  |
 |range_end_at_year    |End year of the time range                                                                                                                                             |integer  |
 |range_years          |List of years between `range_start_at_year`and `range_end_at_year`                                                                                                     |[integer]|
@@ -207,8 +207,3 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 |origin               |Origin of the view coded as follows: project = the view was published in this project; exported or imported = the view has been shared to this project                 |string   |
 |id_project           |Project id                                                                                                                                                             |string   |
 |description          |Project description                                                                                                                                                    |string   |
-
-
-***
-
-Contact us in case of technical questions: info@mapx.org 
