@@ -14,13 +14,13 @@
   - 2.4.5 [Sorting and organizing](MapX-user-interface#sorting-views)
 - 2.2 [Toolbox (basics)](MapX-user-interface#toolbox-basics)
 - 2.3 [Search tool](Search-tool-UI)
-- 2.4 Menu bar
-  - 2.4.1 Navigation buttons
+- 2.4 [Menu bar](MapX-user-interface#menu-bar)
+  - 2.4.1 [Navigation buttons](MapX-user-interface#navigation-buttons)
   - 2.4.2 [Map composer](Map-composer)
   - 2.4.3 [Draw tool](Draw-tool)
   - 2.4.4 [Sharing manager](Sharing-Manager)
-  - 2.4.5 Highlight features
-  - 2.4.6 Others
+  - 2.4.5 Highlight vector features
+  - 2.4.6 [Others](MapX-user-interface#others)
 
 #### 3. Views
 
