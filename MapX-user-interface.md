@@ -144,6 +144,12 @@ The right-side **Menu bar** contains the **Navigation buttons** that allow inter
 |![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png)|Enable/disable the aerial photography theme                                                          |
 |![](https://user-images.githubusercontent.com/19908801/192728440-d2d0cb9a-fb24-4f6e-9d3f-ccc0bb36627b.png)|Change MapX theme. This will change the appearance of the basemap as well as the MapX user interface.|
 
+In addition to the navigation buttons, some interactions with the map can also be done via mouse and keyboard:
+- Dragging through the map can be performed by clicking the left button of the mouse and moving the pointer. 
+- Zoom can be performed by scrolling the mouse’s wheel. 
+- Clicking `Shift` and dragging with the mouse allows selecting an area where to zoom in.
+- Clicking the right button of the mouse (or clicking `Ctrl` and clicking the left mouse button) and moving the pointer allows the map to be tilted and rotated.
+
 ### Tools
 
 |Button                                                                                                    |Description                                                                                          |Link to the specific documentation                                 |
