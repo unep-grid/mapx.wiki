@@ -95,7 +95,7 @@ The toolbox offers users a series of tools for creating and editing content in M
   <i>Figure 8: Toolbox basic tools</i>
 </p>
 
-1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e. https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
+1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e., https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
 2. **Clear cached data**: This tool allows to remove all cached data set by MapX, including map tiles, GeoJSON layers, drafts, WMS responses, summaries and custom scripts. This tool will only impact data stored in the user's browser. No data will be removed server side.
 3. **Reset default panel sizes**: Panels and menu bars can be resized in MapX. All modifications made by the users are cached in their browser to keep them from session to session. This tool simply allows users to reset the interface of MapX.
 4. **Get search API key and configuration**: All the information to use the MapX search tool API is provided in this tool. The API technical documentation is available [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API).
@@ -114,3 +114,16 @@ The toolbox offers users a series of tools for creating and editing content in M
   <br>
   <i>Figure 10: MapX changelog</i>
 </p>
+
+## Search tool
+
+The **Search tool** enables users to do a full-text search on the MapX public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e., publisher, admin).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/192721095-66804104-50ee-403a-be58-2df99b857485.png" width=450>
+  <br>
+  <i>Figure 11: Search tool</i>
+</p>
+
+The **Search tool** and its use are documented in detail [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-UI).
+
