@@ -12,10 +12,7 @@
   - 2.4.3 [Language change](MapX-user-interface#language-of-the-interface)
   - 2.4.4 [Filtering](MapX-user-interface#filtering-views)
   - 2.4.5 [Sorting and organizing](MapX-user-interface#sorting-views)
-- 2.2 Toolbox (basics)
-  - 2.2.1 Utilities
-  - 2.2.2 Theme configuration
-  - 2.2.3 MapX version and change-log
+- 2.2 [Toolbox (basics)](MapX-user-interface#toolbox-basics)
 - 2.3 [Search tool](Search-tool-UI)
 - 2.4 Menu bar
   - 2.4.1 Navigation buttons
