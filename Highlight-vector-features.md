@@ -1,0 +1,27 @@
+This **Highlight vector features** tool enables users to identify areas where several layers overlap. The tool draws a highlight over the overlapping data on map and shadows the rest of the data. The tool only accepts vector tiles views as input data, but it is fully responsive to any change to the data displayed on map through filtering processes.
+
+## How do I use the Highlight vector features tool?
+
+Before activating the tool from the **Menu bar** (Figure 1), define the “highlight mode” - minimum number of overlapping layers to be highlighted - in the **Toolbox** (Figure 2) and activate the views that you want to overlap.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/192745194-ad307ce5-ec7a-48ee-83eb-41b6465addcf.png" width="800px">
+  <br>
+  <i>Figure 1: Highlight vector features tool</i>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/192744376-bfede7a0-3098-4c64-bbdc-da0fbba256d6.png" width="400px">
+  <br>
+  <i>Figure 2: Highlight tool configuration</i>
+</p>
+
+The tool additionally offers an option to estimate the overlapping area (Figure 3). Values are updated automatically when the position or the zoom in the map are modified by the users.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/192748937-74d1c7b5-9b41-45e9-a085-ac06bd43aa34.png" width="600px">
+  <br>
+  <i>Figure 3: Area estimation</i>
+</p>
+
+⚠️ This tool should be used as a preliminary investigation tool. It uses the approximated area of spatial features and is therefore not suitable for reporting. 
