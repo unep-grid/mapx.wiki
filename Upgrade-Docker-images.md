@@ -2,7 +2,7 @@
 
 ## Upgrade instructions
 
-:warning: Commands below expect a MapX stack running with docker-compose :warning:
+:warning: Commands below expect a **MapX** stack running with docker-compose :warning:
 
 1. Shutdown services
 ```sh
@@ -19,20 +19,19 @@ docker-compose down
 # Start pg service and wait for the service to be listening ~ 1 min
 docker-compose up -d pg
 
-# Dump postgres entire cluster ~ 20-50 min for 11 GB ( -c = clean db instruction, used at re-import time ) 
+# Dump PostgreSQL entire cluster ( -c = clean db instruction, used at re-import time ) 
 docker-compose exec pg pg_dumpall -U postgres -c | gzip > {filename}.gz
 
 # Alternative with uncompressed output
 # docker-compose exec pg pg_dumpall -U postgres -c  > {filename}.sql
 
-
 # Shut down pg
 docker-compose stop pg
 ```
 
-3. Move the postgres data folder
+3. Move the `postgres` data folder
 
-The data folder of postgres must be empty when the volume is imported in the new container. That folder could be moved or simply removed.
+The `postgres` data folder must be empty when the volume is imported in the new container. That folder could be moved or simply removed.
 
 ```sh
 # Move / backup the postgres data folder.
@@ -42,7 +41,6 @@ docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/post
 
 # Alternatively, using a folder. With a shared folder named "_shared", just do :
 # mv _shared/postgres _shared/postgres_orig
-
 ```
 
 4. Update Docker image in the file `docker-compose.yml`
@@ -53,16 +51,16 @@ docker run --rm -v {your shared volume name}:/shared alpine:3.12 mv /shared/post
 ...
 ```
 
-5. Restart pg service and reimport dump
+5. Restart `pg` service and re-import dump
 
 ```sh
 # Instantiate pg & wait for the db to be ready ~1 min
 docker-compose up -d pg
 
-# Re import archive file (-T = no TTY)
+# Import archive file (-T = no TTY)
 gunzip < {filename}.gz | docker-compose exec -T pg psql -U postgres -d mapx
 
-# Import uncompressed sql to psql. 
+# Import uncompressed sql file 
 # cat {filename}.sql | docker-compose exec -T pg psql -U postgres -d mapx
 ```
 
@@ -74,10 +72,7 @@ docker-compose up
 
 ## Known Issues / Errors
 
-
-
-
-When You encounter errors due to PostGIS upgrade:
+When You encounter errors due to **PostGIS** upgrade:
 
 ```sh
 ERROR: could not get commit timestamp data
