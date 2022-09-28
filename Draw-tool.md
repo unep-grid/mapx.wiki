@@ -1,8 +1,8 @@
-The `Draw tool` enables users to create new datasets by drawing features on the map, to download them once saved and to added them to the current project if their privileges allow it (i.e. publisher, admin).
+The **Draw tool** enables users to create new datasets by drawing features on the map, to download them once saved and to added them to the current project if their privileges allow it (i.e. publisher, admin).
 
 ## How to create a new vector layer from scratch in MapX?
 
-Users regardless of their privileges can access the `Draw tool` from the tool bar located in the top-right corner of the application (red circle in Figure 1).
+Users regardless of their privileges can access the **Draw tool** from the tool bar located in the top-right corner of the application (red circle in Figure 1).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176111843-6ae6a1bd-cbb9-41c7-ac7f-ccca6da13f42.png">
@@ -19,7 +19,7 @@ Once the tool is activated, users must first choose the type of geometries that 
   <i>Figure 2: Draw tool options</i>
 </p>
 
-1. Open/close the `Draw tool`.
+1. Open/close the **Draw tool**.
 2. Add a feature to the dataset. Each feature is drawn independently of the others using the cursor. For lines and polygons, a double click ends the editing of the element. :warning: _The icon of this button varies according to the type of geometry selected._
 3. Add a circle to the dataset by defining its radius in kilometers and its center. :warning: _Only available for polygon layers._
 4. Combine selected geometries.
