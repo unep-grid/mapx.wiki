@@ -1,6 +1,4 @@
-_For optimal use of the tool, we recommend using the latest version of Google Chrome._
-
-MapX enables users to access the attribute table of vector views from the data catalog. This tool allows users to filter the data in the map dynamically using multiple conditions and extract data (filtered or not) in CSV format.
+**MapX** enables users to access the attribute table of vector views from the data catalog. This tool allows users to filter the data in the map dynamically using multiple conditions and extract data (filtered or not) in CSV format.
 
 ## General description
 
@@ -29,7 +27,7 @@ The filter system is very similar to the solution offered in softwares such as M
 To filter, please:
 1) select a filter condition
 2) provide a value that can be either numeric or textual
-3) define a second condition if needed. Use logical operators "AND" or "OR" to define the logical relation between the selected conditions (more information [here](https://www.ibm.com/support/knowledgecenter/en/SSLVMB_24.0.0/spss/base/syn_transformation_expressions_and_or_logical_operators.html)).
+3) define a second condition if needed. Use logical operators `AND` or `OR` to define the logical relation between the selected conditions (more information [here](https://www.ibm.com/support/knowledgecenter/en/SSLVMB_24.0.0/spss/base/syn_transformation_expressions_and_or_logical_operators.html)).
 
 The attribute table also allows users to filter the data by specifying conditions on multiple columns. To do so, simply repeat steps 1 to 3 for each column.
 
@@ -39,7 +37,7 @@ The attribute table also allows users to filter the data by specifying condition
 
 Columns with an active filter are identifiable by the red color of the filter button.
 
-A "Clear filter" button is present at the bottom of the modal panel to erase all filters and thus return the data to their initial state.
+A **Clear filter** button is present at the bottom of the modal panel to erase all filters and thus return the data to their initial state.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/177480874-91d61ed3-3559-4526-91d9-0b10d6e2f7ec.gif">
@@ -59,4 +57,4 @@ Click on the header of the column. Depending on the type of your data, sorting w
 
 ### How do I export the data I just filtered?
 
-Once ready, click on the button “Export CSV” located at the bottom of the modal panel to export your data in CSV format. If the button is grayed out, it means that the data license does not allow data to be downloaded. The file should be available in the “download” folder of your device.
+Once ready, click on the button **Export CSV** located at the bottom of the modal panel to export your data in CSV format. If the button is grayed out, it means that the data license does not allow data to be downloaded. The file should be available in the download folder of your device.
