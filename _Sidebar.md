@@ -19,7 +19,7 @@
   - 2.4.2 [Map composer](Map-composer)
   - 2.4.3 [Draw tool](Draw-tool)
   - 2.4.4 [Sharing manager](Sharing-Manager)
-  - 2.4.5 Highlight vector features
+  - 2.4.5 [Highlight vector features](Highlight-vector-features)
   - 2.4.6 [Others](MapX-user-interface#others)
 
 #### 3. Views
