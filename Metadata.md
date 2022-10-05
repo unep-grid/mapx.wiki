@@ -5,41 +5,42 @@
 Fields that must be completed are indicated below with an asterisk (`*`).
 
 1. Text: textual description of the data using title, abstract and tags
-- Title (multilingual): title you want to give your source
-- Abstract (multilingual): detailed description of your dataset
-- Additional notes (multilingual): any kind of information that needs to be given to other MapX users (processing performed on the data, modifications, etc.)
-- Keywords: keywords (or tags) help users discover your dataset. Please include terms that would be used by both technical and non-technical users.
-    - Keywords (user-defined)
-    - Geographic Keywords (M49)
-    - GEMET keywords
-- Attribute description (multilingual): description of the attributes contained in the dataset
-- Alias for attribute names: set short names (aliases) for attributes
-- Language: language(s) used in content
+    - Title (multilingual)*: title given to the source in the **MapX** tools
+    - Abstract (multilingual)*: detailed description of the dataset
+    - Additional notes (multilingual): any other relevant information to be provided to **MapX** users (processing performed on the data, modifications, disclaimer, citation, etc.)
+    - Keywords: keywords (or tags) help users discover your data. Please include terms that can be used by a technical and non-technical audience.
+      - Keywords* (user-defined)
+      - Geographic Keywords* (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
+      - GEneral Multilingual Environmental Thesaurus ([GEMET](https://www.eionet.europa.eu/gemet/en/themes/)) keywords
+    - Attribute description (multilingual): description of the attributes contained in the dataset
+    - Alias for attribute names: short names (aliases) for attributes can be defined in this section. It's often valuable to replace technical or truncated attribute names by something clearer. For example, a source using the attribute name `x_1Mp_mean` would be more comprehensive with: "Average monthly precipitation [mm]". Aliases are used when the attribute table is consulted or when an feature is queried in the map. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Add-alias-to-attributes-names).
+    - Language: language(s) used in dataset content
 
-Temporal: description of the dataset using temporal references, e.g., periodicity, initial release, update and range
-- Issuance: description of the data issuance
-    - Periodicity: frequency with which data is published or updated
-    - Release date: date of formal issuance
-    - Last update: date of the latest update
-- Range: the temporal range of the data
-    - Check box: there is no time range for this data (yes/no)
-    - Start: temporal beginning of the data
-    - End: temporal ending of the data
+2. Temporal: description of the dataset using temporal references
+    - Issuance:
+      - Periodicity: frequency at which the data is published or updated
+      - Release date: date of formal issuance
+      - Last update: date of the latest update
+    - Range: the time range covered by the data
+      - Check box: whether the data has no time range (yes/no)
+      - Start: initial date covered by the data
+      - End: end date covered by the data
 
-Spatial: description of the data using spatial reference, e.g., bounding box and spatial reference system (SRS) (automatically filled by MapX)
-- Spatial reference system: description of the spatial reference system
-    - Code of the SRS: EPSG of the dataset
-    - URL to the SRS code definition: the title speaks for itself
-- Bounding box: spatial bounding box of the data using latitude and longitude
+3. Spatial: description of the data using spatial reference (automatically filled by **MapX**)
+    - Spatial reference system: description of the spatial reference system
+      - Code of the SRS (EPSG)
+      - URL to the SRS code definition 
+    - Bounding box: spatial bounding box of the data using latitude and longitude
 
-Contact: information about people or organization related to this data
+4. Contact: information about people or organization related to this data (e.g. data provider)
 
-Source: origin of the data and how to retrieve it
-- Homepage: homepage (URL) for the data
-- Sources: method to retrieve the data
-    - Check box: the URL contain a request to retrieve the data automatically (yes/no)
-    - Url: URL to the dataset (exact download link)
-- Licensing: If any, description of the data licenses
-- List of licenses: name and/or description of the license
+5. Source: origin of the dataset and how to retrieve it
+    - Homepage: homepage (URL) of the data or, where applicable, that of the data provider
+    - Sources: link to retrieve the data
+      - Check box: whether the link contains a query to retrieve the data automatically (yes/no)
+      - URL: direct link to download the data or, where applicable, link to a webpage where the data is accessible
 
-Annexes: URL to related documents, such as technical information about a dataset
+6. Licensing: If any, description of the data license(s)
+      - List of licenses: name and/or description of the license
+
+7. Annexes: list of online documents (URL) related to the dataset, such as a technical report or a scientific publication.
