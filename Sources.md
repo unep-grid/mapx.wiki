@@ -1,4 +1,6 @@
-## Data preparation
+## Publication of new sources
+
+### Data preparation
 
 Before adding a new source to **MapX**, it is necessary to prepare the spatial dataset to be compatible with the application. A  geographic information system (GIS) software such as [QGIS](https://www.qgis.org/en/site/) (cross-platform, free & open-source) or [ArcGIS Desktop](https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview) can be used to check the compatibility of your spatial dataset, to edit it and to convert it into another format if necessary.
 
@@ -8,7 +10,7 @@ Users should pay attention that:
 - the columns of the attribute table are associated to the right data type (e.g. text attributes don't offer the same styling possibilities as numerical ones)
 - the dataset is stored in a format supported by MapX
 
-## Supported formats
+### Supported formats
 
 Here is a list of formats supported by **MapX** for importing and exporting data:
 
@@ -28,13 +30,13 @@ GPX | yes<sup>1</sup> | yes<sup>1</sup> | no<sup>2</sup>
 <sup>3</sup> not yet available<br>
 <sup>4</sup> need SRS assignation
 
-### Types of geometry
+#### Types of geometry
 - Geometry primitives: Point, LineString & Polygon
 - Multipart geometries: MultiPoint, MultiLineString & MultiPolygon
 
 **MapX** only partially supports GeometryCollection. For this reason, the **MapX** team recommends that you do not use this type of geometry to upload your data into the platform.
 
-## Data publication
+### Data publication
 
 _:warning: Sources are linked to the project in which they were uploaded and will only be accessible from there. Be careful to be in the right project when uploading sources._
 
@@ -46,7 +48,7 @@ The **drag and drop** method only allows to upload spatial datasets with a Spati
 
 For its part, the **Add a source layer** module offers a **reprojection option** which allows users to specify the SRS of their spatial dataset at upload time.
 
-### Upload tool
+#### Upload tool
 
 Click on the **Add a source layer** button in the **Toolbox** and, then:
 
@@ -74,7 +76,7 @@ You will be notified in two different ways when the upload process is completed:
   <img src="https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png" width=450>
 </p>
 
-### Drag and drop
+#### Drag and drop
 
 1. Drag and drop your file from your computer to the map in MapX.
 
@@ -124,9 +126,9 @@ You will be notified in two different ways when the upload process is completed:
   <img src="https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png" width=225>
 </p>
 
-## Tips & tricks
+### Tips & tricks
 
-### ESRI Shapefiles import 
+#### ESRI Shapefiles import 
 
 1. Structure for a successful import
 
@@ -147,11 +149,11 @@ You will be notified in two different ways when the upload process is completed:
     - delete problematic columns for the ESRI Shapefile
     - save the ESRI Shapefile in another format such as GeoPackage
 
-### Layer cleaning and simplification
+#### Layer cleaning and simplification
 
 Mapping performance and visualization experience could be heavily impacted by the quality and shape of the uploaded data. The simpler and cleaner the layer is, the smoother the experience will be. Sometimes, complexity is not negotiable and simplification is only advisable at render time, at a given zoom level. MapX handle this automatically. In other cases, the data can be poorly optimized and can be simplified without losing any meaningful information. In all cases, it is recommended to pre-process the data to improve the final user experience. There is a lot of tools to help: any GIS software have solutions. However, some specialized tools outperform all others, in terms of simplicity, quality and speed.
 
-#### Mapshaper
+##### Mapshaper
 
 One of those tool that will help tremendously is [mapshaper](https://mapshaper.org). There is a lot of options and it has a nice GUI and a very performant command-line version. Here is a use case and a single command line to solve most of the issues encountered within a layer. 
 
@@ -181,3 +183,36 @@ mapshaper-xl \
   -o out/mapa_cobertura_vegetal_2015.shp
 ```
 -> ~75 multi features,  ~ 132MB
+
+## Managing sources
+
+In **MapX**, it is possible to define for each source:
+1. which types of users can use the source layer to create views within the project
+2. which type of users can edit the source layer (i.e., attribute table, metadata, settings)
+
+Editors can also allow the dataset to be downloaded from the MapX interface (e.g. activation of the **Download** tool in all views using the source) and/or published in the GeoServer instance of MapX from which the dataset will be available through web services in compliance with the Open GeoConsortium (OGC) Standards. 
+
+Here are the steps to follow to configure a source:
+
+1. To manage a source, click on the **Toolbox** tab and then on **Edit source settings**:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194057210-5f10bb32-6844-4f98-88d6-7aaf46659543.png">
+</p>
+
+2. A window appears and allows you to manage all sources for which you have editing rights:
+    1. select the desired source
+    2. select the type of users that can use or edit the source and the services you want to enable (allow download, publication in GeoServer)
+     3. save your edits by clicking on **Update**.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194057212-077709af-e687-467e-b645-16e296a3f39b.png" width="400px">
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194057213-4db585d4-f4fa-4407-8d75-2258a6d09bc4.png" width="400px">
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194057216-f18ba9f0-02e6-4e7f-b498-b5b0fe62f9f1.png" width="400px">
+</p>
+
+You can erase a source from the database by clicking on Delete, but be careful this action is irreversible. A source can only be deleted if no view is based on it. At the bottom of the form, a table indicates all views based on the selected source with their editor email address.
