@@ -58,8 +58,8 @@ A two levels-data management system exists in MapX: "sources" and "views". Simpl
 
 The different types of views available in MapX are:
 
-- [Vector tiles](https://docs.mapbox.com/help/glossary/vector-tiles/) views are used to display on the map data published in the MapX database.
-- [Raster](https://docs.mapbox.com/help/glossary/raster/) views are based on external data services as MapX does not support raster storage.
-- Custom coded views: fully customizable views that allow, among other things, to display data from external sources or to implement advanced features (e.g. drop-down list, slider). Advanced knowledge in web development is required to code this type of view.
-- Story maps: communication products consisting of a mix of spatial data and other types of information (text, images, graphes, videos)
-- Local GeoJSON: users have the ability to visualize their vector data without having to upload it to the **MapX** database. The data is thus temporarily stored in the user's browser.
+- **[Vector tiles](https://docs.mapbox.com/help/glossary/vector-tiles/) views** are used to display on the map data published in the MapX database.
+- **[Raster](https://docs.mapbox.com/help/glossary/raster/) views** are based on external data services as MapX does not support raster storage.
+- **Custom coded views** are fully customisable views that allow, among other things, to display data from external sources or to implement advanced features (e.g. drop-down list, slider). Advanced knowledge in web development is required to code this type of view.
+- **Story maps** are communication products consisting of a mix of spatial data and other types of information (text, images, graphes, videos).
+- **Local GeoJSON views** are a special type of view allowing users to visualize their vector data without having to upload it to the **MapX** database. The data is thus temporarily stored in the user's browser.
