@@ -38,10 +38,10 @@
 - 3.6 Publication of new views
 - 3.7 Sharing views between projects
 
-#### 4. Metadata
+#### 4. [Metadata](Metadata)
 
-- 4.1 Structure
-- 4.2 Editing metadata
+- 4.1 [Structure](Metadata#structure)
+- 4.2 [Editing metadata](Metadata#editing-the-metadata-of-a-source)
 
 #### 5. [Sources](Sources)
 
