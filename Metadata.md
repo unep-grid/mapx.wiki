@@ -1,16 +1,14 @@
 ## Structure
 
-**MapX** metadata is as an extension of the ISO standard for geographic information ([ISO 19115](https://www.iso.org/standard/53798.html)) developed by the **MapX** team.
-
-Fields that must be completed are indicated below with an asterisk (`*`).
+**MapX** metadata is as an extension of the ISO standard for describing geographic information ([ISO 19115](https://www.iso.org/standard/53798.html)) that was developed by the **MapX** team. The descriptive fields to fill in, grouped into categories, are as follows:
 
 1. Text: textual description of the data using title, abstract and tags
-    - Title (multilingual)*: title given to the source in the **MapX** tools
-    - Abstract (multilingual)*: detailed description of the dataset
+    - Title (multilingual): title given to the source in the **MapX** tools
+    - Abstract (multilingual): detailed description of the dataset
     - Additional notes (multilingual): any other relevant information to be provided to **MapX** users (processing performed on the data, modifications, disclaimer, citation, etc.)
     - Keywords: keywords (or tags) help users discover your data. Please include terms that can be used by a technical and non-technical audience.
-      - Keywords* (user-defined)
-      - Geographic Keywords* (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
+      - Keywords (user-defined)
+      - Geographic Keywords (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
       - GEneral Multilingual Environmental Thesaurus ([GEMET](https://www.eionet.europa.eu/gemet/en/themes/)) keywords
     - Attribute description (multilingual): description of the attributes contained in the dataset
     - Alias for attribute names: short names (aliases) for attributes can be defined in this section. It's often valuable to replace technical or truncated attribute names by something clearer. For example, a source using the attribute name `x_1Mp_mean` would be more comprehensive with: "Average monthly precipitation [mm]". Aliases are used when the attribute table is consulted or when an feature is queried in the map. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Add-alias-to-attributes-names).
@@ -44,3 +42,28 @@ Fields that must be completed are indicated below with an asterisk (`*`).
       - List of licenses: name and/or description of the license
 
 7. Annexes: list of online documents (URL) related to the dataset, such as a technical report or a scientific publication.
+
+## Editing the metadata of a source
+
+1. To edit the metadata of a source, click on the **Toolbox** tab and then on **Edit sources metadata**:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194092381-459d09de-29ee-4380-9f90-6743b4a2eda3.png">
+  <br>
+</p>
+
+2. A window appears and allows you to edit the metadata, of each source for which you have editing rights:
+    1. select the desired source
+    2. edit the metadata through the form
+    3. verify that all essential metadata are filled in
+    4. save your edits by clicking on **Save**.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194092858-55e60315-b6f6-419e-a569-5049b678b048.png" width="350px">
+  <br>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/194092406-1d1a9135-90d0-46f1-8261-884cd8a0eec4.png" width="350px">
+  <br>
+</p>
