@@ -62,3 +62,4 @@ The different types of views available in MapX are:
 - [Raster](https://docs.mapbox.com/help/glossary/raster/) views are based on external data services as MapX does not support raster storage.
 - Custom coded views: fully customizable views that allow, among other things, to display data from external sources or to implement advanced features (e.g. drop-down list, slider). Advanced knowledge in web development is required to code this type of view.
 - Story maps: communication products consisting of a mix of spatial data and other types of information (text, images, graphes, videos)
+- Local GeoJSON: users have the ability to visualize their vector data without having to upload it to the **MapX** database. The data is thus temporarily stored in the user's browser.
