@@ -22,15 +22,15 @@
   - 2.4.5 [Highlight vector features](Highlight-vector-features)
   - 2.4.6 [Others](MapX-user-interface#others)
 
-#### 3. Views
+#### 3. [Views](Views)
 
-- 3.1 Definition
-- 3.2 Badges
-- 3.3 Tools
+- 3.1 [Definition](Views#what-is-a-view-in-mapx)
+- 3.2 [Badges](Views#badges)
+- 3.3 [Tools](Views#tools)
   - 3.3.1 Download
   - 3.3.2 [Code template](Code-share)
   - 3.3.3 [Attribute table](Attribute-table)
-  - 3.3.4 Others
+  - 3.3.4 [Others](Views#tools)
 - 3.4 Query and filter data
 - 3.5 Dashboards
   - 3.5.1 Interaction with dashboards
