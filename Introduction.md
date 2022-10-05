@@ -54,9 +54,9 @@ Administrators are in charge of managing the project and user rights. In particu
 
 ### Data organisation
 
-A two levels-data management system exists in MapX: "sources" and "views". Simply put, sources are raw spatial data stored in the MapX database while views are a cartographic representation of it. As you will see below, the concept of view goes beyond this simple definition.
+A two levels-data management system exists in MapX: "sources" and "views". Simply put, sources are raw spatial data stored in the MapX database while views are a cartographic representation of it. As you will see below, the concept of view can go beyond this simple definition.
 
-Different types of views available in MapX:
+The different types of views available in MapX are:
 
 - [Vector tiles](https://docs.mapbox.com/help/glossary/vector-tiles/) views are used to display on the map data published in the MapX database.
 - [Raster](https://docs.mapbox.com/help/glossary/raster/) views are based on external data services as MapX does not support raster storage.
