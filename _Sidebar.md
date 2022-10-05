@@ -43,14 +43,14 @@
 - 4.1 Structure
 - 4.2 Editing metadata
 
-#### 5. Sources
+#### 5. [Sources](Sources)
 
-- 5.1 [Publication of new sources](Publication-of-new-sources)
-  - 5.1.1 [Data preparation](Publication-of-new-sources#data-preparation)
-  - 5.1.2 [Supported formats](Publication-of-new-sources#supported-formats)
-  - 5.1.3 [Data publication](Publication-of-new-sources#data-publication)
-  - 5.1.4 [Tips & tricks](Publication-of-new-sources#tips-and-tricks)
-- 5.2 Managing sources
+- 5.1 [Publication of new sources](Sources#publication-of-new-sources)
+  - 5.1.1 [Data preparation](Sources#data-preparation)
+  - 5.1.2 [Supported formats](Sources#supported-formats)
+  - 5.1.3 [Data publication](Sources#data-publication)
+  - 5.1.4 [Tips & tricks](Sources#tips-and-tricks)
+- 5.2 [Managing sources](Sources#managing-sources)
 
 #### 6. Story maps
 
