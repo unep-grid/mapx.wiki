@@ -58,9 +58,7 @@
 
 #### 7. Advanced tools
 
-- 7.1 Geometry validation
-- 7.2 Area intersection tools
-- 7.3 API SQL query maker
+- 7.1 Area intersection tools
 
 #### 8. Project management
 
