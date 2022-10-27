@@ -60,11 +60,11 @@
 
 - 7.1 Area intersection tools
 
-#### 8. Project management
+#### 8. [Project management](Project-management)
 
-- 8.1 Views panel organisation
-- 8.2 Project configuration
-- 8.3 Management of members/roles
+- 8.1 [Data catalog organisation](Project-management#data-catalog-organization)
+- 8.2 [Project configuration](Project-management#project-configuration)
+- 8.3 [Management of members/roles](Project-management#management-of-membersroles)
 
 #### 9. Information for developers
 
