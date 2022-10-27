@@ -2,7 +2,7 @@ Administrators are in charge within a project of managing user roles as well as 
 
 Tools for managing projects and users are described in the following sections.
 
-## Views panel organization
+## Data catalog organization
 
 Administrators can define the default organization of the data catalog in their project. This includes sorting of views and grouping in categories and subcategories (detailed explanations [here](https://github.com/unep-grid/map-x-mgl/wiki/MapX-user-interface#sorting-views)). To do so, administrators must first organize the data catalog as they wish and then save its state using the **Save views list state** tool available in the **Toolbox**. Thus, users connecting to the project will see the organization as thought by the administrators but will still have the possibility of modifying it for their personal session in MapX (see [§2.1.5](https://github.com/unep-grid/map-x-mgl/wiki/MapX-user-interface#sorting-views)).
 
