@@ -58,7 +58,7 @@
 
 #### 7. Advanced tools
 
-- 7.1 Area intersection tools
+- 7.1 [Area intersection tools](Area-intersection-tools)
 
 #### 8. [Project management](Project-management)
 
