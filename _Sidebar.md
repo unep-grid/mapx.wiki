@@ -27,7 +27,7 @@
 - 3.1 [Definition](Views#what-is-a-view-in-mapx)
 - 3.2 [Badges](Views#badges)
 - 3.3 [Tools](Views#tools)
-  - 3.3.1 Download
+  - 3.3.1 [Download](Download-tool)
   - 3.3.2 [Code template](Code-share)
   - 3.3.3 [Attribute table](Attribute-table)
   - 3.3.4 [Others](Views#tools)
