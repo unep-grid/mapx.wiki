@@ -1,4 +1,4 @@
-The **Search tool** enables users to do a full-text search on the **MapX** public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e. publisher, admin).
+The **Search tool** enables users to do a full-text search on the MapX public catalog. Views that are returned by the tool can be filtered, displayed in the map and/or added to the current project if the user's privileges allow it (i.e. publisher, admin).
 
 ## General description
 
@@ -16,7 +16,7 @@ Users regardless of their privileges can access the **Search tool** from the lef
   <i>Figure 1: Search tool layout</i>
 </p>
 
-:information_source: In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **🔍 Catalog** tab allows users to search the **MapX** public catalog (cross-projects).
+:information_source: In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **🔍 Catalog** tab allows users to search the MapX public catalog (cross-projects).
 
 ## How do I use the Search tool?
 
@@ -40,7 +40,7 @@ To perform a search, enter a series of keywords in the search field separated by
 * green: list of tools available for a view:
   1. **Direct link**: generates a share link to the view in a new tab
   2. **Metadata**: opens a panel containing the metadata of the view and the data source
-  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in **MapX**) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in Figure 4).
+  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in Figure 4).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
