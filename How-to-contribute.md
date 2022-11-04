@@ -1,6 +1,6 @@
 ## Translation
 
-**MapX** can be translated very easily. To do so, you will have to [fork](https://help.github.com/articles/fork-a-repo/) this project, edit the JSON files in `/app/src/data/dict*.json`, and make a pull request. If the changes are well formatted, they will be integrated to **MapX**. 
+MapX can be translated very easily. To do so, you will have to [fork](https://help.github.com/articles/fork-a-repo/) this project, edit the JSON files in `/app/src/data/dict*.json`, and make a pull request. If the changes are well formatted, they will be integrated to MapX. 
 
 ### Structure of dict files
 
@@ -33,9 +33,9 @@ Be aware that plural are defined by an `s` at the end of the translation key: `v
 ### How to edit 
 
 - Using github, you just have to press the edit button, in your forked project. Quite simple.
-- Using a text editor. Less simple, as you will have to fetch a version of **MapX** source code on your computer.
+- Using a text editor. Less simple, as you will have to fetch a version of MapX source code on your computer.
 
-In any case, if you plan to make multiple edits or plan to stay up to date with other changes in MapX source code, you will have to maintain a version of **MapX** on your computer. This is well explained [here](https://help.github.com/articles/fork-a-repo/). 
+In any case, if you plan to make multiple edits or plan to stay up to date with other changes in MapX source code, you will have to maintain a version of MapX on your computer. This is well explained [here](https://help.github.com/articles/fork-a-repo/). 
 
 ## :warning: 
 * Do not use Microsoft Word, Apple Pages, OpenOffice, LibreOffice: those are not text editors, but word processors. If you edit any MapX source code file with a word processor, it may explode. 
