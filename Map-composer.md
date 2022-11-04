@@ -71,15 +71,15 @@ You can edit the following components of the map:
 - **Legends:** legends containing many classes can be re-organized in multiple columns using the **Legend columns** parameters located on the left-side bar.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176602173-2e9ab9cf-b0b8-44f9-b6b7-bbd301298a79.gif">
+  <img src="https://user-images.githubusercontent.com/19908801/199979197-710a647b-a016-4c2d-9eeb-b8ba95767304.gif" width="800px">
 </p>
 
-**NB:** _not_ all elements must appear on the map. If you don’t want to use one of the elements displayed in your workspace, move it off the page to the darker area of the workspace using the center-handle.
+**NB:** _not_ all elements must appear on the map. If you don’t want to use one of the elements displayed in your workspace, move it off the page (delimited by red border) to the darker area of the workspace using the center-handle.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176601991-ece43bef-f415-403b-ab6b-30b026be7683.jpg">
+  <img src="https://user-images.githubusercontent.com/19908801/199979671-f990181b-2499-4172-8e41-86634241b487.png" width="600px">
   <br>
-  <i>Figure 4: Removing cartographic element(s) from the export</i>
+  <i>Figure 5: Removing cartographic element(s) from the export</i>
 </p>
 
 
