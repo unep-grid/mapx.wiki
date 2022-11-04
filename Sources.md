@@ -2,7 +2,7 @@
 
 ### Data preparation
 
-Before adding a new source to **MapX**, it is necessary to prepare the spatial dataset to be compatible with the application. A  geographic information system (GIS) software such as [QGIS](https://www.qgis.org/en/site/) (cross-platform, free & open-source) or [ArcGIS Desktop](https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview) can be used to check the compatibility of your spatial dataset, to edit it and to convert it into another format if necessary.
+Before adding a new source to MapX, it is necessary to prepare the spatial dataset to be compatible with the application. A  geographic information system (GIS) software such as [QGIS](https://www.qgis.org/en/site/) (cross-platform, free & open-source) or [ArcGIS Desktop](https://www.esri.com/en-us/arcgis/products/arcgis-desktop/overview) can be used to check the compatibility of your spatial dataset, to edit it and to convert it into another format if necessary.
 
 Users should pay attention that:
 - the geometries of the spatial dataset are valid
@@ -12,7 +12,7 @@ Users should pay attention that:
 
 ### Supported formats
 
-Here is a list of formats supported by **MapX** for importing and exporting data:
+Here is a list of formats supported by MapX for importing and exporting data:
 
 Format | Import: drag and drop | Import: module | Export
 -- | -- | -- | --
@@ -34,7 +34,7 @@ GPX | yes<sup>1</sup> | yes<sup>1</sup> | no<sup>2</sup>
 - Geometry primitives: Point, LineString & Polygon
 - Multipart geometries: MultiPoint, MultiLineString & MultiPolygon
 
-**MapX** only partially supports GeometryCollection. For this reason, the **MapX** team recommends that you do not use this type of geometry to upload your data into the platform.
+MapX only partially supports GeometryCollection. For this reason, the MapX team recommends that you do not use this type of geometry to upload your data into the platform.
 
 ### Data publication
 
@@ -186,7 +186,7 @@ mapshaper-xl \
 
 ## Managing sources
 
-In **MapX**, it is possible to define for each source:
+In MapX, it is possible to define for each source:
 1. which types of users can use the source layer to create views within the project
 2. which type of users can edit the source layer (i.e., attribute table, metadata, settings)
 
