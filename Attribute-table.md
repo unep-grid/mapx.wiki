@@ -1,4 +1,4 @@
-**MapX** enables users to access the attribute table of vector views from the data catalog. This tool allows users to filter the data in the map dynamically using multiple conditions and extract data (filtered or not) in CSV format.
+MapX enables users to access the attribute table of vector views from the data catalog. This tool allows users to filter the data in the map dynamically using multiple conditions and extract data (filtered or not) in CSV format.
 
 ## General description
 
