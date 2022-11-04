@@ -51,6 +51,7 @@
   - 5.1.3 [Data publication](Sources#data-publication)
   - 5.1.4 [Tips & tricks](Sources#tips-and-tricks)
 - 5.2 [Managing sources](Sources#managing-sources)
+- 5.3 [Editing sources](Attribute-table-edition)
 
 #### 6. Story maps
 
