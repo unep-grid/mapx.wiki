@@ -1,6 +1,6 @@
 ## Introduction
 
-**MapX** is a web application constituted by an interactive map where geospatial layers can be displayed, a data catalog environment, and a set of functionalities (tools) to, among other things, interrogate, interact, export the data displayed in the map.
+MapX is a web application constituted by an interactive map where geospatial layers can be displayed, a data catalog environment, and a set of functionalities (tools) to, among other things, interrogate, interact, export the data displayed in the map.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191913361-0273ae98-9225-4cf7-bf55-ffa2b71ab0f6.png" width=1000>
