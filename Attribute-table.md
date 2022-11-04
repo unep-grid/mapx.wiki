@@ -58,3 +58,13 @@ Click on the header of the column. Depending on the type of your data, sorting w
 ### How do I export the data I just filtered?
 
 Once ready, click on the button **Export CSV** located at the bottom of the modal panel to export your data in CSV format. If the button is grayed out, it means that the data license does not allow data to be downloaded. The file should be available in the download folder of your device.
+
+### How can I edit the content of the attribute table?
+
+If you have editing rights on the data source, the **Edit** button located at the bottom of the panel will be active and by clicking on it, you will automatically load the current data source into the **Edit vector source** tool. Please refer to section [5.3 Editing sources](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table-edition) for more information.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/199990579-aeb74181-389b-4be9-bd17-2916e62ef644.png" width="500px">
+  <br>
+  <i>Figure 3: Shortcut to vector source editing tool</i>
+</p>
