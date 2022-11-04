@@ -1,4 +1,4 @@
-**MapX** enables users to create, customize and download maps on the platform through the **Map composer** tool. The **Map composer** exports all views displayed on the screen as well as the legends, abstracts and titles in PNG format. The tool is interactive and allows users to define the map resolution and to edit both the map layout and content.
+MapX enables users to create, customize and download maps on the platform through the **Map composer** tool. The **Map composer** exports all views displayed on the screen as well as the legends, abstracts and titles in PNG format. The tool is interactive and allows users to define the map resolution and to edit both the map layout and content.
 
 ## General description
 
