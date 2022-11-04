@@ -2,7 +2,7 @@ MapX enables users to create, customize and download maps on the platform throug
 
 ## General description
 
-The **Map Composer** is an interactive workspace allowing to define the dimensions and spatial extent of the data frame as well as the layout of other cartographic elements (title, legend(s), abstract(s)). Menu bars are present on each side of the window and allow to manage the dimensions and the resolution of the final product (left-side bar) and the style of text elements (right-side bar). The part of the workspace that will be exported as a map is identified by the color white.
+The **Map Composer** is an interactive workspace allowing to define the dimensions and spatial extent of the data frame as well as the layout of other cartographic elements (title, legend(s), abstract(s)). Menu bars are present on each side of the window and allow to manage the dimensions and the resolution of the final product (left-side bar) and the style of text elements (right-side bar). The part of the workspace that will be exported as a map is highlighted with a red border and a white background.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199951034-2e454cfc-f666-4999-bfb3-b97e0b344835.png" width="800px">
@@ -25,34 +25,43 @@ Before using the tool, activate all the views that will be exported on the map a
 ### How do I set up the map dimensions?
 
 You can modify and adjust the size of the map using two different methods:
-1. Using the left-side bar: 	
-    1. Define the size of your map by choosing the height and width in pixel. This option can be useful if your map is viewed on a digital device (computer, tablet, phone).
-    2. Define a dot-per-inch (DPI) print resolution and the height and width in physical measurement (inches or millimeters). When this option is selected, the tool automatically calculates the size of the export in pixels to satisfy the parameters you entered. Once the paper settings are selected, the page will be automatically resized in the workspace.
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176602104-136a0252-c096-4019-8746-a3694a2e199e.gif">
-</p>
-
-
+1. Using the left-side bar:
+   1. Manual input (default):	
+      1. Define the size of your map by choosing the height and width in pixel. This option can be useful if your map is viewed on a digital device (computer, tablet, phone).
+         <p align="center">
+           <img src="https://user-images.githubusercontent.com/19908801/199973922-9730cc48-186e-482b-ae28-f4116b0776e9.gif"  width="700px">
+         </p>
+      2. Define a dot-per-inch (DPI) print resolution and the height and width in physical measurement (inches or millimeters). When this option is selected, the tool automatically calculates the size of the export in pixels to satisfy the parameters you entered. Once the paper settings are selected, the page will be automatically resized in the workspace.
+         <p align="center">
+           <img src="https://user-images.githubusercontent.com/19908801/199973986-6767cfec-7438-49cd-bd17-e8fbcfa48f91.gif" width="700px">
+         </p>
+   2. Predefined dimensions: to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the resolution, height, width and physical measurement of the map will automatically be set.	
+      <p align="center">
+        <img src="https://user-images.githubusercontent.com/19908801/199974045-e923e620-72c3-4d52-afa6-0702c6672e7f.gif"  width="700px">
+      </p>
 2. Adjusting manually the size of the page: drag the sides of the background page of your map using the handles. The values in the left side bar will be updated accordingly.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176602135-8f262424-da12-4e36-aa21-66ae30092ccb.gif">
 </p>
 
+Whatever the method used to define the size of the export, it is possible to switch from portrait to landscape orientation by clicking on the dedicated button.
 
-A paper size guide is available to inform users on the equivalence page size/pixels [here](https://github.com/unep-grid/map-x-mgl/wiki/Paper-size-guide).
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/199972711-681bed59-376f-4875-91ba-3b8a4752f7c4.png" width="180px">
+  <br>
+  <i>Figure 3: Portrait/landscape button</i>
+</p>
 
 ### How do I design a new map?
 
 Several tools are available in the **Map Composer** to configure your map. At any time, you can preview your work by selecting the **Preview** mode in the left side bar.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176601927-697a29eb-8368-4055-ad17-8a44f3761a11.png">
+  <img src="https://user-images.githubusercontent.com/19908801/199972898-6c036e7d-af97-4c52-abe7-91fc2b6ba569.png" width="180px">
   <br>
-  <i>Figure 3: Preview mode</i>
+  <i>Figure 4: Preview mode</i>
 </p>
-
 
 You can edit the following components of the map:
 
