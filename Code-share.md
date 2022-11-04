@@ -1,6 +1,6 @@
 ## How do I use the code sharing tool?
 
-The **Code share** tool is an interactive workspace allowing users to copy the style of a **MapX** view and use it in diverse contexts.
+The **Code share** tool is an interactive workspace allowing users to copy the style of a MapX view and use it in diverse contexts.
 Only vector type views provide the ability to access this tool. They are identifiable in the data catalog by their green color (circle to the left of their title). Once a vector view is open, the **Code sharing** tool table can be accessed via the dedicated button in the options bar.
 
 <p align="center">
