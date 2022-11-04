@@ -20,12 +20,12 @@ Administrators can access the **Project configuration** tool from the **Toolbox*
 - **Initial map position**: default map position when the project is loaded by a user
 - **Map projection**: since the end of 2021, administratos have the option of using a projection other than Web Mercator to display data in the map. It is to be noted that this functionality is still experimental.
 - **Countries to be highlighted on the map**
-- **Default theme**: default **MapX** theme when the project is loaded by a user
+- **Default theme**: default MapX theme when the project is loaded by a user
 - **Alias of the project**: a human readable name with which the project is identified and that can be used in the URL for accessing the project
 
 In addition to the settings above, there are two options for defining the degree of openness of the project:
 
-1. Public or private project: while public projects can be searched in the list of projects by all **MapX** users, private projects are only visible/accessible by their members. :warning: Don't forget that it is possible to define specific reading rights for each view of a project. It is therefore possible to publish private views (e.g. available only to members) in a public project.
+1. Public or private project: while public projects can be searched in the list of projects by all MapX users, private projects are only visible/accessible by their members. :warning: Don't forget that it is possible to define specific reading rights for each view of a project. It is therefore possible to publish private views (e.g. available only to members) in a public project.
 2. Allow public users to apply for a member role in the project: this option complements the **Invite a new member** tool available to administrators (see below).
 
 ## Management of members/roles
@@ -51,7 +51,7 @@ Administrators can invite users to join their project from the **Invite a new me
   <br>
 </p>
 
-Administrators can define the roles of each project member from the **Define Roles** tool. Please note that users must first be added as members before being able to upgrade their role. The different types of roles available in **MapX** are described in section 1.2 [MapX key concepts](https://github.com/unep-grid/map-x-mgl/wiki/Introduction#roles).
+Administrators can define the roles of each project member from the **Define Roles** tool. Please note that users must first be added as members before being able to upgrade their role. The different types of roles available in MapX are described in section 1.2 [MapX key concepts](https://github.com/unep-grid/map-x-mgl/wiki/Introduction#roles).
 
 Only administrators can define the roles of other members, publishers, and administrators. If more administrators exist, each of them oversees the management of the project and has equal full power. An administrator must be designated as **Contact person** to receive membership requests that are sent by public users - if the service has been enabled in the project configuration.
 
