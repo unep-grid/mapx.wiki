@@ -29,7 +29,7 @@ You can modify and adjust the size of the map using two different methods:
    1. Manual input (default):	
       1. Define the size of your map by choosing the height and width in pixel. This option can be useful if your map is viewed on a digital device (computer, tablet, phone).
          <p align="center">
-           <img src="https://user-images.githubusercontent.com/19908801/199973922-9730cc48-186e-482b-ae28-f4116b0776e9.gif"  width="700px">
+           <img src="https://user-images.githubusercontent.com/19908801/199973922-9730cc48-186e-482b-ae28-f4116b0776e9.gif" width="700px">
          </p>
       2. Define a dot-per-inch (DPI) print resolution and the height and width in physical measurement (inches or millimeters). When this option is selected, the tool automatically calculates the size of the export in pixels to satisfy the parameters you entered. Once the paper settings are selected, the page will be automatically resized in the workspace.
          <p align="center">
@@ -37,13 +37,12 @@ You can modify and adjust the size of the map using two different methods:
          </p>
    2. Predefined dimensions: to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the resolution, height, width and physical measurement of the map will automatically be set.	
       <p align="center">
-        <img src="https://user-images.githubusercontent.com/19908801/199974045-e923e620-72c3-4d52-afa6-0702c6672e7f.gif"  width="700px">
+        <img src="https://user-images.githubusercontent.com/19908801/199974045-e923e620-72c3-4d52-afa6-0702c6672e7f.gif" width="700px">
       </p>
 2. Adjusting manually the size of the page: drag the sides of the background page of your map using the handles. The values in the left side bar will be updated accordingly.
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176602135-8f262424-da12-4e36-aa21-66ae30092ccb.gif">
-</p>
+   <p align="center">
+    <img src="https://user-images.githubusercontent.com/19908801/199975241-5f1127a4-7f98-4598-b393-a402bb0ce4cb.gif" width="700px">
+   </p>
 
 Whatever the method used to define the size of the export, it is possible to switch from portrait to landscape orientation by clicking on the dedicated button.
 
