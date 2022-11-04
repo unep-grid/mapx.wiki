@@ -1,6 +1,6 @@
 ## Structure
 
-The **MapX Metadata Standard**, which was developed by the **MapX** team, is an extension of the ISO standard for describing geographic information ([ISO 19115-1:2014](https://www.iso.org/standard/53798.html)). It provides information about the identification, the content, the spatial and temporal aspects, the license, and other properties of a dataset. Moreover, some descriptive elements can be filled in all the languages supported by MapX.
+The **MapX Metadata Standard**, which was developed by the MapX team, is an extension of the ISO standard for describing geographic information ([ISO 19115-1:2014](https://www.iso.org/standard/53798.html)). It provides information about the identification, the content, the spatial and temporal aspects, the license, and other properties of a dataset. Moreover, some descriptive elements can be filled in all the languages supported by MapX.
 
 The **MapX Metadata Standard** is composed of:
 - mandatory metadata elements (prevent saving metadata if they are not filled in)
@@ -11,9 +11,9 @@ The **MapX Metadata Standard** is composed of:
 ### Description of the MapX Metadata Standard
 
 1. Text: textual description of the data using title, abstract and tags
-    - Title<SUP>_m_</SUP> (multilingual): title given to the source in the **MapX** tools
+    - Title<SUP>_m_</SUP> (multilingual): title given to the source in the MapX tools
     - Abstract<SUP>_m_</SUP> (multilingual): detailed description of the dataset
-    - Additional notes (multilingual): any other relevant information to be provided to **MapX** users (processing performed on the data, modifications, disclaimer, citation, etc.)
+    - Additional notes (multilingual): any other relevant information to be provided to MapX users (processing performed on the data, modifications, disclaimer, citation, etc.)
     - Keywords: keywords (or tags) help users discover your data. Please include terms that can be used by a technical and non-technical audience.
       - Keywords<SUP>_m_</SUP> (user-defined)
       - Geographic Keywords<SUP>_m_</SUP> (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
@@ -32,7 +32,7 @@ The **MapX Metadata Standard** is composed of:
       - Start: initial date covered by the data
       - End: end date covered by the data
 
-3. Spatial: description of the data using spatial reference (automatically filled by **MapX**)
+3. Spatial: description of the data using spatial reference (automatically filled by MapX)
     - Spatial reference system: description of the spatial reference system
       - Code of the SRS (EPSG)
       - URL to the SRS code definition 
