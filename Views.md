@@ -1,14 +1,14 @@
 ## What is a view in MapX?
 
-A two levels-data management system exists in MapX: "sources" and "views". Simply put, sources are raw spatial data stored in the **MapX** database while views are a cartographic representation of it. As you will see below, the concept of view can go beyond this simple definition.
+A two levels-data management system exists in MapX: "sources" and "views". Simply put, sources are raw spatial data stored in the MapX database while views are a cartographic representation of it. As you will see below, the concept of view can go beyond this simple definition.
 
-The different types of views available in **MapX** are:
+The different types of views available in MapX are:
 
-- **[Vector tiles](https://docs.mapbox.com/help/glossary/vector-tiles/) views** are used to display on the map data published in the **MapX** database.
-- **[Raster](https://docs.mapbox.com/help/glossary/raster/) views** are based on external data services as **MapX** does not support raster storage.
+- **[Vector tiles](https://docs.mapbox.com/help/glossary/vector-tiles/) views** are used to display on the map data published in the MapX database.
+- **[Raster](https://docs.mapbox.com/help/glossary/raster/) views** are based on external data services as MapX does not support raster storage.
 - **Custom coded views** are fully customisable views that allow, among other things, to display data from external sources or to implement advanced features (e.g. drop-down list, slider). Advanced knowledge in web development is required to code this type of view.
 - **Story maps** are communication products consisting of a mix of spatial data and other types of information (text, images, graphes, videos).
-- **Local GeoJSON views** are a special type of view allowing users to visualize their vector data without having to upload it to the **MapX** database. The data is thus temporarily stored in the user's browser.
+- **Local GeoJSON views** are a special type of view allowing users to visualize their vector data without having to upload it to the MapX database. The data is thus temporarily stored in the user's browser.
 
 The different view types are identifiable in MapX by the color of the circle displayed to the left of their title:
 - green: vector
@@ -23,7 +23,7 @@ The different view types are identifiable in MapX by the color of the circle dis
   <i>Figure 1: Types of view</i>
 </p>
 
-In the **MapX** interface, a view is presented as follows in the data catalog:
+In the MapX interface, a view is presented as follows in the data catalog:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/194015816-dcbb69ec-ed67-4ed9-a94c-78a2b9ae4c3a.png" width="500px">
@@ -64,7 +64,7 @@ The badges that can be displayed in a view are the following:
 
 Each view in MapX offers a series of tools which allow among other things to configure it or to interact with the data. The number of tools available for a view varies according to its type and the user's role in the project.
 
-Here is the complete list of tools that you will encounter when using **MapX** (some tools are described in detail in dedicated pages or later in this one):
+Here is the complete list of tools that you will encounter when using MapX (some tools are described in detail in dedicated pages or later in this one):
 
 |Tool                                                                                                      |Type of view<SUP>1</SUP> |Restriction<SUP>2</SUP>|Description                                                                                                                                                                                                                                                                                    |
 |----------------------------------------------------------------------------------------------------------|--------------|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
