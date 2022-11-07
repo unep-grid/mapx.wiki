@@ -15,3 +15,13 @@ For the moment, only attributes can be edited from the **Edit vector source** to
 ## How do I edit the content of the attribute table?
 
 ### Advanced tools
+
+4 advanced tools are available in the tool:
+1. **Add a new column**: allows to add a new empty column to the source. Available types are `text`, `numeric` and `boolean`. Naming rules are as follows:
+   - cannot start with a number
+   - spaces, special characters and [reserved keywords](https://www.postgresql.org/docs/current/sql-keywords-appendix.html) are prohibited
+   - length should be more than 3 and less than 50 characters
+   - no duplicates
+2. **Remove a column**: allows to remove a specific column from the source. The deletion will be performed in the database and all interactive tables. It is not possible to undo this operation. As MapX does not offer a recovery service, data will be permanently deleted.
+3. **Validate the geometry**: assesses the [validity](https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity) of all the source geometries (i.e. well-formed and valid in 2D according to the OGC rules). The result is stored in a MapX-specific column `_mx_valid`. Validity is evaluated with the **PostGIS** function [St_IsValid()](https://postgis.net/docs/ST_IsValid.html). Some spatial operations on data can be problematic if geometries are invalid.
+4. **Repair the geometry**: repairs the invalid geometries present in the source. Only geometries with a `FALSE` value in the `_mx_valid` column will be repaired by applying a 0m buffer on polygons (`ST_Multi(ST_Buffer(geom,0)`). Keep in mind that this method can alter the geometries or even make them disappear (e.g. a polygon with a hole and another polygon in it).
