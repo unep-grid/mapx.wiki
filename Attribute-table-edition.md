@@ -40,6 +40,24 @@ A search can be performed on the list by entering text in the interactive field.
 
 ### Editing the content of the attribute table
 
+As several users can edit the same source in parallel, two editing modes have been developed:
+1. auto-save `ON`: all edits are automatically pushed to the database and dynamically transmitted to all users viewing/editing the same source. Parallel edits are allowed in this mode. This behavior is similar to what other spreadsheet applications offer (e.g. Google Sheets, Microsoft Excel online).
+2. auto-save `OFF`: table editing is blocked for everyone except the active user. Parallel edits are therefore not allowed in this mode. Changes are not automatically saved to the database. The **Save** button must be clicked to push all changes to the database and to all users viewing/editing the source. The number of modifications that have not been saved in the database is indicated in the **Save** button.
+
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/200340400-6857ae97-7fcf-4c76-b4d5-b2c4189f1f21.png" width="600px">
+     <br>
+     <i>Figure 3: Blocked user when auto-save is deactivated</i>
+   </p>
+
+In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), a message will inform you and the cell will be highlighted in red in the interface. Invalid values are obviously not saved to the database.
+
+:warning: As long as the **Edit vector source** tool has not been closed, it is possible to undo/redo all the changes using the dedicated buttons (located at the bottom of the panel).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/200344486-57a5245c-2520-4510-9030-1a9cd2932427.gif" width="798px">
+</p>
+
 ### Advanced tools
 
 Four advanced tools are available from the dedicated button at the bottom of the panel:
@@ -47,7 +65,7 @@ Four advanced tools are available from the dedicated button at the bottom of the
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200313362-16559852-ffac-464c-9536-3a3b12a953b9.png" width="200px">
   <br>
-  <i>Figure 3: Advanced tools</i>
+  <i>Figure 4: Advanced tools</i>
 </p>
 
 1. **Add a new column**: allows to add a new empty column to the source. Available types are `text`, `numeric` and `boolean`. Naming rules are as follows:
