@@ -12,8 +12,33 @@ For the moment, only attributes can be edited from the **Edit vector source** to
   <i>Figure 1: Edit vector source tool layout</i>
 </p>
 
-## How do I edit the content of the attribute table?
+## How does the tool work?
 
+### Selecting the source to edit
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/200317892-e372e844-7061-4774-80d8-17cefc9e2050.png" width="500px">
+  <br>
+  <i>Figure 2: Selection of the source to edit</i>
+</p>
+
+Once the tool is opened from the **Toolbox**, a drop-down list presents all the sources editable by the current user. For each source, the following information is provided:
+
+- title
+- last modification date
+- type of source
+- dimensions (rows x columns)
+- list of views based on source
+
+A search can be performed on the list by entering text in the interactive field. All the information listed above are parsed and matching texts are underlined.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/200328177-ae8690df-94e7-4562-838e-a6750b7f0f4a.gif" width="550px">
+</p>
+
+:warning: In order not to compromise the user experience and to avoid any performance problem, editing is limited to sources having less than 10,000 rows and 1,000 columns. Beyond these dimensions, the source is grayed out in the list and cannot be selected.
+
+### Editing the content of the attribute table
 
 ### Advanced tools
 
@@ -22,7 +47,7 @@ Four advanced tools are available from the dedicated button at the bottom of the
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200313362-16559852-ffac-464c-9536-3a3b12a953b9.png" width="200px">
   <br>
-  <i>Figure 2: Advanced tools</i>
+  <i>Figure 3: Advanced tools</i>
 </p>
 
 1. **Add a new column**: allows to add a new empty column to the source. Available types are `text`, `numeric` and `boolean`. Naming rules are as follows:
