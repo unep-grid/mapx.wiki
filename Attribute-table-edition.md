@@ -50,7 +50,11 @@ As several users can edit the same source in parallel, two editing modes have be
      <i>Figure 3: Blocked user when auto-save is deactivated</i>
    </p>
 
-In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), a message will inform you and the cell will be highlighted in red in the interface. Invalid values are obviously not saved to the database.
+In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), a warning message will be displayed in MapX and the cell(s) will be highlighted in red in the table. Invalid values are obviously not saved to the database.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/200494830-7d34f8a1-43fb-423a-9bfa-735cc32ec3e6.gif" width="798px">
+</p>
 
 :warning: As long as the **Edit vector source** tool has not been closed, it is possible to undo/redo all the changes using the dedicated buttons (located at the bottom of the panel).
 
