@@ -2,9 +2,9 @@
 
 ## General description
 
-The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically. It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
+The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically (i.e update values, add/remove columns, validate/repair geometries). It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
 
-For the moment, only attributes can be edited from the **Edit vector source** tool. Any modification on the geometries must be done outside MapX and therefore requires republishing the dataset in your project.
+For the moment, only attributes can be edited from the **Edit vector source** tool. Any modification on the shape of geometries (as in GIS software) must be done outside MapX and therefore requires republishing the dataset in your project.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200014694-6fe9b196-b9f1-442d-93e6-41c35f63a9ee.png" width="1000px">
@@ -41,7 +41,7 @@ A search can be performed on the list by entering text in the interactive field.
 ### Editing the content of the attribute table
 
 As several users can edit the same source in parallel, two editing modes have been developed:
-1. auto-save `ON`: all edits are automatically pushed to the database and dynamically transmitted to all users viewing/editing the same source. Parallel edits are allowed in this mode. This behavior is similar to what other spreadsheet applications offer (e.g. Google Sheets, Microsoft Excel online).
+1. auto-save `ON` (default): all edits are automatically pushed to the database and dynamically transmitted to all users viewing/editing the same source. Parallel edits are allowed in this mode. This behavior is similar to what other spreadsheet applications offer (e.g. Google Sheets, Microsoft Excel online).
 2. auto-save `OFF`: table editing is blocked for everyone except the active user. Parallel edits are therefore not allowed in this mode. Changes are not automatically saved to the database. The **Save** button must be clicked to push all changes to the database and to all users viewing/editing the source. The number of modifications that have not been saved in the database is indicated in the **Save** button.
 
    <p align="center">
@@ -49,6 +49,8 @@ As several users can edit the same source in parallel, two editing modes have be
      <br>
      <i>Figure 3: Blocked user when auto-save is deactivated</i>
    </p>
+
+By default, auto-save is `ON`. The MapX team advises users to use this mode when editing sources.
 
 In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), a warning message will be displayed in MapX and the cell(s) will be highlighted in red in the table. Invalid values are obviously not saved to the database.
 
@@ -78,5 +80,5 @@ Four advanced tools are available from the dedicated button at the bottom of the
    - length should be more than 3 and less than 50 characters
    - no duplicates
 2. **Remove a column**: allows to remove a specific column from the source. The deletion will be performed in the database and all interactive tables. It is not possible to undo this operation. As MapX does not offer a recovery service, data will be permanently deleted.
-3. **Validate the geometry**: assesses the [validity](https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity) of all the source geometries (i.e. well-formed and valid in 2D according to the OGC rules). The result is stored in a MapX-specific column `_mx_valid`. Validity is evaluated with the **PostGIS** function [St_IsValid()](https://postgis.net/docs/ST_IsValid.html). Some spatial operations on data can be problematic if geometries are invalid.
+3. **Validate the geometry**: checks the [validity](https://postgis.net/docs/using_postgis_dbmanagement.html#OGC_Validity) of all the source geometries (i.e. well-formed and valid in 2D according to the OGC rules). The result is stored in a MapX-specific column `_mx_valid`. Validity is evaluated with the **PostGIS** function [St_IsValid()](https://postgis.net/docs/ST_IsValid.html). Some spatial operations on data can be problematic if geometries are invalid.
 4. **Repair the geometry**: repairs the invalid geometries present in the source. Only geometries with a `FALSE` value in the `_mx_valid` column will be repaired by applying a zero meter buffer on polygons (`ST_Multi(ST_Buffer(geom,0)`). Keep in mind that this method can alter the geometries or even make them disappear (e.g. a polygon with a hole and another polygon in it).
