@@ -109,7 +109,7 @@ Other data filter tools (e.g. time slider) are available to users from the dedic
   <img src="https://user-images.githubusercontent.com/19908801/201345297-23836fb2-1d2b-4211-bf35-7275f3d65666.gif" width="900px">
 </p>
 
-## Sharing/importing views into a project
+## Sharing views between projects
 
 All types of view can be shared to other projects. Shared views are available without editing tools (i.e. view, style, dashboard) in secondary projects. Sharing can be done from the view editing panel by setting the name of the project(s) in which the view must be shared in the field “Other projects where the view is visible”. The available projects in which the view can be shared are those where the current editor is at least publisher. 
 
