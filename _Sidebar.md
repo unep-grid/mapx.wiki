@@ -31,7 +31,7 @@
   - 3.3.2 [Code template](Code-share)
   - 3.3.3 [Attribute table](Attribute-table)
   - 3.3.4 [Others](Views#tools)
-- 3.4 Query and filter data
+- 3.4 [Querying and filtering data](Views#querying-and-filtering-data)
 - 3.5 Dashboards
   - 3.5.1 Interaction with dashboards
   - 3.5.2 Development of dashboards
