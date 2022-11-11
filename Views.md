@@ -91,16 +91,20 @@ Here is the complete list of tools that you will encounter when using MapX (some
 
 ## Querying and filtering data
 
-When a feature is selected/clicked on the map, a pop-up showing its attribute values is displayed. The list of attributes is determined by the view creator in its settings (i.e. secondary attributes). It is possible to filter the data displayed on the map from this pop-up by clicking on any attribute values. By doing so, only features having the selected attribute value will be displayed on the map. If several values are clicked, filters will be combined with the logical operator `OR` meaning that all features satisfying at least one filter/condition will be displayed on the map. To return to the initial state of the view, simply close the pop-up or click elsewhere in the map.
+When a feature is selected/clicked on the map, a pop-up showing its attribute values is displayed. The list of attributes is determined by the view creator in its settings (i.e. secondary attributes). It is possible to filter the data displayed on the map from this pop-up by clicking on any attribute values (vector views only). By doing so, only features having the selected attribute value will be displayed on the map. If several values are clicked, filters will be combined with the logical operator `OR` meaning that all features satisfying at least one filter/condition will be displayed on the map. To return to the initial state of the view, simply close the pop-up or click elsewhere in the map.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201324227-5edd5dad-2912-42f0-a39d-2c468d57da17.gif" width="800px">
 </p>
 
-The legend of every vector view is interactive meaning that clicking on specific rules will trigger a filter on the map.
+Data can also be filtered from the interactive legend of vector views by clicking on any rules which will trigger a filter on the map.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201322429-09460337-6d06-4a10-8398-6f848c5692fa.gif" width="800px">
 </p>
 
-Other data filter tools are available to users from the dedicated tool (see the above section).
+Other data filter tools (e.g. time slider) are available to users from the dedicated tool (see the above section).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201345297-23836fb2-1d2b-4211-bf35-7275f3d65666.gif" width="900px">
+</p>
