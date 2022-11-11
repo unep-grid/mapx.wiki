@@ -103,3 +103,4 @@ The legend of every vector view is interactive meaning that clicking on specific
   <img src="https://user-images.githubusercontent.com/19908801/201322429-09460337-6d06-4a10-8398-6f848c5692fa.gif" width="800px">
 </p>
 
+Other data filter tools are available to users from the dedicated tool (see the above section).
