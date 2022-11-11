@@ -89,3 +89,17 @@ Here is the complete list of tools that you will encounter when using MapX (some
 
 <SUP>2</SUP> access to these tools will depend on the rights specified in the view and your role in the project
 
+## Querying and filtering data
+
+When a feature is selected/clicked on the map, a pop-up showing its attribute values is displayed. The list of attributes is determined by the view creator in its settings (i.e. secondary attributes). It is possible to filter the data displayed on the map from this pop-up by clicking on any attribute values. By doing so, only features having the selected attribute value will be displayed on the map. If several values are clicked, filters will be combined with the logical operator `OR` meaning that all features satisfying at least one filter/condition will be displayed on the map. To return to the initial state of the view, simply close the pop-up or click elsewhere in the map.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201324227-5edd5dad-2912-42f0-a39d-2c468d57da17.gif" width="800px">
+</p>
+
+The legend of every vector view is interactive meaning that clicking on specific rules will trigger a filter on the map.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201322429-09460337-6d06-4a10-8398-6f848c5692fa.gif" width="800px">
+</p>
+
