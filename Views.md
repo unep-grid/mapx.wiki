@@ -111,9 +111,9 @@ Other data filter tools (e.g. time slider) are available to users from the dedic
 
 ## Sharing views between projects
 
-All types of view can be shared to other projects. Shared views are available without editing tools (i.e. view, style, dashboard) in secondary projects. Sharing can be done from the view editing panel by setting the name of the project(s) in which the view must be shared in the field “Other projects where the view is visible”. The available projects in which the view can be shared are those where the current editor is at least publisher. 
+All types of view can be shared to other projects. Shared views are available without editing tools (i.e. view, style, dashboard) in secondary projects. Sharing can be done from the view editing panel by setting the name of the project(s) in which the view must be shared in the field **Other projects where the view is visible**. The available projects in which the view can be shared are those where the current editor is at least publisher. 
 
-Views can also be imported into other projects by any user having reading right on it using the **Share this view in another project** tool (see above). However, this action can be performed only to projects in which the user is at least “publisher”. Views imported into a project are listed and can be removed from the project by publishers and administrators from the **Manage external views** available in the **Toolbox**.
+Views can also be imported into other projects by any user having reading right on it using the **Share this view in another project** tool (see [above](https://github.com/unep-grid/map-x-mgl/wiki/Views#tools)). However, this action can be performed only to projects in which the user is at least publisher. Views imported into a project are listed and can be removed from the project by publishers and administrators from the **Manage external views** available in the **Toolbox**.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201369854-a20fbec3-254d-4ec0-95fa-6f9dbcc766e0.jpg">
