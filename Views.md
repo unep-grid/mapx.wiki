@@ -125,12 +125,13 @@ Remember that publishing (and editing) views is limited to publishers and admini
    2. Define the view title
    3. Click on **Create** to validate. A message will confirm that everything went well.
       <p align="center">
-        <img src="https://user-images.githubusercontent.com/19908801/201603605-3e76e037-1511-4979-ba83-7ea6721a982e.png">
+        <img src="https://user-images.githubusercontent.com/19908801/201612864-29a427e2-ff56-4a08-9c1e-8507aa5a20d0.png" width="400px">
         </br>
       </p>
       <p align="center">
-        <img src="https://user-images.githubusercontent.com/19908801/201603644-ec9d09d6-4a23-42ad-a31a-959b59f53193.png">
+        <img src="https://user-images.githubusercontent.com/19908801/201613211-84ac875f-fde0-4a0a-b77e-ae55b655c70c.png" width="400px">
       </p>
+
 3. The new view is now available in the left panel but it is empty.
    <p align="center">
      <img src="https://user-images.githubusercontent.com/19908801/201603716-90c25e05-2b3f-440a-8ca7-1ffef0446b0f.png" width="800px">
@@ -138,13 +139,14 @@ Remember that publishing (and editing) views is limited to publishers and admini
 
 #### configuring a view
 
-1. To configure a vector view, click on it and then click on **Configure this view**:
+1. To configure a vector view, click on it and then click on **Edit this view**:
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/201604351-ba2c8bbe-29bc-44c7-b896-f7bf9e7b65c8.png">
+     <img src="https://user-images.githubusercontent.com/19908801/201613662-6f9707d9-7962-486e-8fb8-ba753c09b0ea.png" width="200px">
    </p>
+
 2. A configuration panel appears, fill out the form and once it is done, click on **Save**.
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/201604144-13644581-8620-427e-bd06-31dae0d513c6.png">
+     <img src="https://user-images.githubusercontent.com/19908801/201616010-5ef8ae33-525b-41ea-8ad0-4bcda394ff94.png" width="350px">
    </p>
 
     1. View title *[multilingual]*
@@ -159,7 +161,7 @@ Remember that publishing (and editing) views is limited to publishers and admini
     10. Get layer summary
     11. Add a mask to the view. This will produce an intersection between the two data sources (useful to observe overlapping features).
         <p align="center">
-          <img src="https://user-images.githubusercontent.com/19908801/201604190-873b3f79-f22f-41d9-adfc-184f72f18754.png">
+          <img src="https://user-images.githubusercontent.com/19908801/201616622-87ae0458-e55f-4b59-9803-dc7233902e2e.png" width="350px">
         </p>
 
 The view is now configured. The selected source variable is displayed on the map when the view is activated but no style has been defined.
@@ -170,13 +172,14 @@ The view is now configured. The selected source variable is displayed on the map
 
 #### Creating a style
 
-1. To create a style for a vector view, click on **Set the style of the view**:
+1. To create a style for a vector view, click on **Set the style of this view**:
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/201605653-52dfd79b-8897-489c-8433-097e3d812363.png">
+     <img src="https://user-images.githubusercontent.com/19908801/201617251-7bc5b911-4ea6-4a13-8cb7-b400f88e15d4.png" width="200px">
    </p>
+
 2. A configuration panel appears, fill out the form and once it is done, click on **Save**.
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/201605614-7e89e522-8ea0-4480-925a-4bbb777a662a.png" width="400px">
+     <img src="https://user-images.githubusercontent.com/19908801/201605614-7e89e522-8ea0-4480-925a-4bbb777a662a.png" width="450px">
    </p>
 
    1. Missing values: rule allowing to style NA/null value.
