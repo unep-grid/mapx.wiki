@@ -35,7 +35,7 @@
 - 3.5 Dashboards
   - 3.5.1 Interaction with dashboards
   - 3.5.2 Development of dashboards
-- 3.6 Publication of new views
+- 3.6 [Publication of new views](Views#publication-of-new-views)
 - 3.7 [Sharing views between projects](Views#sharing-views-between-projects)
 
 #### 4. [Metadata](Metadata)
