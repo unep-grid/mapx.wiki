@@ -103,10 +103,104 @@ Data can also be filtered from the interactive legend of vector views by clickin
   <img src="https://user-images.githubusercontent.com/19908801/201322429-09460337-6d06-4a10-8398-6f848c5692fa.gif" width="800px">
 </p>
 
-Other data filter tools (e.g. time slider) are available to users from the dedicated tool (see the above section).
+Other data filter tools (e.g. time-slider) are available to users from the dedicated tool (see the above section).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201345297-23836fb2-1d2b-4211-bf35-7275f3d65666.gif" width="900px">
+</p>
+
+## Publication of new views
+
+As described above, there are currently 4 types of views in MapX which all have particularities in their publishing process. In this section, the publishing process is described in detail for vector views and then the specifics of raster and custom codes views will be discussed. Story maps are covered in chapter **6. Story maps**.
+
+Remember that publishing (and editing) views is limited to publishers and administrators.
+
+### Vector views
+
+#### Creating a new view
+
+1. To add a view, click on **Create a new view** from the **Toolbox**.
+2. In the panel:
+   1. Select the desired type of view (vector, raster (WMS/WMTS), story map or custom code) - select **Vector tiles** to create a new view based on a source stored in MapX database
+   2. Define the view title
+   3. Click on **Create** to validate. A message will confirm that everything went well.
+      <p align="center">
+        <img src="https://user-images.githubusercontent.com/19908801/201603605-3e76e037-1511-4979-ba83-7ea6721a982e.png">
+        </br>
+      </p>
+      <p align="center">
+        <img src="https://user-images.githubusercontent.com/19908801/201603644-ec9d09d6-4a23-42ad-a31a-959b59f53193.png">
+      </p>
+3. The new view is now available in the left panel but it is empty.
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201603716-90c25e05-2b3f-440a-8ca7-1ffef0446b0f.png" width="800px">
+   </p>
+
+#### configuring a view
+
+1. To configure a vector view, click on it and then click on **Configure this view**:
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201604351-ba2c8bbe-29bc-44c7-b896-f7bf9e7b65c8.png">
+   </p>
+2. A configuration panel appears, fill out the form and once it is done, click on **Save**.
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201604144-13644581-8620-427e-bd06-31dae0d513c6.png">
+   </p>
+
+    1. View title *[multilingual]*
+    2. Small description of your view (data, source, etc.) *[multilingual]*
+    3. Select other projects where the view will be visible. The view will not be editable from these projects.
+    4. Define who can access this view in MapX
+    5. Define who can edit this view in MapX
+    6. Select the source layer from the database
+    7. Type of geometry (cannot be changed)
+    8. Select the source attribute to display in the view
+    9. Select secondary attribute(s) to be displayed in the pop-up and in the attribute table, and/or used in the dashboard
+    10. Get layer summary
+    11. Add a mask to the view. This will produce an intersection between the two data sources (useful to observe overlapping features).
+        <p align="center">
+          <img src="https://user-images.githubusercontent.com/19908801/201604190-873b3f79-f22f-41d9-adfc-184f72f18754.png">
+        </p>
+
+The view is now configured. The selected source variable is displayed on the map when the view is activated but no style has been defined.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201606904-9b6addc1-fde8-4d6d-955b-26b636530ce9.png">
+</p>
+
+#### Creating a style
+
+1. To create a style for a vector view, click on **Set the style of the view**:
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201605653-52dfd79b-8897-489c-8433-097e3d812363.png">
+   </p>
+2. A configuration panel appears, fill out the form and once it is done, click on **Save**.
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201605614-7e89e522-8ea0-4480-925a-4bbb777a662a.png" width="400px">
+   </p>
+
+   1. Missing values: rule allowing to style NA/null value.
+   2. Rules to classify the data displayed in the map can be set manually:
+      - `+` Rule: add a class in the legend.
+      - Value: values defining the intervals of each class.
+      - Label: labels will be displayed in the view’s legend in the left panel.
+      - Color, opacity & size: each class can be set independently of each other.
+      - Symbol: additional symbol can be added to each class feature.
+   3. The Auto style tool automatically classifies data according to a **Number of bins** and **Binning method** (user-defined). From this tool, it is also possible to choose a color ramp to apply to the generated classes. A click on **Update rules** transfers all generated rules to the main **Edit style** panel.
+      <p align="center">
+        <img src="https://user-images.githubusercontent.com/19908801/201605857-08b2549d-3724-4b49-9a8e-11166ddbca56.png" width="400px">
+      </p>
+   4. Include upper bound in interval: if checked, the intervals will include the upper bound. Whatever option is selected, the minimum and maximum value are always included in the first and last intervals.
+   5. Reverse displayed layers order: if checked, the layer stack will be reversed (the top rule will draw a layer at the bottom of the stack).
+   6. Show symbol with label: if using symbols with point data, should MapX add labels around it?
+   7. Zoom settings: option to vary the size of the points according to the zoom level.
+   8. Custom style (advanced users - requires knowledge of Mapbox style specifications): creating a style by directly editing the view code. More information in Mapbox documentation.
+   9. Legend title *[multilingual]*: title you want to give the legend.
+
+Once the style is defined, it will be applied to the layer automatically when it is consulted from the data catalog.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201605419-c7da8539-7d94-41d4-a8de-91bfab690e43.png">
 </p>
 
 ## Sharing views between projects
