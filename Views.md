@@ -206,6 +206,35 @@ Once the style is defined, it will be applied to the layer automatically when it
   <img src="https://user-images.githubusercontent.com/19908801/201605419-c7da8539-7d94-41d4-a8de-91bfab690e43.png">
 </p>
 
+## Raster views
+
+Unlike vector views which displays data published in the MapX database, raster views can only display data from external sources. They support Web Map Service (WMS) and Web Map Tile Service (WMTS) protocols from platforms that comply with the Open GeoConsortium (OGC) Standards. Their configuration differs a little from that of vector views:
+
+- the external data source and the source metadata are defined from the view's configuration panel.
+- the style of the layer and the legend are defined by the data provider and not in MapX.
+
+After having created a new raster view, publishers can use the addition fields in the configuration panel to set up the data source and to fill the metadata.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201645784-edbd4d18-a0cf-4ad2-8cc1-3eeea0ba5e16.png" width="400px">
+  <br>
+  <i>Figure 4: Addition fields in the raster views' configuration panel</i>
+</p>
+
+1. Size of the tiles: this value should match image dimensions (width x height in pixels) returned by the server. If the URL of the tiles server specifies other dimensions, it will not work.
+2. Use URL mirroring: as MapX requires an https connection with CORS enabled to fetch external content, the this option can be activated to solve issues related to a missing TLS certificate (e.g., `http` protocol instead of `https`) or misconfigured CORS headers. It will not work if TLS certificate is outdated or invalid.
+3. Display WMS configurator: this tool allows to automatically build tiles and legend URLs for a WMS endpoint. Publishers can choose from a drop-down list of predefined endpoints or manually enter a WMS endpoint to get the list of available layers. Once the layer to be published in MapX has been selected, a click on the **Update generated URL** button will automatically generate the queries to fetch the tiles and the legend from the service. As for WMTS, the **WMS configurator** does not support this type of service. Queries must be entered manually in the dedicated fields.
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/201645733-4af9835c-eba2-4a18-b6f6-01e1d1067b2a.png" width="400px">
+     <br>
+     <i>Figure 5: WMS configurator</i>
+   </p>
+4. URL of tiles endpoint: query to fetch the tiles (WMS/WMTS).
+5. URL of the legend: query to fetch the legend. Please note that only the PNG format is supported.
+6. Legend title *[multilingual]*: legend title to display in the view catalog.
+7. Source metadata: since 2021, users can describe the view using the complete MapX metadata template (see) within the raster view configuration panel. A link to download the data source can be provided in the **Source** section of the metadata template.
+
+
 ## Sharing views between projects
 
 All types of view can be shared to other projects. Shared views are available without editing tools (i.e. view, style, dashboard) in secondary projects. Sharing can be done from the view editing panel by setting the name of the project(s) in which the view must be shared in the field **Other projects where the view is visible**. The available projects in which the view can be shared are those where the current editor is at least publisher. 
@@ -215,6 +244,6 @@ Views can also be imported into other projects by any user having reading right 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201369854-a20fbec3-254d-4ec0-95fa-6f9dbcc766e0.jpg">
   <br>
-  <i>Figure 4: Importing views</i>
+  <i>Figure 6: Importing views</i>
 </p>
 
