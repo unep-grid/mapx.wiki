@@ -232,8 +232,19 @@ After having created a new raster view, publishers can use the addition fields i
 4. URL of tiles endpoint: query to fetch the tiles (WMS/WMTS).
 5. URL of the legend: query to fetch the legend. Please note that only the PNG format is supported.
 6. Legend title *[multilingual]*: legend title to display in the view catalog.
-7. Source metadata: since 2021, users can describe the view using the complete MapX metadata template (see) within the raster view configuration panel. A link to download the data source can be provided in the **Source** section of the metadata template.
+7. Source metadata: since 2021, users can describe the view using the complete MapX metadata template (see [4. Metadata](https://github.com/unep-grid/map-x-mgl/wiki/Metadata)) within the raster view configuration panel. A link to download the data source can be provided in the **Source** section of the metadata template.
 
+## Custom code views
+
+To have a larger spectrum of solutions when creating a view, MapX allows publishers to code a view and thus customize it to their needs. Custom code views allow, among other things, to publish external data (raster and/or vector), to integrate advanced features such as sliders and/or drop-down lists or even to interact with the map (e.g. zoom in on specific areas). The development of this type of view is reserved for advanced users as it requires knowledge of JavaScript, HTML, CSS and the Mapbox library.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/201961803-08161ec0-cd1a-4960-8952-266d6bbd9c14.png" width="600px">
+  <br>
+  <i>Figure 6: Custom code view development interface</i>
+</p>
+
+As it is for raster views, users can describe the view using the complete MapX metadata template (see [4. Metadata](https://github.com/unep-grid/map-x-mgl/wiki/Metadata)) within the custom code view configuration panel.
 
 ## Sharing views between projects
 
@@ -244,6 +255,6 @@ Views can also be imported into other projects by any user having reading right 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201369854-a20fbec3-254d-4ec0-95fa-6f9dbcc766e0.jpg">
   <br>
-  <i>Figure 6: Importing views</i>
+  <i>Figure 7: Importing views</i>
 </p>
 
