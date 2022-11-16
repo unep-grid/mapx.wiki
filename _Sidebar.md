@@ -32,10 +32,8 @@
   - 3.3.3 [Attribute table](Attribute-table)
   - 3.3.4 [Others](Views#tools)
 - 3.4 [Querying and filtering data](Views#querying-and-filtering-data)
-- 3.5 Dashboards
-  - 3.5.1 Interaction with dashboards
-  - 3.5.2 Development of dashboards
-- 3.6 [Publication of new views](Views#publication-of-new-views)
+- 3.5 [Publication of new views](Views#publication-of-new-views)
+- 3.6 [Dashboards](Views#dashboards)
 - 3.7 [Sharing views between projects](Views#sharing-views-between-projects)
 
 #### 4. [Metadata](Metadata)
