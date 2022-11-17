@@ -246,6 +246,8 @@ To have a larger spectrum of solutions when creating a view, MapX allows publish
 
 As it is for raster views, users can describe the view using the complete MapX metadata template (see [4. Metadata](https://github.com/unep-grid/map-x-mgl/wiki/Metadata)) within the custom code view configuration panel.
 
+If you are interested in developing your own custom code views, additional technical information and support can be obtained by contacting the MapX team at: [info@mapx.org](mailto:info@mapx.org)
+
 ## Dashboards
 
 :warning: To maintain the environment as flexible as possible, the creation and edition of dashboard is addressed to developers as coding skills are needed (JavaScript, HTML, CSS) but all users can interact with them regardless of their technical level.
