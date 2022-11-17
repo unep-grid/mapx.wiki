@@ -10,6 +10,8 @@ Users should pay attention that:
 - the columns of the attribute table are associated to the right data type (e.g. text attributes don't offer the same styling possibilities as numerical ones)
 - the dataset is stored in a format supported by MapX
 
+**IMPORTANT**: If your data has a time component and you want to activate the time-slider in MapX, you will need to preformat your dataset before importing it. To be integrated in a time-slider, dates must be stored in a column named `mx_t0` and time intervals must be stored in columns `mx_t0` (start date) and `mx_t1` (end date). The format of these columns must be [Unix epoch](https://en.wikipedia.org/wiki/Unix_time). Relevant information for converting from and to Unix epoch can be found at this address: [https://www.epochconverter.com/](https://www.epochconverter.com/).
+
 ### Supported formats
 
 Here is a list of formats supported by MapX for importing and exporting data:
