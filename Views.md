@@ -254,6 +254,12 @@ In MapX, a dashboard is an informative environment which can be developed/coded 
 
 As a dashboard is necessarily associated with a view, it is automatically displayed in the MapX interface when the view is opened from the data catalog. It can be resized from its active vertices, hidden by clicking on the icon in the bottom-right corner and even rearranged by the user (move and delete widgets). These actions are temporary and do not affect other users. The dashboard returns to its initial state when the view is consulted again.
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/202470923-d66117ca-65ee-4240-ad01-63fe688a80d6.gif">
+  <br>
+  <i>Figure 7: Interactions with a dashboard</i>
+</p>
+
 In a dashboard, each widget can display data based on two major types of interactions with the map:
 1. Static widgets show values that do not change with zoom or at click. Simply put, there is no interaction with the map.
 2. Dynamic widgets allows interacting with the map through:
@@ -274,6 +280,6 @@ Views can also be imported into other projects by any user having reading right 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201369854-a20fbec3-254d-4ec0-95fa-6f9dbcc766e0.jpg">
   <br>
-  <i>Figure 7: Importing views</i>
+  <i>Figure 8: Importing views</i>
 </p>
 
