@@ -54,8 +54,10 @@
 #### 6. [Story maps](Story-maps)
 
 - 6.1 [How to tell a great story?](Story-maps#how-to-tell-a-great-story)
-- 6.2 ...
-- 6.3 [Tips & tricks](Story-maps#tips--tricks)
+- 6.2 [Recommendations for story map development](Story-maps#recommendations-for-story-map-development)
+- 6.3 [Preparing your story map](Story-maps#preparing-your-story-map)
+- 6.4 ...
+- 6.5 [Tips & tricks](Story-maps#tips--tricks)
 
 #### 7. Advanced tools
 
