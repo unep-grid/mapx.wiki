@@ -4,11 +4,10 @@ A story map is a combination of a narrative, photos, and videos with interactive
 
 This chapter aims to provide MapX users with technical guidance on how to build a successful story map that is both interesting and informative. Furthermore, it includes the step-by-step procedure to build a story map.
 
+
 ## How to tell a great story?
 
 A great story map is visually appealing, simple, focused, and flows both seamlessly and logically.
-
-### A simple and targeted narrative
 
 First, think about your audience. Before you build your story map, think about who you want to reach, what you want your key messages to be, and how the audience may find it meaningful. Do you want to raise awareness, be informative or catalyze action? Craft your text, maps, and other content to suit your audience and your objectives. Avoid jargon and acronyms that might be confusing to viewers unfamiliar with the topic of your story.
 
@@ -21,40 +20,15 @@ In any medium, a good story typically has:
 * A turning point when change happens
 * A resolution
 
-### Prepare your story narrative
 
-To prepare your story map, you will need to:
-* Identify and collect the base layers of data required to tell your story
-* Collect any supporting media (i.e., photographs)
-* Interview relevant people
-* Know the problem
-* Be able to contextualize the problem
-* Know affected populations or beneficiaries of a project
-* Identify people who provided technical assistance
-* Identify challenges and outcomes
-* Know the timelines involved in your story
-
-We recommend creating what is known as a storyboard to plan your story map before developing it on the platform. With each step you should know what the content will include: a title, text, picture, video, and/or spatial data. You should then make sure the data is available within MapX. An example of a storyboard is available here and its implementation in MapX here.
-
-### Easy-to-read maps
-
-Make sure your maps are as simple, clear, and user-friendly as possible while incorporating cartography that matches your project. Edit your map to eliminate unnecessary details.
-
-Choose an appropriate base map; for example, in many cases, a simple grey background map might be better suited than satellite imagery with too many details. Think about what custom pop-ups, legends, and symbols you want to provide to deliver your map's message.
-
-### Multimedia content
-
-Media should also be optimized for web use. Make sure your image sizes are appropriate for use in your story map. For instance, using a 10MB photo is never a good idea in a web app. We recommend using photos with a size less than 1MB.
-
-Also remember to test your story map on different screen sizes and different devices (computer, tablet, smartphone): what looks great on one screen doesn't necessarily look great on another. This is particularly true between computer screens and mobile phones.
-
-### Recommendations for story map development
+## Recommendations for story map development
 
 * Develop story maps with 15 to 20 steps.
 * Craft your title to be intriguing and descriptive.
 * Begin with an introductory paragraph that summarizes the story and its conclusion. Try to include basic answers to the questions of ‘why, who, what, when, where.’ The reader should have a good idea of what took place after reading this paragraph.
 * Provide more details in the following paragraphs, elaborating on the brief information in the first paragraph.
 * Catch the audience's interest: use maps, images, key figures etc.
+* Make sure the maps you use show quality data, have appropriate styling and complete metadata.
 * Make your titles and subtitles active, engaging, and concise.
 * Personalize your story: add pictures, citations, interviews, videos etc. 
 * Give proper citation to maps, quotes and media used in the story map.
@@ -62,7 +36,13 @@ Also remember to test your story map on different screen sizes and different dev
 * Adapt the amount of text depending on its end-use: more text would be fine for online reading where less text would be appropriate if you plan to use this as a presentation.
 * Give a voice to your story: call to action at the end of your story map if necessary
 * Add a last step containing credits, contacts, organization logos, and if necessary, links to relevant external resources.
+* Test your story map on different screen sizes and different devices (computer, tablet, smartphone): what looks great on one screen doesn't necessarily look great on another. This is particularly true between computer screens and mobile phones.
+* Ensure that media loads quickly. For instance, it may take several seconds or even several minutes to load a 10MB image depending on the users internet connection. We recommend using photos with a file size less than 1MB.
 
+
+## Preparing your story map
+
+To prepare your story map, we recommend creating what is known as a storyboard to plan your story map before developing it on the platform. With each step you should know what the content will include: a title, text, picture, video, and/or spatial data. Before embarking on the implementation of your story map, make sure that all geospatial data is available in MapX and that you have collected and prepared all supporting media (i.e., photos, infographics, videos). An example of a storyboard is available [here](https://owncloud.unepgrid.ch/index.php/s/UQg31o7snXaYULF/download) and its implementation in MapX [here](https://app.mapx.org/static.html?language=en&views=MX-YF1T2-42JUK-5EXLM&zoomToViews=true&p=0&b=0&z=3.814&lat=19.573&lng=-86.892&t3d=false&sat=false&theme=water_light). 
 
 ## Tips & tricks
 
