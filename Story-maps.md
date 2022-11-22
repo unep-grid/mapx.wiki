@@ -58,9 +58,35 @@ Story maps are a special type of view in MapX. Their creation and configuration 
 
 ## Adding content to your story map
 
-Once you have created and configured your story map view, you can start designing/implementing its content.
-- To edit the content of your story map, click on Edit story in the view menu. This will open the main menu to edit the story. 
-- From here on, this guide will take you step by step through all the possible functionalities of designing the content of the story map.
+Once you have created and configured your story map (view), you can start designing/implementing its content.
+
+To edit the content of your story map, click on the **Edit story map** button in the view tools. This will open the main menu to edit the story.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203344687-b7104244-6050-4da9-9b61-e092eed5834e.png">
+  <br>
+  <i>Access to the story map editing tool</i>
+</p>
+
+From here on, this guide will take you step by step through all of all the tools at your disposal to design the content of the story map.
+
+### Defining the settings of the story map
+
+First, you should define the settings that will apply to the whole story map by clicking on the arrow  `>` to expend the **Settings** section:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203347600-a11f5f93-439f-43a5-8e60-2bfc2d15a4de.png">
+  <br>
+  <i>Global story map settings</i>
+</p>
+
+* **Theme**: Change application and map colors scheme (the default theme in MapX is **Classic light**)
+* **Projection**: Change map projection (the default projection in MapX is **Web Mercator**)
+* **Screen resolution**: Resolution of the page during reading. It will automatically scale to fit the screen and preserve content formatting. The default parameters of the screen resolution are automatically set on 720p (16:9). The most used screen resolution is 720p and 1080p.
+* **Dashboards display mode**: If view(s) in the story map have an associated dashboard, this setting allows to define how they will be rendered (i.e., open, closed or hidden). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
+* **Legends display mode**: Set how the legend panel should be displayed in the story map (i.e., open or closed). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
+* **Timeout before decreasing opacity [ms]**: Delay before decreasing the opacity of panels (i.e., legends, dashboards, pop-ups) and the menu bar in case of mouse inactivity.
+
 
 ## Tips & tricks
 
