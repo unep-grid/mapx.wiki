@@ -51,9 +51,11 @@
 - 5.2 [Managing sources](Sources#managing-sources)
 - 5.3 [Editing sources](Attribute-table-edition)
 
-#### 6. Story maps
+#### 6. [Story maps](Story-maps)
 
-- _To be completed_
+- 6.1 [How to tell a great story?](Story-maps#how-to-tell-a-great-story)
+- 6.2 ...
+- 6.3 [Tips & tricks](Story-maps#tips--tricks)
 
 #### 7. Advanced tools
 
