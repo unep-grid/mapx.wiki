@@ -44,6 +44,24 @@ In any medium, a good story typically has:
 
 To prepare your story map, we recommend creating what is known as a storyboard to plan your story map before developing it on the platform. With each step you should know what the content will include: a title, text, picture, video, and/or spatial data. Before embarking on the implementation of your story map, make sure that all geospatial data is available in MapX and that you have collected and prepared all supporting media (i.e., photos, infographics, videos). An example of a storyboard is available [here](https://owncloud.unepgrid.ch/index.php/s/UQg31o7snXaYULF/download) and its implementation in MapX [here](https://app.mapx.org/static.html?language=en&views=MX-YF1T2-42JUK-5EXLM&zoomToViews=true&p=0&b=0&z=3.814&lat=19.573&lng=-86.892&t3d=false&sat=false&theme=water_light). 
 
+## Glossary
+
+Here are the specific terms you will find in the story map editing tool:
+
+- **Step**: the steps of your story map are what appears on the screen. These are equivalent to “chapters” of your story: when the first chapter is over, create another by adding a new step.
+- **Slide**: a slide is the box containing the text or images you see on your screen. You can show different slides one your screen, meaning you can add different slides to each step.
+- **Class**: the class is the parameter given to your slide. It determines the position of your slides on the screen, the level of transparency, etc.
+
+## Creating a story map view
+
+Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in §3.5 [Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
+
+## Adding content to your story map
+
+Once you have created and configured your story map view, you can start designing/implementing its content.
+- To edit the content of your story map, click on Edit story in the view menu. This will open the main menu to edit the story. 
+- From here on, this guide will take you step by step through all the possible functionalities of designing the content of the story map.
+
 ## Tips & tricks
 
 ### List of current shortcuts
