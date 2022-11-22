@@ -44,6 +44,7 @@ In any medium, a good story typically has:
 
 To prepare your story map, we recommend creating what is known as a storyboard to plan your story map before developing it on the platform. With each step you should know what the content will include: a title, text, picture, video, and/or spatial data. Before embarking on the implementation of your story map, make sure that all geospatial data is available in MapX and that you have collected and prepared all supporting media (i.e., photos, infographics, videos). An example of a storyboard is available [here](https://owncloud.unepgrid.ch/index.php/s/UQg31o7snXaYULF/download) and its implementation in MapX [here](https://app.mapx.org/static.html?language=en&views=MX-YF1T2-42JUK-5EXLM&zoomToViews=true&p=0&b=0&z=3.814&lat=19.573&lng=-86.892&t3d=false&sat=false&theme=water_light). 
 
+
 ## Glossary
 
 Here are the specific terms you will find in the story map editing tool:
@@ -52,9 +53,11 @@ Here are the specific terms you will find in the story map editing tool:
 - **Slide**: a slide is the box containing the text or images you see on your screen. You can show different slides one your screen, meaning you can add different slides to each step.
 - **Class**: the class is the parameter given to your slide. It determines the position of your slides on the screen, the level of transparency, etc.
 
+
 ## Creating a story map view
 
 Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in §3.5 [Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
+
 
 ## Adding content to your story map
 
@@ -87,6 +90,11 @@ First, you should define the settings that will apply to the whole story map by 
 * **Legends display mode**: Set how the legend panel should be displayed in the story map (i.e., open or closed). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
 * **Timeout before decreasing opacity [ms]**: Delay before decreasing the opacity of panels (i.e., legends, dashboards, pop-ups) and the menu bar in case of mouse inactivity.
 
+### Creating a step
+
+The step is the space containing your narrative, your pictures, etc. that support the map. It is basically a chapter of your story map (similar to the slide concept in PowerPoint). Typically, a story map has between 15 and 20 steps. To create a complete story map, you will have to repeat the operations described in the sections below for each of them.
+
+To create/add a new step, click on the `+step` button. Once the step is created, you can expand its editing section by clicking on the `>` arrow.
 
 ## Tips & tricks
 
