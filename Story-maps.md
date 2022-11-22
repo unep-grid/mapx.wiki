@@ -64,7 +64,7 @@ Also remember to test your story map on different screen sizes and different dev
 * Add a last step containing credits, contacts, organization logos, and if necessary, links to relevant external resources.
 
 
-## Tips
+## Tips & tricks
 
 ### List of current shortcuts
 
