@@ -56,7 +56,7 @@ Here are the specific terms you will find in the story map editing tool:
 
 ## Creating a story map view
 
-Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in §[3.5 Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
+Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in [§3.5 Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
 
 
 ## Adding content to your story map
@@ -66,7 +66,7 @@ Once you have created and configured your story map (view), you can start design
 To edit the content of your story map, click on the **Edit story map** button in the view tools. This will open the main menu to edit the story.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/203344687-b7104244-6050-4da9-9b61-e092eed5834e.png">
+  <img src="https://user-images.githubusercontent.com/19908801/203344687-b7104244-6050-4da9-9b61-e092eed5834e.png" width="800px">
   <br>
   <i>Access to the story map editing tool</i>
 </p>
@@ -78,7 +78,7 @@ From here on, this guide will take you step by step through all of all the tools
 First, you should define the settings that will apply to the whole story map by clicking on the arrow  `>` to expend the **Settings** section:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/203347600-a11f5f93-439f-43a5-8e60-2bfc2d15a4de.png">
+  <img src="https://user-images.githubusercontent.com/19908801/203347600-a11f5f93-439f-43a5-8e60-2bfc2d15a4de.png" width="600px">
   <br>
   <i>Global story map settings</i>
 </p>
@@ -105,7 +105,7 @@ To create/add a new step, click on the `+ Step` button. Once the step is created
 Here is a brief overview of the different tools you will find in the step editing section. They are all described in detail in dedicated subsections that you will find further down this page.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/203527503-6d9c641b-4e20-4e49-b51b-a42eb60f9e4b.png" width="450px">
+  <img src="https://user-images.githubusercontent.com/19908801/203527503-6d9c641b-4e20-4e49-b51b-a42eb60f9e4b.png" width="400px">
   <br>
   <i>Step editing section</i>
 </p>
@@ -122,6 +122,42 @@ Here is a brief overview of the different tools you will find in the step editin
 **Important**
 * Remember to regularly save your draft story map by clicking on the **Save** button located at the bottom of the story map editor. 
 * The **Preview** button lets you see what the story map will look like. This is especially useful when experimenting with different design solutions for the content you want to display.
+
+#### Creating a slide
+
+By creating slides (the building blocks of a step), you add content into the step of the story map. It is recommended to add one slide per content (e.g., title, text, photo, video, etc.).
+
+To add a new slide, expand the **Slide** section by clicking on `>` arrow and then click on the `+ Slide` button.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203564119-3615d83f-266c-4a55-a548-d57f32a6620f.png" width="350px">
+  <br>
+  <i>Creating a slide</i>
+</p>
+
+To stay organized, title your slide immediately after creating it (e.g., slide 1: photo; slide 2: text; etc.).
+
+It is possible to add content to the slide in HTML format directly from the **Content** section but we recommend that you do not do so. A more interactive method for adding text, image or video is available and described below. Before adding content interactively, we recommend that you configure the step as follows:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203583667-881655ea-b6d2-4142-a883-4e136fbd6ecd.png" width="350px">
+  <br>
+  <i>Slide settings</i>
+</p>
+
+* **Text color**: click on the color bar to choose the color to be applied to the text.
+* **Background color**: click on the color bar to choose the color to be applied to the background of the slide.
+* **Background opacity**: click on the number in the box and define manually the opacity between 0 and 1. **NB**: 0 is totally transparent and 1 is totally opaque.
+* **Base text size in pixels**: click on the text size number in the box and define manually the size of the text.
+* **Effects**: this section allows you to configure parallax effect(s) on the slide. This is an advanced option that is not widely used in MapX and therfore, not covered in detail in this document.
+* **Allow scrolling**: enable this option if the slide content goes outside the container. A scrollbar will be displayed automatically.
+* **Slide classes**: click on this section to define the positioning of your slide using the pre-configured classes. Classes can be combined (e.g., `half-top / half-bottom` + `half-left / half-right` to place the slide in the quadrant of your choice).
+
+**Tips on classes**:
+* Photos look good when either placed in one of the quadrants or as a full-size image in the background.
+* Full screen titles look good with e.g., the `half-horizontal-center` class for the text and a full-size image in the background. 
+* Adding the `image-cover` class to the slide means that if you insert a photo, it will be displayed over the whole slide defined by the other classes. You can change the order of the image in the slide so that text is displayed on top using the arrows next to the slide number.
+* The `text` classes define the alignment of the text within the slide. 
 
 
 ## Tips & tricks
