@@ -56,7 +56,7 @@ Here are the specific terms you will find in the story map editing tool:
 
 ## Creating a story map view
 
-Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in §3.5 [Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
+Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in §[3.5 Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
 
 
 ## Adding content to your story map
@@ -94,7 +94,35 @@ First, you should define the settings that will apply to the whole story map by 
 
 The step is the space containing your narrative, your pictures, etc. that support the map. It is basically a chapter of your story map (similar to the slide concept in PowerPoint). Typically, a story map has between 15 and 20 steps. To create a complete story map, you will have to repeat the operations described in the sections below for each of them.
 
-To create/add a new step, click on the `+step` button. Once the step is created, you can expand its editing section by clicking on the `>` arrow.
+To create/add a new step, click on the `+ Step` button. Once the step is created, you can expand its editing section by clicking on the `>` arrow.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203524205-2884e44d-8b03-4c4a-b042-7ba35ab6d5e9.gif">
+  <br>
+  <i>Creating a step</i>
+</p>
+
+Here is a brief overview of the different tools you will find in the step editing section. They are all described in detail in dedicated subsections that you will find further down this page.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/203527503-6d9c641b-4e20-4e49-b51b-a42eb60f9e4b.png" width="450px">
+  <br>
+  <i>Step editing section</i>
+</p>
+
+* **Step name** to give a title to the step to keep your story map organized. Titles can be edited at any time. As a story map typically has 15-20 steps, finding the step you want to edit becomes easier and will allow the reader to know where they are in your story. You can move your steps around by clicking the up and down arrows beneath each step title.
+* **Slides** to add a slide to the step. This is basically adding an element to the current slide of the story map (e.g., photo, text, video, etc.).
+* **Views to activate** to add data on the map.
+* **Base layer configuration** to add a high-resolution aerial imagery to the map and/or to enable the 3d terrain mode which make elevation appears in 3 dimensions. The 3d terrain mode renders well at high zoom, with the camera tilted.
+* **Position of the map** to either manually enter the center coordinates and zoom of the map or (recommended) use the **Update using current map parameter** to automatically set the map according to its current position. This determines what geographic area is displayed on the map. 
+* **Map animation** to set the way of transitioning from one step to the next step of the story map.
+* **Autoplay settings** to define how the step will be played when the story map is consulted in autoplay mode (triggered by pressing the spacebar), in particular the time during which the step is displayed.
+* **Dashboards display mode** and **Legends display mode** to override the global options set in the story map settings.
+
+**Important**
+* Remember to regularly save your draft story map by clicking on the **Save** button located at the bottom of the story map editor. 
+* The **Preview** button lets you see what the story map will look like. This is especially useful when experimenting with different design solutions for the content you want to display.
+
 
 ## Tips & tricks
 
