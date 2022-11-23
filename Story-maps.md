@@ -97,7 +97,7 @@ The step is the space containing your narrative, your pictures, etc. that suppor
 To create/add a new step, click on the `+ Step` button. Once the step is created, you can expand its editing section by clicking on the `>` arrow.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/203524205-2884e44d-8b03-4c4a-b042-7ba35ab6d5e9.gif">
+  <img src="https://user-images.githubusercontent.com/19908801/203524205-2884e44d-8b03-4c4a-b042-7ba35ab6d5e9.gif" width="450px">
   <br>
   <i>Creating a step</i>
 </p>
@@ -140,9 +140,7 @@ To stay organized, title your slide immediately after creating it (e.g., slide 1
 It is possible to add content to the slide in HTML format directly from the **Content** section but we recommend that you do not do so. A more interactive method for adding text, image or video is available and described below. Before adding content interactively, we recommend that you configure the step as follows:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/203583667-881655ea-b6d2-4142-a883-4e136fbd6ecd.png" width="350px">
-  <br>
-  <i>Slide settings</i>
+  <img src="https://user-images.githubusercontent.com/19908801/203587751-85136f0b-75e6-4598-8cac-2b15132fd583.gif" width="450px">
 </p>
 
 * **Text color**: click on the color bar to choose the color to be applied to the text.
