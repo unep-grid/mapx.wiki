@@ -60,6 +60,8 @@ In either mode, editing is straightforward. First, select the cell(s) to edit an
 
 :warning: As long as the **Edit vector source** tool has not been closed, it is possible to undo/redo all the changes using the dedicated buttons (located at the bottom of the panel).
 
+:warning: Numeric values must be formatted with a `.` as a decimal separator.
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200344486-57a5245c-2520-4510-9030-1a9cd2932427.gif" width="798px">
 </p>
@@ -79,6 +81,8 @@ Four advanced tools are available from the dedicated button at the bottom of the
    - spaces, special characters and [reserved keywords](https://www.postgresql.org/docs/current/sql-keywords-appendix.html) are prohibited
    - length should be more than 3 and less than 50 characters
    - no duplicates
+   
+   :warning: New columns are not automatically added to secondary attributes of views. Therefore, the view settings need to be updated to use them in a dashboard or visualize them (i.e., attributes table, pop-up) (more details [here](https://github.com/unep-grid/map-x-mgl/wiki/Views#configuring-a-view)).
 
 2. **Remove a column**: allows to remove a specific column from the source. The deletion will be performed in the database and all interactive tables. It is not possible to undo this operation. As MapX does not offer a recovery service, data will be permanently deleted.
 
