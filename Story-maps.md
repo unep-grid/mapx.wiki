@@ -119,9 +119,13 @@ Here is a brief overview of the different tools you will find in the step editin
 * **Autoplay settings** to define how the step will be played when the story map is consulted in autoplay mode (triggered by pressing the spacebar), in particular the time during which the step is displayed.
 * **Dashboards display mode** and **Legends display mode** to override the global options set in the story map settings.
 
+***
+
 **Important**
 * Remember to regularly save your draft story map by clicking on the **Save** button located at the bottom of the story map editor. 
 * The **Preview** button lets you see what the story map will look like. This is especially useful when experimenting with different design solutions for the content you want to display.
+
+***
 
 #### Creating a slide
 
@@ -151,11 +155,67 @@ It is possible to add content to the slide in HTML format directly from the **Co
 * **Allow scrolling**: enable this option if the slide content goes outside the container. A scrollbar will be displayed automatically.
 * **Slide classes**: click on this section to define the positioning of your slide using the pre-configured classes. Classes can be combined (e.g., `half-top / half-bottom` + `half-left / half-right` to place the slide in the quadrant of your choice).
 
-**Tips on classes**:
+
+***
+
+**Tips on classes**
 * Photos look good when either placed in one of the quadrants or as a full-size image in the background.
 * Full screen titles look good with e.g., the `half-horizontal-center` class for the text and a full-size image in the background. 
 * Adding the `image-cover` class to the slide means that if you insert a photo, it will be displayed over the whole slide defined by the other classes. You can change the order of the image in the slide so that text is displayed on top using the arrows next to the slide number.
-* The `text` classes define the alignment of the text within the slide. 
+* The `text` classes define the alignment of the text within the slide.
+
+***
+
+Once the slides are configured, press the **Preview** button to view your step. To edit the content of the slides in interactive mode, press the pencil button in the upper-left corner. You can now click in a slide and add content i.e., text, photos, videos. A panel containing text formatting options and tools for adding images and videos is automatically displayed in the interface as soon as this editing mode is activated.
+
+When done with editing: click on the green button located on the top-right corner of the screen to save the changes or click on the red button to discard all changes.
+
+***
+
+**Add a hyperlink**
+
+You may need to add a hyperlink in your narrative to refer to further information or to cite the data provider. To do so, select the text to attach the hyperlink to, and click on the “tie” icon. A text box appears above the text highlighted, paste the hyperlink of your choice, and click on the green button to validate your choice.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204009818-3f0215bc-7be8-45be-9258-47f8af68aa10.png">
+  <br>
+  <i>Add a hyperlink</i>
+</p>
+
+***
+
+#### Activate views
+
+
+#### Position of the map
+
+By default, the steps cover the entire world which is suitable for the visualization of global data but depending on the subject you are addressing, it may be relevant to show a specific geographic area in the map in your story map. To do so:
+1. Expand the **Position of the map** section.
+2. Click on the lock button in the menu bar (top-right corner) to unlock the map.
+3. With your mouse, you can now zoom in, zoom out, and move the map as much as you want to select the area of your interest.
+4. Click again on the lock button to lock the map.
+5. Click on the **Update using current map parameters** to update the geographic coordinates of the map according to the map you see on your screen. The geographic coordinates of your map appear automatically in the text boxes.
+
+#### Map animation
+
+The **Map animation** section lets you choose the transition from one step to the next in a story map.
+
+:warning: The settings you put here apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the map animation setting on Step 2.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png">
+  <br>
+  <i>Map animation section</i>
+</p>
+
+* **Animation duration**: the time over which the transition spans in millisecond [ms].
+* **Trajectory method**: this describes the kind of transition between the steps. 
+* **Animation function** and **Animation function exponent**: these are additional settings you can experiment to personalize the map animation of your story map. 
+
+
+#### Sharing a story map
+
+You can use the **Sharing manager** to generate a link and share it on social media or by email. The use of this tool is described in details in [§2.4.4 Sharing manager](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager). We recommend that you share story maps in static mode (default mode) which allows them to be read automatically when the link is opened.
 
 
 ## Tips & tricks
