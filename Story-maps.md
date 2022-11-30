@@ -176,7 +176,7 @@ When done with editing: click on the green button located on the top-right corne
 You may need to add a hyperlink in your narrative to refer to further information or to cite a data source. To do so, select the text to attach the hyperlink to, and click on the “tie” icon. A text box appears above the highlighted text, paste your link, and click on the green (check) button to save it. If you want the link to open in a new tab (which we recommend), you just have to click on the “external” (circled in purple) button before saving your link.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/204727071-a38e3cae-5f69-4e84-8273-0f5a322bee51.png">
+  <img src="https://user-images.githubusercontent.com/19908801/204727071-a38e3cae-5f69-4e84-8273-0f5a322bee51.png" width="450px">
   <br>
   <i>Add a hyperlink</i>
 </p>
@@ -212,7 +212,7 @@ The **Map animation** section lets you choose the transition from one step to th
 :warning: The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** settings on Step 2.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png">
+  <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png" width="450px">
   <br>
   <i>Map animation section</i>
 </p>
