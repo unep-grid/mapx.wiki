@@ -193,11 +193,15 @@ By default, the steps cover the entire world which is suitable for the visualiza
 4. Click again on the lock button to lock the map.
 5. Click on the **Update using current map parameters** to update the geographic coordinates of the map according to the map you see on your screen. The geographic coordinates of your map appear automatically in the text boxes.
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204750472-0b000270-a444-4647-a089-4d9ece594097.gif" width="750px">
+</p>
+
 #### Map animation
 
 The **Map animation** section lets you choose the transition from one step to the next in a story map.
 
-:warning: The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** setting on Step 2.
+:warning: The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** settings on Step 2.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png">
@@ -277,7 +281,8 @@ MapX also has an integrated validator, but it's turned off at the moment. So, yo
 
 5. Copy the result. In Chrome interactive console, the command `copy(txt)` will copy the result in your clipboard.
 6. Paste the result in [jsfiddle.net](https://jsfiddle.net/), under the HTML section
-7. Now you can see issues visually. E.g. 
-   
-   ![image](https://user-images.githubusercontent.com/1196833/38861742-92971480-4233-11e8-927b-d75c61aa8c69.png)
+7. Now you can see issues visually, for example:
 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/1196833/38861742-92971480-4233-11e8-927b-d75c61aa8c69.png" width="500px">
+   </p>
