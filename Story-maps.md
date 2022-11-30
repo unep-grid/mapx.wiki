@@ -102,7 +102,7 @@ To create/add a new step, click on the `+ Step` button. Once the step is created
   <i>Creating a step</i>
 </p>
 
-Here is a brief overview of the different tools you will find in the step editing section. They are all described in detail in dedicated subsections that you will find further down this page.
+Here is a brief overview of the different tools you will find in the step editing section some of which are detailed in dedicated subsections that you will find further down this page.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/203527503-6d9c641b-4e20-4e49-b51b-a42eb60f9e4b.png" width="400px">
