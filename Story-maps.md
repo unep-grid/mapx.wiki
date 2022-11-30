@@ -166,9 +166,19 @@ It is possible to add content to the slide in HTML format directly from the **Co
 
 ***
 
-Once the slides are configured, press the **Preview** button to view your step. To edit the content of the slides in interactive mode, press the pencil button in the upper-left corner. You can now click in a slide and add content i.e., text, photos, videos. A panel containing text formatting options and tools for adding images and videos is automatically displayed in the interface as soon as this editing mode is activated.
+Once the slides are configured, press the **Preview** button to view your step. To edit the content of the slides in interactive mode, press the pencil button in the top-left corner. You can now click in a slide and add content i.e., text, photos, videos. A panel containing text formatting options and tools for adding images and videos is automatically displayed in the interface as soon as this editing mode is activated.
 
-When done with editing: click on the green button located on the top-right corner of the screen to save the changes or click on the red button to discard all changes.
+When done with editing, click on the green button located on the top-left corner of the screen to save all changes or click on the red button to discard them.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204776565-7af10fdb-249c-4b05-9ab0-ce282f84080c.gif" width="750px">
+</p>
+
+In case an image and/or a video is added in a slide, it can be resized by dragging one of its corners and its positioning can be fine-tuned using additional options by clicking on the “img” or “iframe” button located in the bottom-left corner.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204772310-be9a23da-ad69-49b5-9a49-2ef95a7246e7.gif" width="750px">
+</p>
 
 
 #### Add a hyperlink
