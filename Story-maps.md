@@ -59,7 +59,7 @@ Here are the specific terms you will find in the story map editing tool:
 Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in [§3.5 Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
 
 
-## Adding content to your story map
+## Adding content to a story map
 
 Once you have created and configured your story map (view), you can start designing/implementing its content.
 
@@ -73,7 +73,7 @@ To edit the content of your story map, click on the **Edit story map** button in
 
 From here on, this guide will take you step by step through all of all the tools at your disposal to design the content of the story map.
 
-### Defining the settings of the story map
+### Defining the settings of a story map
 
 First, you should define the settings that will apply to the whole story map by clicking on the arrow  `>` to expend the **Settings** section:
 
