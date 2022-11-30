@@ -56,8 +56,13 @@
 - 6.1 [How to tell a great story?](Story-maps#how-to-tell-a-great-story)
 - 6.2 [Recommendations for story map development](Story-maps#recommendations-for-story-map-development)
 - 6.3 [Preparing your story map](Story-maps#preparing-your-story-map)
-- 6.4 ...
-- 6.5 [Tips & tricks](Story-maps#tips--tricks)
+- 6.4 [Glossary](Story-maps#glossary)
+- 6.5 [Creating a story map view](Story-maps#creating-a-story-map-view)
+- 6.6 [Adding content to a story map](Story-maps#adding-content-to-a-story-map)
+  - 6.6.1 [Defining the settings of a story map](Story-maps#defining-the-settings-of-a-story-map)
+  - 6.6.2 [Creating a step](Story-maps#creating-a-step)
+- 6.7 [Sharing a story map](Story-maps#sharing-a-story-map)
+- 6.8 [Tips & tricks](Story-maps#tips--tricks)
 
 #### 7. Advanced tools
 
