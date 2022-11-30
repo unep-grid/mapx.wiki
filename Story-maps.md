@@ -181,7 +181,7 @@ In case an image and/or a video is added in a slide, it can be resized by draggi
 </p>
 
 
-#### Add a hyperlink
+#### Adding a hyperlink
 
 You may need to add a hyperlink in your narrative to refer to further information or to cite a data source. To do so, select the text to attach the hyperlink to, and click on the “tie” icon. A text box appears above the highlighted text, paste your link, and click on the green (check) button to save it. If you want the link to open in a new tab (which we recommend), you just have to click on the “external” (circled in purple) button before saving your link.
 
