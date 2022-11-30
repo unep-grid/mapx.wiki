@@ -183,6 +183,14 @@ You may need to add a hyperlink in your narrative to refer to further informatio
 
 #### Activate views
 
+The **Activate views** section allows you to enable spatial data (views) to be displayed in the map for a given step. All public views as well as private views for which you have read rights (except for story maps, no inception possible) can be activated in the map. Multiple views can be activated in the same step and if so, they will be organized according to the order defined in the tool (e.g., View 1 being the top layer and the View 2 being the bottom layer).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/204758867-a2a4630d-6ff6-4526-81bc-3a5cc7597454.gif" width="750px">
+</p>
+
+**Reminder**: if you want to display your data with the aerial mode as basemap, you will have to activate it from the **Base layer configuration** section.
+
 
 #### Position of the map
 
