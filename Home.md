@@ -1,17 +1,15 @@
 **Welcome to all MapX users!**
 
-If you are looking for training material, we advise you to refer to the table of contents located on the right side of this page. It contains all the pages developed by the MapX team to learn and master MapX concepts and tools.
+If you are looking for training material, we advise you to refer to the table of contents located on the right side of this page. It contains all the pages developed by the MapX team to learn and master MapX concepts and tools. 
+
+The training material has not been optimized for mobile devices. Some images, tables or GIFs may not be suitable for this kind of device. Therefore, we recommend that you consult its content from a laptop or a desktop computer.
+
+For the best experience, we recommend using the latest version of [Google Chrome](https://www.google.com/intl/fr/chrome/) and disabling browser extensions when using MapX (e.g. ad-blockers can prevent MapX from loading external content such as data, images, videos).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/202702038-7d6a0d8d-dbb6-413a-8ddd-591c23b9d3c5.gif" width="1000px">
+  <img src="https://user-images.githubusercontent.com/19908801/204815581-6aeffde4-9617-41d4-b8e9-157a0102b7e7.gif">
   <br>
-  <i>MapX allows to integrate statistical data complementing the information shown in the map.</i>
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/202485793-83010266-068d-4367-baea-6cc8bac6ac30.gif">
-  <br>
-  <i>Aerial view with 3D mode activated</i>
+  <i>MapX allows to visualize the temporal evolution of cartographic and statistical data.</i>
 </p>
 
 A complete Frequently Asked Questions (FAQ) section is available on the MapX website and can be accessed from this link: <https://www.mapx.org/faq/>.
