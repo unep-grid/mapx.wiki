@@ -170,19 +170,16 @@ Once the slides are configured, press the **Preview** button to view your step. 
 
 When done with editing: click on the green button located on the top-right corner of the screen to save the changes or click on the red button to discard all changes.
 
-***
 
-**Add a hyperlink**
+#### Add a hyperlink
 
-You may need to add a hyperlink in your narrative to refer to further information or to cite the data provider. To do so, select the text to attach the hyperlink to, and click on the “tie” icon. A text box appears above the text highlighted, paste the hyperlink of your choice, and click on the green button to validate your choice.
+You may need to add a hyperlink in your narrative to refer to further information or to cite a data source. To do so, select the text to attach the hyperlink to, and click on the “tie” icon. A text box appears above the highlighted text, paste your link, and click on the green (check) button to save it. If you want the link to open in a new tab (which we recommend), you just have to click on the “external” (circled in purple) button before saving your link.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/204009818-3f0215bc-7be8-45be-9258-47f8af68aa10.png">
+  <img src="https://user-images.githubusercontent.com/19908801/204727071-a38e3cae-5f69-4e84-8273-0f5a322bee51.png">
   <br>
   <i>Add a hyperlink</i>
 </p>
-
-***
 
 #### Activate views
 
@@ -200,7 +197,7 @@ By default, the steps cover the entire world which is suitable for the visualiza
 
 The **Map animation** section lets you choose the transition from one step to the next in a story map.
 
-:warning: The settings you put here apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the map animation setting on Step 2.
+:warning: The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** setting on Step 2.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png">
@@ -213,10 +210,11 @@ The **Map animation** section lets you choose the transition from one step to th
 * **Animation function** and **Animation function exponent**: these are additional settings you can experiment to personalize the map animation of your story map. 
 
 
-#### Sharing a story map
+## Sharing a story map
 
 You can use the **Sharing manager** to generate a link and share it on social media or by email. The use of this tool is described in details in [§2.4.4 Sharing manager](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager). We recommend that you share story maps in static mode (default mode) which allows them to be read automatically when the link is opened.
 
+The **Sharing manager** is also available in the menu bar when the story map is played. This way, readers can either share the story map itself or share the views displayed in the map for a given step.
 
 ## Tips & tricks
 
@@ -228,23 +226,7 @@ You can use the **Sharing manager** to generate a link and share it on social me
 * `← ↑ → ↓` Next / previous step. Continuous keypress will fast-forward the steps
 * `0-9` Activate step number. Type without pause to reach a number greater than "9". For example, type `1` then `3` to activate step 13. There is no key repeat prevention: if you keep pressing `1`, it will try to reach step `11111111` : the last step will be played.
 
-Note: Shortcuts only work in edit mode if the focus is on the map and the text editor is not active.
-
-### Opening hyperlinks in new tabs
-
-1. from the story map code:
-
-    Use `target="_blank"`
-    ```html 
-    <a href="https://www.mapx.org" target="_blank">Link</a>
-    ```
-
-    [More info here ...](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks)
-
-2. from the editor:
-
-    From the editor, you can achieve this by clicking on the "external" icon :
-    <img width="717" alt="Screenshot 2019-06-13 at 12 11 07" src="https://user-images.githubusercontent.com/1196833/59424553-78c0df80-8dd4-11e9-9e66-169b1a1dc664.png">
+**Note**: Shortcuts only work in edit mode if the focus is on the map and the text editor is not active.
 
 ### How to handle badly formatted HTML from story map slides ?
 
@@ -252,9 +234,11 @@ Note: Shortcuts only work in edit mode if the focus is on the map and the text e
 
 - When the visual editor is launched , a cog logo appears and the editor toolbar does not show up.
 - An error is visible in the console:
-    ```js
-    Error: Transition is undefined: ...
-    ```
+
+  ```js
+  Error: Transition is undefined: ...
+  ```
+
 - Other "it does not work after I've made a manual operation" errors.
 
 #### Probable cause
@@ -273,23 +257,27 @@ MapX also has an integrated validator, but it's turned off at the moment. So, yo
 
 1. Copy the JSON code from the story map editor
 2. Open a javascript console
-3. Paste the JSON in a variable. e.g. 
-    ```js 
+3. Paste the JSON in a variable, for example:
+ 
+   ```js 
    var story={ "steps": []} 
    ```
+
 4. Using a nested loop, extract the HTML for the desired language:
-    ```js
-    var txt = "";
-    story.steps.forEach(
-      function(s) {
-        s.slides.forEach(function(sl) {
-          txt = txt + sl.html.en
-        })
-      })
-    ```
+
+   ```js
+   var txt = "";
+   story.steps.forEach(
+     function(s) {
+       s.slides.forEach(function(sl) {
+         txt = txt + sl.html.en
+       })
+     })
+   ```
+
 5. Copy the result. In Chrome interactive console, the command `copy(txt)` will copy the result in your clipboard.
 6. Paste the result in [jsfiddle.net](https://jsfiddle.net/), under the HTML section
 7. Now you can see issues visually. E.g. 
-
-    ![image](https://user-images.githubusercontent.com/1196833/38861742-92971480-4233-11e8-927b-d75c61aa8c69.png)
+   
+   ![image](https://user-images.githubusercontent.com/1196833/38861742-92971480-4233-11e8-927b-d75c61aa8c69.png)
 
