@@ -4,20 +4,20 @@ The **Sharing manager** enables users to create and customize links to MapX cont
 
 ## How to create a share link in MapX?
 
-Users regardless of their privileges can access the **Sharing manager** from the tool bar located in the top-right corner of the application (red circle in Figure 1).
+Users regardless of their privileges can access the **Sharing manager** from the tool bar located in the top-right corner of the application.
 
 <p align="center">
   <img width="600" src="https://user-images.githubusercontent.com/19908801/176602739-b03a9831-2bdb-46a6-976a-250fe5f4b9ce.png">
   <br>
-  <i>Figure 1: Location of the Sharing manager in the tool bar</i>
+  <i>Location of the Sharing manager in the tool bar</i>
 </p>
 
-Once the tool is activated, users can create and customize a share link from a dedicated panel (Figure 2). The link is displayed in the upper part of the panel (green square) and is updated in real time according to the options selected in the different menus (more details in the following sections).
+Once the tool is activated, users can create and customize a share link from a dedicated panel. The link is displayed in the upper part of the panel (green square) and is updated in real time according to the options selected in the different menus (more details in the following sections).
 
 <p align="center">
   <img width="400" src="https://user-images.githubusercontent.com/19908801/176602774-c7a416b4-60c0-4dce-b211-56c63f8319b0.png">
   <br>
-  <i>Figure 2: Sharing manager panel</i>
+  <i>Sharing manager panel</i>
 </p>
 
 Once the link has been created with all the desired options, it can be shared either by clicking on the **Copy** button (copy to clipboard) or **Share** button (dynamic action opening the selected application).
