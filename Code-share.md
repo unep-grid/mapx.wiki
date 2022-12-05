@@ -6,13 +6,13 @@ Only vector type views provide the ability to access this tool. They are identif
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176630369-7722ef71-3356-4cc7-8ddc-4c1c03392b8b.png" width="500px">
   <br>
-  <i>Figure 1: Code share icon</i>
+  <i>Code share icon</i>
 </p>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176630441-d24ca463-0e13-455b-9fc4-5c409b7cdb85.png" width="700px">
   <br>
-  <i>Figure 2: Code share layout</i>
+  <i>Code share layout</i>
 </p>
 
 The **Code share** tool allows users to export the style in several formats which are described in the following sections:
@@ -22,7 +22,7 @@ The **Code share** tool allows users to export the style in several formats whic
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176633846-666702d3-1d39-4b55-8792-55c900f4d68b.png" width="1100px">
   <br>
-  <i>Figure 3: JSFiddle integration example [<a href="https://jsfiddle.net/zorgdevalmont/p45rnkod/" target="_blank">link</a>]</i>
+  <i>JSFiddle integration example [<a href="https://jsfiddle.net/zorgdevalmont/p45rnkod/" target="_blank">link</a>]</i>
 </p>
 
 2. **Mapbox style (layers only)**: this option allows to copy the code of all [Mapbox](https://www.mapbox.com/) layers composing the view knowing that each rule defined in the style of the view corresponds to a layer. Link to the Mapbox documentation:  https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/
@@ -34,5 +34,5 @@ The **Code share** tool allows users to export the style in several formats whic
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176693729-b9efc773-674e-4adc-90ba-e0e8b0051c97.gif">
   <br>
-  <i>Figure 4: Style integration in QGIS</i>
+  <i>Style integration in QGIS</i>
 </p>
