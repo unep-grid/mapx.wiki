@@ -10,7 +10,7 @@ Publishers can access the tool from the **Toolbox** by clicking on the **Area in
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198526300-6ecb01e2-d721-4f73-9dfa-5ed896b7f4e7.png" width="400px">
   <br>
-  <i>Figure 1: Area intersection tools interface</i>
+  <i>Area intersection tools interface</i>
 </p>
 
 To perform an analysis, you must:
@@ -20,7 +20,7 @@ To perform an analysis, you must:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198526373-f06f8667-2841-4420-ae51-ab59aeeeda29.png" width="400px">
   <br>
-  <i>Figure 2: Selection of data sources</i>
+  <i>Selection of data sources</i>
 </p>
 
 2. Select a country: the analysis is limited to the extent of a single country (administrative boundaries are from [GAUL 2015](https://data.apps.fao.org/map/catalog/srv/eng/catalog.search?id=12691#/metadata/9c35ba10-5649-41c8-bdfc-eb78e9e65654)).
@@ -31,7 +31,7 @@ To perform an analysis, you must:
    <p align="center">
      <img src="https://user-images.githubusercontent.com/19908801/198526468-f890bb2e-b784-4949-8c84-013f8060291b.png" width="400px">
      <br>
-     <i>Figure 3: Area of intersection</i>
+     <i>Area of intersection</i>
    </p>
 
    2. **Create new layer based on the intersection**: Before clicking on **Run analysis**, you must define the name of the data source that will be published in the current project. Once the analysis completed, you will receive an email informing you that the source is available in the database and you will be able to use it to create new views in the projet.
@@ -39,7 +39,7 @@ To perform an analysis, you must:
    <p align="center">
      <img src="https://user-images.githubusercontent.com/19908801/198526514-d8e992ec-d00b-49e7-9987-8826ee948222.png" width="400px">
      <br> 
-     <i>Figure 4: Creation of a new layer based on the intersection</i>
+     <i>Creation of a new layer based on the intersection</i>
    </p>
 
 ## Tool limitations
