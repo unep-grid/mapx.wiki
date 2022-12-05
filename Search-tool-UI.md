@@ -13,7 +13,7 @@ Users regardless of their privileges can access the **Search tool** from the lef
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176604191-b1973b57-e335-494f-bf69-292a0fbe12f4.png" width=450>
   <br>
-  <i>Figure 1: Search tool layout</i>
+  <i>Search tool layout</i>
 </p>
 
 :information_source: In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **🔍 Catalog** tab allows users to search the MapX public catalog (cross-projects).
@@ -25,7 +25,7 @@ To perform a search, enter a series of keywords in the search field separated by
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176605055-73ffe3eb-65ee-4edd-a258-93b1f7c063ea.gif" width=450>
   <br>
-  <i>Figure 2: Full-text search</i>
+  <i>Full-text search</i>
 </p>
 
 ### Structure of a result
@@ -33,19 +33,19 @@ To perform a search, enter a series of keywords in the search field separated by
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176606319-3ac3f262-beb2-4cb3-95af-5ccaacd843a8.png" width=400>
   <br>
-  <i>Figure 3: Result</i>
+  <i>Result</i>
 </p>
 
 * yellow: title of the view followed by text elements matching the search criteria
 * green: list of tools available for a view:
   1. **Direct link**: generates a share link to the view in a new tab
   2. **Metadata**: opens a panel containing the metadata of the view and the data source
-  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in Figure 4). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in Figure 4).
+  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in the image below). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in the image below).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
   <br>
-  <i>Figure 4: Shared view from the search tool (temporary views)</i>
+  <i>Shared view from the search tool (temporary views)</i>
 </p>
 
 * blue: list of thematic and geographic keywords and type of view
@@ -67,7 +67,7 @@ The **Advanced filtering options** allows users to filter the results of a searc
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176607907-5141bd47-2b26-4e03-b910-c6b8b6f5155c.gif" width=450>
   <br>
-  <i>Figure 5: Filter from the advanced filtering options</i>
+  <i>Filter from the advanced filtering options</i>
 </p>
 
 :information_source: Advanced users can make more precise filters on dates (all those recorded in the views metadata) than with the temporal range by activating the **Advanced filtering by date** option.
@@ -82,10 +82,10 @@ Some items in the interface are dynamic and allow users to filter the results wi
 
 If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the **Advanced filtering options**.
 
-In the example below (Figure 6), a click on "Water quality" triggers a filter equal to `keywords GEMET = "Water quality"`.
+In the example below, a click on "Water quality" triggers a filter equal to `keywords GEMET = "Water quality"`.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176611577-6b5ebeb3-54e7-466a-8cfe-29695adb6dd9.gif" width=450>
   <br>
-  <i>Figure 6: Filter from the list of results</i>
+  <i>Filter from the list of results</i>
 </p>
