@@ -20,7 +20,7 @@ The different view types are identifiable in MapX by the color of the circle dis
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/194010938-923531f0-439a-4da3-8820-cf7acfad7355.png">
   <br>
-  <i>Figure 1: Types of view</i>
+  <i>Types of view</i>
 </p>
 
 In the MapX interface, a view is presented as follows in the data catalog:
@@ -28,7 +28,7 @@ In the MapX interface, a view is presented as follows in the data catalog:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/194015816-dcbb69ec-ed67-4ed9-a94c-78a2b9ae4c3a.png" width="500px">
   <br>
-  <i>Figure 2: Anatomy of a View</i>
+  <i>Anatomy of a View</i>
 </p>
 
 1. view title
@@ -46,7 +46,7 @@ Each view is coupled with a series of badges giving users key information about 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/194006680-30a7984c-bb4e-4775-af2e-1eb29385e77e.png">
   <br>
-  <i>Figure 3: Badges of a view</i>
+  <i>Badges of a view</i>
 </p>
 
 The badges that can be displayed in a view are the following:
@@ -218,7 +218,7 @@ After having created a new raster view, publishers can use the addition fields i
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201645784-edbd4d18-a0cf-4ad2-8cc1-3eeea0ba5e16.png" width="400px">
   <br>
-  <i>Figure 4: Addition fields in the raster views' configuration panel</i>
+  <i>Addition fields in the raster views' configuration panel</i>
 </p>
 
 1. Size of the tiles: this value should match image dimensions (width x height in pixels) returned by the server. If the URL of the tiles server specifies other dimensions, it will not work.
@@ -227,7 +227,7 @@ After having created a new raster view, publishers can use the addition fields i
    <p align="center">
      <img src="https://user-images.githubusercontent.com/19908801/201645733-4af9835c-eba2-4a18-b6f6-01e1d1067b2a.png" width="400px">
      <br>
-     <i>Figure 5: WMS configurator</i>
+     <i>WMS configurator</i>
    </p>
 4. URL of tiles endpoint: query to fetch the tiles (WMS/WMTS).
 5. URL of the legend: query to fetch the legend. Please note that only the PNG format is supported.
@@ -241,7 +241,7 @@ To have a larger spectrum of solutions when creating a view, MapX allows publish
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201961803-08161ec0-cd1a-4960-8952-266d6bbd9c14.png" width="600px">
   <br>
-  <i>Figure 6: Custom code view development interface</i>
+  <i>Custom code view development interface</i>
 </p>
 
 As it is for raster views, users can describe the view using the complete MapX metadata template (see [4. Metadata](https://github.com/unep-grid/map-x-mgl/wiki/Metadata)) within the custom code view configuration panel.
@@ -259,7 +259,7 @@ As a dashboard is necessarily associated with a view, it is automatically displa
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/202470923-d66117ca-65ee-4240-ad01-63fe688a80d6.gif">
   <br>
-  <i>Figure 7: Interactions with a dashboard</i>
+  <i>Interactions with a dashboard</i>
 </p>
 
 In a dashboard, each widget can display data based on two major types of interactions with the map:
@@ -282,6 +282,6 @@ Views can also be imported into other projects by any user having reading right 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201369854-a20fbec3-254d-4ec0-95fa-6f9dbcc766e0.jpg">
   <br>
-  <i>Figure 8: Importing views</i>
+  <i>Importing views</i>
 </p>
 
