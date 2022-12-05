@@ -9,7 +9,7 @@ For the moment, only attributes (`text`, `numeric` or `boolean` types) can be ed
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200014694-6fe9b196-b9f1-442d-93e6-41c35f63a9ee.png" width="1000px">
   <br>
-  <i>Figure 1: Edit vector source tool layout</i>
+  <i>Edit vector source tool layout</i>
 </p>
 
 ## How does the tool work?
@@ -19,7 +19,7 @@ For the moment, only attributes (`text`, `numeric` or `boolean` types) can be ed
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200317892-e372e844-7061-4774-80d8-17cefc9e2050.png" width="500px">
   <br>
-  <i>Figure 2: Selection of the source to edit</i>
+  <i>Selection of the source to edit</i>
 </p>
 
 Once the tool is opened from the **Toolbox**, a drop-down list presents all the sources editable by the current user. For each source, the following information is provided:
@@ -47,7 +47,7 @@ As several users can edit the same source in parallel, two editing modes have be
    <p align="center">
      <img src="https://user-images.githubusercontent.com/19908801/200340400-6857ae97-7fcf-4c76-b4d5-b2c4189f1f21.png" width="600px">
      <br>
-     <i>Figure 3: Blocked user when auto-save is deactivated</i>
+     <i>Blocked user when auto-save is deactivated</i>
    </p>
 
 By default, auto-save is `ON`. The MapX team advises users to use this mode when editing sources.
@@ -73,7 +73,7 @@ Four advanced tools are available from the dedicated button at the bottom of the
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/200313362-16559852-ffac-464c-9536-3a3b12a953b9.png" width="200px">
   <br>
-  <i>Figure 4: Advanced tools</i>
+  <i>Advanced tools</i>
 </p>
 
 1. **Add a new column**: allows to add a new empty column to the source. Available types are `text`, `numeric` and `boolean`. Naming rules are as follows:
