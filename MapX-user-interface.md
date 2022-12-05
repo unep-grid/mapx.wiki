@@ -5,7 +5,7 @@ MapX is a web application constituted by an interactive map where geospatial lay
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191913361-0273ae98-9225-4cf7-bf55-ffa2b71ab0f6.png" width=1000>
   <br>
-  <i>Figure 1: MapX user interface elements</i>
+  <i>MapX user interface elements</i>
 </p>
 
 The MapX user interface is made up of 4 distinct elements which complete the interactive map and which are:
@@ -22,19 +22,19 @@ The MapX user interface is made up of 4 distinct elements which complete the int
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191923569-5bb4af16-0caa-4045-9044-713e2aba5835.png" width=500>
   <br>
-  <i>Figure 2: Project, login and language buttons</i>
+  <i>Project, login and language buttons</i>
 </p>
 
 ### Project
 
 Each project gives access to a specific data catalog that is defined by a topic, geographic location or mission of the institution that manages the project.
 
-By default, the "HOME" project is loaded (as in Figure 2). If a user previously visited MapX within the last 30 days, the last project they consulted will be loaded. Users can change project and explore MapX content by clicking on the dedicated button (name of the current project). A panel listing all the projects to which they have access (public and private projects in which they are members) is displayed in the interface.
+By default, the "HOME" project is loaded (as in the figure below). If a user previously visited MapX within the last 30 days, the last project they consulted will be loaded. Users can change project and explore MapX content by clicking on the dedicated button (name of the current project). A panel listing all the projects to which they have access (public and private projects in which they are members) is displayed in the interface.
  
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191923071-adb736e8-ac01-4d17-82e4-c2be2a640f41.png" width=400>
   <br>
-  <i>Figure 3: List of projects available to the user</i>
+  <i>List of projects available to the user</i>
 </p>
 
 ### Login
@@ -44,17 +44,17 @@ No password to remember! To login in MapX, users only have to provide their emai
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191929743-17310fea-9300-4461-b460-2ef973810477.png" width=400>
   <br>
-  <i>Figure 4: Login panel</i>
+  <i>Login panel</i>
 </p>
 
 ### Language of the interface
 
-The MapX user interface is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto. It can be changed simply by clicking on the dedicated button (Figure 5). Note that only the interface is translated into these languages. The data itself remains in the language provided by the publishers.
+The MapX user interface is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto. It can be changed simply by clicking on the dedicated button. Note that only the interface is translated into these languages. The data itself remains in the language provided by the publishers.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191956765-8a3e154a-8698-4ac3-8576-86c2dfeb9985.png" width=600>
   <br>
-  <i>Figure 5: Language panel</i>
+  <i>Language panel</i>
 </p>
 
 ### Data catalog
@@ -68,7 +68,7 @@ Users can filter views that are available on the list through keyword(s). The pr
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191980169-85fa96b6-6919-446c-ac16-ea5a6d7c8992.png" width=500>
   <br>
-  <i>Figure 6: Advanced filter module</i>
+  <i>Advanced filter module</i>
 </p>
 
 #### Sorting views
@@ -82,7 +82,7 @@ Users can save their data catalog organization in their web browser without affe
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191984857-7f58f343-8fad-450a-9182-c1401e180f5a.png" width=700>
   <br>
-  <i>Figure 7: Categories’ module</i>
+  <i>Categories’ module</i>
 </p>
 
 ## Toolbox (basics)
@@ -92,7 +92,7 @@ The toolbox offers users a series of tools for creating and editing content in M
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/192716785-4998dcc5-5202-4a02-9741-51829a2d2590.PNG" width=500>
   <br>
-  <i>Figure 8: Toolbox basic tools</i>
+  <i>Toolbox basic tools</i>
 </p>
 
 1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e., https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
@@ -104,7 +104,7 @@ The toolbox offers users a series of tools for creating and editing content in M
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/192717097-f5418c86-1144-4ce6-b688-72bd78f73514.PNG" width=450>
   <br>
-  <i>Figure 9: Theme configuration</i>
+  <i>Theme configuration</i>
 </p>
 
 6. **MapX version and changelog**: This tool allows users to consult the version of MapX they are using as well as the change-log of the application listing all the improvements, bug fixes and new functionalities deployed over the versions.
@@ -112,7 +112,7 @@ The toolbox offers users a series of tools for creating and editing content in M
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/192717361-40a96d19-4958-4c67-9749-f44d58e0cfe3.PNG" width=450>
   <br>
-  <i>Figure 10: MapX changelog</i>
+  <i>MapX changelog</i>
 </p>
 
 ## Search tool
@@ -122,7 +122,7 @@ The **Search tool** enables users to do a full-text search on the MapX public ca
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/192721095-66804104-50ee-403a-be58-2df99b857485.png" width=450>
   <br>
-  <i>Figure 11: Search tool</i>
+  <i>Search tool</i>
 </p>
 
 The **Search tool** and its use are documented in detail [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-UI).
