@@ -47,7 +47,7 @@
   - 5.1.1 [Data preparation](Sources#data-preparation)
   - 5.1.2 [Supported formats](Sources#supported-formats)
   - 5.1.3 [Data publication](Sources#data-publication)
-  - 5.1.4 [Tips & tricks](Sources#tips-and-tricks)
+  - 5.1.4 [Tips & tricks](Sources#tips--tricks)
 - 5.2 [Managing sources](Sources#managing-sources)
 - 5.3 [Editing sources](Attribute-table-edition)
 
