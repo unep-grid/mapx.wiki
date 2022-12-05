@@ -7,7 +7,7 @@ The **Map Composer** is an interactive workspace allowing to define the dimensio
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199951034-2e454cfc-f666-4999-bfb3-b97e0b344835.png" width="800px">
   <br>
-  <i>Figure 1: Map composer layout</i>
+  <i>Map composer layout</i>
 </p>
 
 ## How do I use the map composer?
@@ -17,7 +17,7 @@ The **Map Composer** can be accessed from the menu located on the right-side of 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199951372-fcb100b9-9888-4218-887d-477a46aa894c.png" width="800px">
   <br>
-  <i>Figure 2: Map Composer icon in the menu bar</i>
+  <i>Map Composer icon in the menu bar</i>
 </p>
 
 Before using the tool, activate all the views that will be exported on the map and choose carefully the order in which they are displayed on the map. This order will be saved on the map composer and cannot be modified while creating the map. Note that the cartographic elements (scale, north arrow etc) will be loaded automatically into the **Map Composer**.
@@ -49,7 +49,7 @@ Whatever the method used to define the size of the export, it is possible to swi
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199972711-681bed59-376f-4875-91ba-3b8a4752f7c4.png" width="180px">
   <br>
-  <i>Figure 3: Portrait/landscape button</i>
+  <i>Portrait/landscape button</i>
 </p>
 
 ### How do I design a new map?
@@ -59,7 +59,7 @@ Several tools are available in the **Map Composer** to configure your map. At an
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199972898-6c036e7d-af97-4c52-abe7-91fc2b6ba569.png" width="180px">
   <br>
-  <i>Figure 4: Preview mode</i>
+  <i>Preview mode</i>
 </p>
 
 You can edit the following components of the map:
@@ -79,7 +79,7 @@ You can edit the following components of the map:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199979671-f990181b-2499-4172-8e41-86634241b487.png" width="600px">
   <br>
-  <i>Figure 5: Removing cartographic element(s) from the export</i>
+  <i>Removing cartographic element(s) from the export</i>
 </p>
 
 
