@@ -7,7 +7,7 @@ The attribute table is an interactive workspace allowing to access the tabular d
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176105557-b6bf36f9-fe3c-4a28-b2e9-7e48d31eb70b.png" width="800px">
   <br>
-  <i>Figure 1: Attribute table layout</i>
+  <i>Attribute table layout</i>
 </p>
 
 ## How do I use the attribute table?
@@ -17,7 +17,7 @@ Only vector type views provide the ability to access their attribute table. They
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176105815-452d1485-7d96-4849-bf58-ba0603520a8d.png">
   <br>
-  <i>Figure 2: Attribute table icon</i>
+  <i>Attribute table icon</i>
 </p>
 
 ### How can I filter the data?
@@ -66,5 +66,5 @@ If you have editing rights on the data source, the **Edit** button located at th
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199990579-aeb74181-389b-4be9-bd17-2916e62ef644.png" width="500px">
   <br>
-  <i>Figure 3: Shortcut to vector source editing tool</i>
+  <i>Shortcut to vector source editing tool</i>
 </p>
