@@ -9,7 +9,7 @@ Here are some examples to illustrate this manipulation.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176109894-a2fb8735-0016-4290-8034-7a3af1ba3ea8.gif" width="800">
   <br>
-  <i>Figure 1: Metadata replication</i>
+  <i>Metadata replication</i>
 </p>
 
 
@@ -20,7 +20,7 @@ For metadata replication, the `Attributes description` and `Alias for attributes
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176110029-27e7e6bd-406e-4ddb-b4d9-93a399f19f76.gif" width="800">
   <br>
-  <i>Figure 2: Style replication</i>
+  <i>Style replication</i>
 </p>
 
 
@@ -31,7 +31,7 @@ For metadata replication, the `Attributes description` and `Alias for attributes
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176110101-6d232f73-0d87-4ae2-b51a-1f9b82010508.gif" width="800">
   <br>
-  <i>Figure 3: Story map content replication</i>
+  <i>Story map content replication</i>
 </p>
 
 
