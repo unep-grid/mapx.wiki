@@ -111,7 +111,7 @@ Here is a brief overview of the different tools you will find in the step editin
 </p>
 
 * **Step name** to give a title to the step to keep your story map organized. Titles can be edited at any time. As a story map typically has 15-20 steps, finding the step you want to edit becomes easier and will allow the reader to know where they are in your story. You can move your steps around by clicking the up and down arrows beneath each step title.
-* **Slides** to add a slide to the step. This is basically adding an element to the current slide of the story map (e.g., photo, text, video, etc.).
+* **Slides** to add a slide to the step. Slides are boxes where media (e.g. photo, video) and text elements can be added to the current step of the story map.
 * **Views to activate** to add data on the map.
 * **Base layer configuration** to add a high-resolution aerial imagery to the map and/or to enable the 3d terrain mode which make elevation appears in 3 dimensions. The 3d terrain mode renders well at high zoom, with the camera tilted.
 * **Position of the map** to either manually enter the center coordinates and zoom of the map or (recommended) use the **Update using current map parameter** to automatically set the map according to its current position. This determines what geographic area is displayed on the map. 
