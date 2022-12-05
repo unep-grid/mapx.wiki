@@ -83,12 +83,12 @@ First, you should define the settings that will apply to the whole story map by 
   <i>Global story map settings</i>
 </p>
 
-* **Theme**: Change application and map colors scheme (the default theme in MapX is **Classic light**)
-* **Projection**: Change map projection (the default projection in MapX is **Web Mercator**)
-* **Screen resolution**: Resolution of the page during reading. It will automatically scale to fit the screen and preserve content formatting. The default parameters of the screen resolution are automatically set on 720p (16:9). The most used screen resolution is 720p and 1080p.
-* **Dashboards display mode**: If view(s) in the story map have an associated dashboard, this setting allows to define how they will be rendered (i.e., open, closed or hidden). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
-* **Legends display mode**: Set how the legend panel should be displayed in the story map (i.e., open or closed). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
-* **Timeout before decreasing opacity [ms]**: Delay before decreasing the opacity of panels (i.e., legends, dashboards, pop-ups) and the menu bar in case of mouse inactivity.
+* **Theme**: change application and map colors scheme (the default theme in MapX is **Classic light**)
+* **Projection**: change map projection (the default projection in MapX is **Web Mercator**)
+* **Screen resolution**: resolution of the page during reading. It will automatically scale to fit the screen and preserve content formatting. The default parameters of the screen resolution are automatically set on 720p (16:9). The most used screen resolution is 720p and 1080p.
+* **Dashboards display mode**: if view(s) in the story map have an associated dashboard, this setting allows to define how they will be rendered (i.e., open, closed or hidden). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
+* **Legends display mode**: set how the legend panel should be displayed in the story map (i.e., open or closed). This setting applies to the whole story map, but it can be overwritten at each step if necessary.
+* **Timeout before decreasing opacity [ms]**: delay before decreasing the opacity of panels (i.e., legends, dashboards, pop-ups) and the menu bar in case of mouse inactivity.
 
 ### Creating a step
 
@@ -110,14 +110,14 @@ Here is a brief overview of the different tools you will find in the step editin
   <i>Step editing section</i>
 </p>
 
-* **Step name** to give a title to the step to keep your story map organized. Titles can be edited at any time. As a story map typically has 15-20 steps, finding the step you want to edit becomes easier and will allow the reader to know where they are in your story. You can move your steps around by clicking the up and down arrows beneath each step title.
-* **Slides** to add a slide to the step. Slides are boxes where media (e.g. photo, video) and text elements can be added to the current step of the story map.
-* **Views to activate** to add data on the map.
-* **Base layer configuration** to add a high-resolution aerial imagery to the map and/or to enable the 3d terrain mode which make elevation appears in 3 dimensions. The 3d terrain mode renders well at high zoom, with the camera tilted.
-* **Position of the map** to either manually enter the center coordinates and zoom of the map or (recommended) use the **Update using current map parameter** to automatically set the map according to its current position. This determines what geographic area is displayed on the map. 
-* **Map animation** to set the way of transitioning from one step to the next step of the story map.
-* **Autoplay settings** to define how the step will be played when the story map is consulted in autoplay mode (triggered by pressing the spacebar), in particular the time during which the step is displayed.
-* **Dashboards display mode** and **Legends display mode** to override the global options set in the story map settings.
+* **Step name**: set a title to the step to keep your story map organized. Titles can be edited at any time. As a story map typically has 15-20 steps, finding the step you want to edit becomes easier and will allow the reader to know where they are in your story. You can move your steps around by clicking the up and down arrows beneath each step title.
+* **Slides**: add a slide to the step. Slides are boxes where media (e.g. photo, video) and text elements can be added to the current step of the story map.
+* **Views to activate**: add data on the map.
+* **Base layer configuration**: add a high-resolution aerial imagery to the map and/or to enable the 3d terrain mode which make elevation appears in 3 dimensions. The 3d terrain mode renders well at high zoom, with the camera tilted.
+* **Position of the map**: set the position of the map for a given step. Either manually enter the center coordinates and zoom of the map or (recommended) use the **Update using current map parameter** to automatically set the map according to its current position. This determines what geographic area is displayed on the map. 
+* **Map animation**: set the way of transitioning from one step to the next step of the story map.
+* **Autoplay settings**: define how the step will be played when the story map is consulted in autoplay mode (triggered by pressing the spacebar), in particular the time during which the step is displayed.
+* **Dashboards display mode** and **Legends display mode**: override the global options set in the story map settings.
 
 ***
 
