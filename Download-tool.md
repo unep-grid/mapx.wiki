@@ -9,7 +9,7 @@ The **Download tool** is accessible from each view but is not necessarily active
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198583334-3d5dd442-d8ac-43e3-bbc0-9f441a07b84a.png" width="450px">
   <br>
-  <i>Figure 1: Download tool interface for vector views</i>
+  <i>Download tool interface for vector views</i>
 </p>
 
 To export a dataset from a vector view, you must:
@@ -21,7 +21,7 @@ To export a dataset from a vector view, you must:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198583407-505299a9-1f50-4107-9d0f-4ac62a82cb3a.png" width="450px">
   <br>
-  <i>Figure 2: List of countries for clipping the export</i>
+  <i>List of countries for clipping the export</i>
 </p>
 
 4. Enter an email address which will be used to notify you that the file is available for download. By default, the email address of the MapX account is used.
@@ -32,7 +32,7 @@ Once the export has been configured, the process can be launched by clicking on 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198583448-40476e2c-1520-481d-8831-d180e323e59b.png" width="450px">
   <br>
-  <i>Figure 3: Notification panel</i>
+  <i>Notification panel</i>
 </p>
 
 The downloaded `ZIP` folder contains:
@@ -40,7 +40,7 @@ The downloaded `ZIP` folder contains:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198583500-507d6dbc-e83c-4762-a695-82b40f31d605.png" width="600px">
   <br>
-  <i>Figure 4: Content of the ZIP folder</i>
+  <i>Content of the ZIP folder</i>
 </p>
 
 1. the data in the selected format
@@ -54,5 +54,5 @@ If the view is of the raster or custom code type, the download tool will display
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/198585049-3c597f20-3470-4fdd-8cbc-fb01b4573f06.png" width="600px">
   <br>
-  <i>Figure 5: Download tool interface for raster and custom code views</i>
+  <i>Download tool interface for raster and custom code views</i>
 </p>
