@@ -28,7 +28,7 @@
 - 3.2 [Badges](Views#badges)
 - 3.3 [Tools](Views#tools)
   - 3.3.1 [Download](Download-tool)
-  - 3.3.2 [Code template](Code-share)
+  - 3.3.2 [Code share](Code-share)
   - 3.3.3 [Attribute table](Attribute-table)
   - 3.3.4 [Others](Views#tools)
 - 3.4 [Querying and filtering data](Views#querying-and-filtering-data)
