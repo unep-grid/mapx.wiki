@@ -5,13 +5,14 @@ The **Search tool** enables users to do a full-text search on the MapX public ca
 Users regardless of their privileges can access the **Search tool** from the left panel by clicking on the **🔍 Catalog** tab. The tool consists of five elements:
 
 1. a field where search keywords can be specified
-2. a button to reset the search criteria
-3. a button allowing access to advanced filter options
-4. a list of results returned by the search tool
-5. a footer where the number of views matching the search criteria is displayed
+2. a button to access the help of the **Search tool** (this page)
+3. a button to reset the search criteria
+4. a button allowing access to advanced filter options
+5. a list of results returned by the search tool
+6. a footer where the number of views matching the search criteria is displayed
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176604191-b1973b57-e335-494f-bf69-292a0fbe12f4.png" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/207256343-0ffad81e-2d6f-48c2-9eb5-7ad8a3174f6e.png" width=450>
   <br>
   <i>Search tool layout</i>
 </p>
@@ -40,7 +41,7 @@ To perform a search, enter a series of keywords in the search field separated by
 * green: list of tools available for a view:
   1. **Direct link**: generates a share link to the view in a new tab
   2. **Metadata**: opens a panel containing the metadata of the view and the data source
-  3. **Display on map**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in the image below). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in the image below).
+  3. **Activate this view**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in the image below). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in the image below).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
@@ -57,7 +58,7 @@ There are two methods to filter the results returned by the **Search tool**: the
 
 #### Advanced filtering options
 
-The **Advanced filtering options** allows users to filter the results of a search according to five different criteria:
+The **Advanced filtering options** allow users to filter the results of a search according to five different criteria:
 1. temporal range: start and end year can be defined independently
 2. thematic keywords
 3. thematic keywords from the [GEMET](https://www.eionet.europa.eu/gemet/en/about/) thesaurus
