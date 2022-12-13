@@ -29,7 +29,7 @@ The MapX user interface is made up of 4 distinct elements which complete the int
 
 Each project gives access to a specific data catalog that is defined by a topic, geographic location or mission of the institution that manages the project.
 
-By default, the "HOME" project is loaded (as in the figure below). If a user previously visited MapX within the last 30 days, the last project they consulted will be loaded. Users can change project and explore MapX content by clicking on the dedicated button (name of the current project). A panel listing all the projects to which they have access (public and private projects in which they are members) is displayed in the interface.
+By default, the "HOME" project is loaded (as in the figure above). If a user previously visited MapX within the last 30 days, the last project they consulted will be loaded. Users can change project and explore MapX content by clicking on the dedicated button (name of the current project). A panel listing all the projects to which they have access (public and private projects in which they are members) is displayed in the interface.
  
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191923071-adb736e8-ac01-4d17-82e4-c2be2a640f41.png" width=400>
