@@ -19,8 +19,8 @@ Once the tool is activated, users must first choose the type of geometries that 
 </p>
 
 1. Open/close the **Draw tool**.
-2. Add a feature to the dataset. Each feature is drawn independently of the others using the cursor. For lines and polygons, a double click ends the editing of the element. :warning: _The icon of this button varies according to the type of geometry selected._
-3. Add a circle to the dataset by defining its radius in kilometers and its center. :warning: _Only available for polygon layers._
+2. Add a feature to the dataset. Each feature is drawn independently of the others using the cursor. For lines and polygons, a double click ends the editing of the element. ⚠ _The icon of this button varies according to the type of geometry selected._
+3. Add a circle to the dataset by defining its radius in kilometers and its center. ⚠ _Only available for polygon layers._
 4. Combine selected geometries.
 5. Uncombine selected geometries
 6. Delete selected geometries.

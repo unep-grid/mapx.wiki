@@ -25,12 +25,12 @@ Administrators can access the **Project configuration** tool from the **Toolbox*
 
 In addition to the settings above, there are two options for defining the degree of openness of the project:
 
-1. Public or private project: while public projects can be searched in the list of projects by all MapX users, private projects are only visible/accessible by their members. :warning: Don't forget that it is possible to define specific reading rights for each view of a project. It is therefore possible to publish private views (e.g. available only to members) in a public project.
+1. Public or private project: while public projects can be searched in the list of projects by all MapX users, private projects are only visible/accessible by their members. ⚠ Don't forget that it is possible to define specific reading rights for each view of a project. It is therefore possible to publish private views (e.g. available only to members) in a public project.
 2. Allow public users to apply for a member role in the project: this option complements the **Invite a new member** tool available to administrators (see below).
 
 ## Management of members/roles
 
-:warning: Within a project, each time a member is added or user roles are updated, all project administrators will receive an email notifying them of these changes.
+⚠ Within a project, each time a member is added or user roles are updated, all project administrators will receive an email notifying them of these changes.
 
 ### Invite new members
 
@@ -42,7 +42,7 @@ In addition to the settings above, there are two options for defining the degree
 Administrators can invite users to join their project from the **Invite a new member** tool available in the **Toolbox**. To do so, the email address of the person to add must be entered in the panel and one of the following option should be selected:
 
 1. **Invite**: A formal invitation is sent to the person by email. The invitation must be accepted within two days by clicking on the link provided in the email.
-2. **Add**: The person is directly added to the project as a member. They are notified by email about their new membership. :warning: For this option to be available, the email address provided must be that of a user who is already registered in MapX.
+2. **Add**: The person is directly added to the project as a member. They are notified by email about their new membership. ⚠ For this option to be available, the email address provided must be that of a user who is already registered in MapX.
 
 ### Setting users roles and permissions
 

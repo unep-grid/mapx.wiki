@@ -219,7 +219,7 @@ By default, the steps cover the entire world which is suitable for the visualiza
 
 The **Map animation** section lets you choose the transition from one step to the next in a story map.
 
-:warning: The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** settings on Step 2.
+⚠ The settings provided in this section apply to how you get to the current step. In other words, to customize the transition from the first to the second step, you will need to edit the **Map animation** settings on Step 2.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/204014584-efa3bef4-2381-4605-a358-1302dc658c77.png" width="450px">

@@ -40,7 +40,7 @@ MapX only partially supports GeometryCollection. For this reason, the MapX team 
 
 ### Data publication
 
-_:warning: Sources are linked to the project in which they were uploaded and will only be accessible from there. Be careful to be in the right project when uploading sources._
+_⚠ Sources are linked to the project in which they were uploaded and will only be accessible from there. Be careful to be in the right project when uploading sources._
 
 There are two different ways to upload datasets to a project in MapX:
 1. the **Add a source layer** tool (also called **Upload tool**)

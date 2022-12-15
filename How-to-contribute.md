@@ -30,14 +30,14 @@ Example: `Hello %1$s. \\n Your email is <email>` should be translated in french 
 
 Be aware that plural are defined by an `s` at the end of the translation key: `views` means that there are more than one view. So the translation should reflect this: `Views`, `Vues`, `Vistas` will be the correct translation of the key `views`.
 
-### How to edit 
+### How to edit
 
 - Using github, you just have to press the edit button, in your forked project. Quite simple.
 - Using a text editor. Less simple, as you will have to fetch a version of MapX source code on your computer.
 
 In any case, if you plan to make multiple edits or plan to stay up to date with other changes in MapX source code, you will have to maintain a version of MapX on your computer. This is well explained [here](https://help.github.com/articles/fork-a-repo/). 
 
-## :warning: 
+## ⚠ 
 * Do not use Microsoft Word, Apple Pages, OpenOffice, LibreOffice: those are not text editors, but word processors. If you edit any MapX source code file with a word processor, it may explode. 
 * Do not enter any [quotation mark](https://en.wikipedia.org/wiki/Quotation_mark).
 * Translate every sentence with something of similar length (to fit it in its given case in the app).

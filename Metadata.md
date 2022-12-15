@@ -4,7 +4,7 @@ The **MapX Metadata Standard**, which was developed by the MapX team, is an exte
 
 The **MapX Metadata Standard** is composed of:
 - mandatory metadata elements (prevent saving metadata if they are not filled in)
-- recommended metadata elements (minimum to be provided so that users can discover the data and determine if it is suitable for their use; a :warning: sign is displayed in the interface to inform users that some recommended elements are missing)
+- recommended metadata elements (minimum to be provided so that users can discover the data and determine if it is suitable for their use; a ⚠ sign is displayed in the interface to inform users that some recommended elements are missing)
 - optional metadata elements to allow for a more detailed description of the data
 
 
@@ -64,7 +64,7 @@ _<SUP>m</SUP> mandatory metadata elements; <SUP>_r_</SUP> recommended metadata e
 
 2. A window appears and allows you to edit the metadata, of each source for which you have editing rights:
     1. select the desired source
-    2. edit the metadata through the form (:warning: red lines indicate fields that need to be filled in or that contain invalid values)
+    2. edit the metadata through the form (⚠ red lines indicate fields that need to be filled in or that contain invalid values)
     3. verify that all recommended metadata elements are filled in
     4. save your edits by clicking on **Save**.
 

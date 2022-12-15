@@ -24,7 +24,7 @@ For metadata replication, the `Attributes description` and `Alias for attributes
 </p>
 
 
-:warning: When you replicate a style, be careful that the data type is the same between the two views (categorical or continuous).
+⚠ When you replicate a style, be careful that the data type is the same between the two views (categorical or continuous).
 
 ## Story maps
 
