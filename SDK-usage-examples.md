@@ -1,4 +1,4 @@
-# Create a Temporary GeoJSON View
+## Create a Temporary GeoJSON View
 
 Create a temporary GeoJSON view in MapX via the `SDK` is fairly easy. Once the GeoJSON view is ready, you can interact with it as any other view in the views list : add or remove layer on the map, move it within the views list. If you chose to save it, it will be available the next time the user open this instance of MapX: the data is saved locally, in the browser. Beside view interaction, you can write a custom script to animate the features style on the map. 
 
