@@ -1,4 +1,4 @@
-# **Welcome to all MapX users!**
+# **Welcome to the MapX Wiki!**
 
 If you are looking for training material, we advise you to refer to the table of contents located on the right side of this page. It contains all the pages developed by the MapX team to learn and master MapX concepts and tools. 
 
