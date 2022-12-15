@@ -37,7 +37,7 @@ Be aware that plural are defined by an `s` at the end of the translation key: `v
 
 In any case, if you plan to make multiple edits or plan to stay up to date with other changes in MapX source code, you will have to maintain a version of MapX on your computer. This is well explained [here](https://help.github.com/articles/fork-a-repo/). 
 
-## ⚠ 
+## ⚠ Warnings
 * Do not use Microsoft Word, Apple Pages, OpenOffice, LibreOffice: those are not text editors, but word processors. If you edit any MapX source code file with a word processor, it may explode. 
 * Do not enter any [quotation mark](https://en.wikipedia.org/wiki/Quotation_mark).
 * Translate every sentence with something of similar length (to fit it in its given case in the app).
