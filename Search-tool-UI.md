@@ -2,7 +2,7 @@ The **Search tool** enables users to do a full-text search on the MapX public ca
 
 ## General description
 
-Users regardless of their privileges can access the **Search tool** from the left panel by clicking on the **🔍 Catalog** tab. The tool consists of five elements:
+Users regardless of their privileges can access the **Search tool** from the left panel by clicking on the **Catalog** tab. The tool consists of five elements:
 
 1. a field where search keywords can be specified
 2. a button to access the help of the **Search tool** (this page)
@@ -17,7 +17,7 @@ Users regardless of their privileges can access the **Search tool** from the lef
   <i>Search tool layout</i>
 </p>
 
-:information_source: In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **🔍 Catalog** tab allows users to search the MapX public catalog (cross-projects).
+ℹ In the **Project's views** tab, the search field allows users to filter views within the current project, while the **Search tool** available in the **Catalog** tab allows users to search the MapX public catalog (cross-projects).
 
 ## How do I use the Search tool?
 
@@ -71,15 +71,15 @@ The **Advanced filtering options** allow users to filter the results of a search
   <i>Filter from the advanced filtering options</i>
 </p>
 
-:information_source: Advanced users can make more precise filters on dates (all those recorded in the views metadata) than with the temporal range by activating the **Advanced filtering by date** option.
+ℹ Advanced users can make more precise filters on dates (all those recorded in the views metadata) than with the temporal range by activating the **Advanced filtering by date** option.
 
 #### Filtering from the list of results
 
 Some items in the interface are dynamic and allow users to filter the results with a single click:
-* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176609625-efd62c1e-617a-47cb-b35a-5d4105fbb5bf.png"> GEMET thematic keywords
-* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608196-094eada9-d091-449d-b794-774a299a3102.png"> geographic keywords
-* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
-* <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img style="float: right;" src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
+* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176609625-efd62c1e-617a-47cb-b35a-5d4105fbb5bf.png"> GEMET thematic keywords
+* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608196-094eada9-d091-449d-b794-774a299a3102.png"> geographic keywords
+* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
+* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
 
 If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the **Advanced filtering options**.
 
