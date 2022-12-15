@@ -76,10 +76,10 @@ The **Advanced filtering options** allow users to filter the results of a search
 #### Filtering from the list of results
 
 Some items in the interface are dynamic and allow users to filter the results with a single click:
-* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176609625-efd62c1e-617a-47cb-b35a-5d4105fbb5bf.png"> GEMET thematic keywords
-* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608196-094eada9-d091-449d-b794-774a299a3102.png"> geographic keywords
-* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
-* <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img style="float: left;" src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
+* <img src="https://user-images.githubusercontent.com/19908801/176609625-efd62c1e-617a-47cb-b35a-5d4105fbb5bf.png"> GEMET thematic keywords
+* <img src="https://user-images.githubusercontent.com/19908801/176608196-094eada9-d091-449d-b794-774a299a3102.png"> geographic keywords
+* <img src="https://user-images.githubusercontent.com/19908801/176608244-37067450-c865-4ea5-8c1a-682367b81d95.png"> type of view
+* <img src="https://user-images.githubusercontent.com/19908801/176608281-40771188-cd1d-456d-8e81-559de3912672.png"> start and <img src="https://user-images.githubusercontent.com/19908801/176608322-485c9765-c38d-4d4d-af88-0e7cf630418a.png"> end year
 
 If an item is clicked to activate a filter, it is underlined. A filter can be removed by clicking again on the item (underlined) or from the **Advanced filtering options**.
 
