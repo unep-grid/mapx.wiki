@@ -39,7 +39,7 @@ By default, the "HOME" project is loaded (as in the figure above). If a user pre
 
 ### Login
 
-No password to remember! To login in MapX, users only have to provide their email address to receive a single use password valid for 20 minutes. If after a few seconds no email from `bot@mapx.org` is visible in your inbox, don't forget to check your SPAM folder. By logging in MapX, users have access to additional functionalities and datasets/content according to their privileges in the different projects.
+No password to remember! To login in MapX, users only have to provide their email address to receive a single use password valid for 20 minutes. If after a few seconds no email from <bot@mapx.org> is visible in your inbox, don't forget to check your SPAM folder. By logging in MapX, users have access to additional functionalities and datasets/content according to their privileges in the different projects.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/191929743-17310fea-9300-4461-b460-2ef973810477.png" width=400>
