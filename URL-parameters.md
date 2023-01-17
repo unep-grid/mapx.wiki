@@ -154,6 +154,29 @@
 */
 ```
 
+* zoomMin
+
+```js
+/**
+* Defines the minimum zoom level for the session.
+* 
+* @param {numeric} <zoomMin>  min: 0, max: 22
+* @example `https://app.mapx.org/?zoomMin=10`
+*/
+```
+
+* zoomMax
+
+```js
+/**
+* Defines the maximum zoom level for the session.
+* 
+* @param {numeric} <zoomMax>  min: 0, max: 22
+* @example `https://app.mapx.org/?zoomMax=10`
+*/
+```
+
+
 * action
 
 ```js
