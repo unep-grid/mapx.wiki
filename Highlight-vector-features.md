@@ -1,5 +1,7 @@
 This **Highlight vector features** tool enables users to identify areas where several layers overlap. The tool draws a highlight over the overlapping data on map and shadows the rest of the data. The tool only accepts vector tiles views as input data, but it is fully responsive to any change to the data displayed on map through filtering processes.
 
+⚠️ For technical reasons, this tool is currently disabled in non-blink browsers (i.e. Safari, Firefox).
+
 ## How do I use the Highlight vector features tool?
 
 Before activating the tool from the **Menu bar**, define the “highlight mode” - minimum number of overlapping layers to be highlighted - in the **Toolbox** and activate the views that you want to overlap.
