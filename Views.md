@@ -74,7 +74,7 @@ Here is the complete list of tools that you will encounter when using MapX (some
 | Settings                                   | ![](https://user-images.githubusercontent.com/19908801/194045295-d007ed65-78d3-47c5-b485-76dab37b60b3.png) | rt, vt, cc, lg           | no                      | Depending on the type of data, different data filter options may be available: filter by value, numeric value or/and date.  Transparency of the view can also be adjusted from this tool.                                                                                                                                                                         |
 | Download the data                          | ![](https://user-images.githubusercontent.com/19908801/194045296-dcd95dc7-02a1-4593-aaab-be83785305fb.png) | rt, vt, cc, lg           | no                      | This tool allows users to download the spatial dataset associated with the view. Depending on the type of view, the process can rely on a link to an external file (raster and custom code views) or offers an interactive tool to set export options (vector tiles views).  More information  [here](https://github.com/unep-grid/map-x-mgl/wiki/Download-tool). |
 | Code template / boilerplate / other format | ![](https://user-images.githubusercontent.com/19908801/194045298-a20353db-1c6e-4086-8bb7-740faa4010e4.png) | vt                       | no                      | This tool allows users to copy the style of a MapX vector view and use it in diverse contexts. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Code-share).                                                                                                                                                                                   |
-| Attribute table                            | ![](https://user-images.githubusercontent.com/19908801/194045301-0ec9b59f-4dd9-4e69-97f7-b87301f2dc4a.png) | vt                       | no                      | This tool allows user to consult the attribute table of a vector view. It is possible to filter the data from this tool. The map will be updated according to the selected filters. The result is downloadable in CSV format. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table).                                               |
+| Attribute table                            | ![](https://user-images.githubusercontent.com/19908801/194045301-0ec9b59f-4dd9-4e69-97f7-b87301f2dc4a.png) | vt                       | no                      | This tool allows user to consult the attribute table of a vector view. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table).                                               |
 | Edit this view                             | ![](https://user-images.githubusercontent.com/19908801/194046931-159555a2-5518-473d-8b5d-7a60e0c5cd64.png) | rt, vt, cc, sm           | yes                     | Configure this view                                                                                                                                                                                                                                                                                                                                               |
 | Edit dashboard                             | ![](https://user-images.githubusercontent.com/19908801/194045303-5588fa5b-8e11-400d-b3fe-bac393f894ac.png) | rt, vt, cc, lg           | yes                     | (De)activate and edit the dashboard associated with this view                                                                                                                                                                                                                                                                                                     |
 | Set the style of this view                 | ![](https://user-images.githubusercontent.com/19908801/194046384-aa99dd08-71da-42d5-93ef-3c885a781bd9.png) | vt                       | yes                     | Set the style of this view. The way the symbology and the legend are built can be defined here and can be edited at any time.                                                                                                                                                                                                                                     |
@@ -206,6 +206,13 @@ Once the style is defined, it will be applied to the layer automatically when it
   <img src="https://user-images.githubusercontent.com/19908801/201605419-c7da8539-7d94-41d4-a8de-91bfab690e43.png">
 </p>
 
+If the vector view contains polygon type features, an additional option is present in the **Edit style** panel which allows to (de)activate and configure an outline (applied to every rule defined in the style).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/216604724-38bcf470-3898-4319-be1f-803d0ce115c9.png" width="500px">
+</p>
+
+
 ## Raster views
 
 Unlike vector views which displays data published in the MapX database, raster views can only display data from external sources. They support Web Map Service (WMS) and Web Map Tile Service (WMTS) protocols from platforms that comply with the Open GeoConsortium (OGC) Standards. Their configuration differs a little from that of vector views:
@@ -236,7 +243,7 @@ After having created a new raster view, publishers can use the additional fields
 
 ## Custom code views
 
-To have a larger spectrum of solutions when creating a view, MapX allows publishers to code a view and thus customize it to their needs. Custom code views allow, among other things, to publish external data (raster and/or vector), to integrate advanced features such as sliders and/or drop-down lists or even to interact with the map (e.g. zoom in on specific areas). The development of this type of view is reserved for advanced users as it requires knowledge of JavaScript, HTML, CSS and the Mapbox library.
+To have a larger spectrum of solutions when creating a view, MapX allows developers (more details [here](https://github.com/unep-grid/map-x-mgl/wiki/Introduction#developer)) to code a view and thus customize it to their needs. Custom code views allow, among other things, to publish external data (raster and/or vector), to integrate advanced features such as sliders and/or drop-down lists or even to interact with the map (e.g. zoom in on specific areas). The development of this type of view is reserved for advanced users as it requires knowledge of JavaScript, HTML, CSS and the Mapbox library.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/201961803-08161ec0-cd1a-4960-8952-266d6bbd9c14.png" width="600px">
@@ -246,7 +253,7 @@ To have a larger spectrum of solutions when creating a view, MapX allows publish
 
 As it is for raster views, users can describe the view using the complete MapX metadata template (see [4. Metadata](https://github.com/unep-grid/map-x-mgl/wiki/Metadata)) within the custom code view configuration panel.
 
-If you are interested in developing your own custom code views, additional technical information and support can be obtained by contacting the MapX team at: [info@mapx.org](mailto:info@mapx.org)
+If you are interested in developing your own custom code views, please contact the MapX team at: [info@mapx.org](mailto:info@mapx.org).
 
 ## Dashboards
 
@@ -271,7 +278,8 @@ In a dashboard, each widget can display data based on two major types of interac
 
 The majority of widgets in MapX interact with the map via a click to display item-specific data in the widget.
 
-If you are interested in developing your own dashboards, additional technical information and support can be obtained by contacting the MapX team at: [info@mapx.org](mailto:info@mapx.org)
+If you are interested in developing your own dashboards, please contact the MapX team at: [info@mapx.org](mailto:info@mapx.org).
+
 
 ## Sharing views between projects
 
