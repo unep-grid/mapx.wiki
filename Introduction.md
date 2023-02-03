@@ -3,7 +3,7 @@
 ## MapX highlights
 
 - Most of MapX content (tools or data) is publicly available without the need to register in the application.
-- As of November 4, 2022, more than 1,700 public data layers have been published in MapX
+- As of February 3, 2023, more than 1,700 public data layers have been published in MapX
 - It is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto.
 - No programming capacity is required for accessing geospatial data, conducting basic data analysis, and building story maps.
 - MapX has been optimized for low Internet bandwidths and connectivity.
@@ -46,11 +46,26 @@ Members of a project can access non-public content and can be granted the right 
 
 #### Publisher
 
-Publishers have the ability to add in the MapX database new data to the project (only vector data) and create additional content such as maps, dashboards, story maps. They can be granted the right to edit and/or delete content in the project and can also grant the edit rights over a view to a specific member.
+Publishers have the ability to add in the MapX database new data to the project (only vector data) and create content such as maps and story maps. They can be granted the right to edit and/or delete content in the project and can also grant the edit rights over a view to a specific member.
 
 #### Administrator
 
 Administrators are in charge of managing the project and user rights. In particular, they can edit the preferences of the project (title, description, country/ies to which the project is associated, theme, projection), can invite new members to the project, change the roles of specific users, accept or deny requests of membership, set the project public/private, define if the project accepts membership requests from external users, define the default organization of the views in the views panel, and can delete the project.
+
+### Special roles
+
+MapX has two type of special roles which are configured per instance (i.e. valid in all projects):
+
+- Superuser
+- Developer
+
+#### Superuser
+
+Superusers have access to advanced MapX features to manage the application and its content. For security and confidentiality reasons only MapX instance managers should have this role. For <https://app.mapx.org/>, superusers are the MapX development team within GRID-Geneva.
+
+#### Developer
+
+The developer role is assigned on a case-by-case basis by the MapX team and provides access to tools for creating and editing dashboards and custom code views. This organisation ensures that only users with enough knowledge of web development are able to code content in the application and thus minimizes the chance of having content in MapX that may negatively affect the user experience.
 
 ### Data organisation
 
