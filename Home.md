@@ -4,7 +4,7 @@ If you are looking for training material, we advise you to refer to the table of
 
 The training material has not been optimized for mobile devices. Some images, tables or GIFs may not be suitable for this kind of device. Therefore, we recommend that you consult its content from a laptop or a desktop computer.
 
-For the best experience, we recommend using the latest version of [Google Chrome](https://www.google.com/intl/fr/chrome/) and disabling browser extensions when using MapX (e.g. ad-blockers can prevent MapX from loading external content such as data, images, videos).
+For the best experience, we recommend using the latest version of a Chromium based browser and disabling browser extensions when using MapX (e.g. ad-blockers can prevent MapX from loading external content such as data, images, videos).
 
 Finally, as it is not possible to code links to open in a new tab in a Github wiki, we recommend using the following shortcuts to do so:
 - Windows and Linux: `CTRL` + click
