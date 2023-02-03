@@ -69,11 +69,12 @@ The **MapX Metadata Standard** is composed of:
     4. save your edits by clicking on **Save**.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194092858-55e60315-b6f6-419e-a569-5049b678b048.png" width="350px">
+  <img src="https://user-images.githubusercontent.com/19908801/216609344-97aa5153-d160-4625-aebb-4e60d1a6690b.png" width="400px">
   <br>
 </p>
 
+
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194092406-1d1a9135-90d0-46f1-8261-884cd8a0eec4.png" width="350px">
+  <img src="https://user-images.githubusercontent.com/19908801/194092406-1d1a9135-90d0-46f1-8261-884cd8a0eec4.png" width="400px">
   <br>
 </p>
