@@ -10,7 +10,10 @@ Users should pay attention that:
 - the columns of the attribute table are associated to the right data type (e.g. text attributes don't offer the same styling possibilities as numerical ones)
 - the dataset is stored in a format supported by MapX
 
+**IMPORTANT**: Dates must be stored in one of two formats `YYYY-MM-DD` or `YYYY/MM/DD`. If not, dates will be imported as text into the MapX database.
+
 **IMPORTANT**: If your data has a time component and you want to activate the time-slider in MapX, you will need to preformat your dataset before importing it. To be integrated in a time-slider, dates must be stored in a column named `mx_t0` and time intervals must be stored in columns `mx_t0` (start date) and `mx_t1` (end date). The format of these columns must be [Unix epoch](https://en.wikipedia.org/wiki/Unix_time). Relevant information for converting from and to Unix epoch can be found at this address: [https://www.epochconverter.com/](https://www.epochconverter.com/).
+
 
 ### Supported formats
 
@@ -78,6 +81,13 @@ You will be notified in two different ways when the upload process is completed:
   <img src="https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png" width=450>
 </p>
 
+At the end of the upload process, a new view is automatically created in the data catalog. It comes pre-configured with the data source you just added to the project.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/216613136-2b58f3f2-2ef9-4200-b103-7c4fdfac261e.png" width=800>
+</p>
+
+
 #### Drag and drop
 
 1. Drag and drop your file from your computer to the map in MapX.
@@ -122,7 +132,14 @@ You will be notified in two different ways when the upload process is completed:
   <img src="https://user-images.githubusercontent.com/30286565/186212409-f5e10708-b491-4968-983a-89a0df313614.png" width=450>
 </p>
 
-7. Once your dataset has been imported into the MapX database, it still appears in the data catalog. To avoid duplicates, you can delete the **Local GeoJSON** by clicking on **Delete**.
+7. A new view is automatically created in the data catalog. It comes pre-configured with the data source you just added to the project.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/216613136-2b58f3f2-2ef9-4200-b103-7c4fdfac261e.png" width=800>
+</p>
+
+
+8. Now that your dataset has been added to the MapX database and to avoid duplicates, you can delete the **Local GeoJSON** (orange circle) by clicking on **Delete**.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png" width=225>
@@ -205,10 +222,10 @@ Here are the steps to follow to configure a source:
 2. A window appears and allows you to manage all sources for which you have editing rights:
     1. select the desired source
     2. select the type of users that can use or edit the source and the services you want to enable (allow download, publication in GeoServer)
-     3. save your edits by clicking on **Update**.
+    3. save your edits by clicking on **Update**.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194057212-077709af-e687-467e-b645-16e296a3f39b.png" width="400px">
+  <img src="https://user-images.githubusercontent.com/19908801/216616778-d3366fe4-4687-446b-8605-4170322f7de2.png" width="400px">
 </p>
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/194057213-4db585d4-f4fa-4407-8d75-2258a6d09bc4.png" width="400px">
