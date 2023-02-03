@@ -4,13 +4,14 @@
 
 The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically (i.e update values, add/remove columns, validate/repair geometries). It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
 
-For the moment, only attributes (`text`, `numeric` or `boolean` types) can be edited as the **Edit vector source** tool does not offer drawing functions (e.g. reshape, merge, split, trim) to manually modify the shape of geometries as in GIS software (e.g. [QGIS](https://www.qgis.org/en/site/), [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
+For the moment, only attributes can be edited as the **Edit vector source** tool does not offer drawing functions (e.g. reshape, merge, split, trim) to manually modify the shape of geometries as in GIS software (e.g. [QGIS](https://www.qgis.org/en/site/), [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/200014694-6fe9b196-b9f1-442d-93e6-41c35f63a9ee.png" width="1000px">
+  <img src="https://user-images.githubusercontent.com/19908801/216618242-78e1ee22-5bb5-4e8f-ac88-e986a32a5987.png" width="1000px">
   <br>
   <i>Edit vector source tool layout</i>
 </p>
+
 
 ## How does the tool work?
 
@@ -45,26 +46,27 @@ As several users can edit the same source in parallel, two editing modes have be
 2. auto-save `OFF`: table editing is blocked for everyone except the active user. Parallel edits are therefore not allowed in this mode. Changes are not automatically saved to the database. The **Save** button must be clicked to push all changes to the database and to all users viewing/editing the source. The number of modifications that have not been saved in the database is indicated in the **Save** button.
 
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/200340400-6857ae97-7fcf-4c76-b4d5-b2c4189f1f21.png" width="600px">
+     <img src="https://user-images.githubusercontent.com/19908801/216621390-11c9fa0c-3280-4b25-91e2-f1141b5419b6.png" width="600px">
      <br>
      <i>Blocked user when auto-save is deactivated</i>
    </p>
 
 By default, auto-save is `ON`. The MapX team advises users to use this mode when editing sources.
 
-In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), a warning message will be displayed in MapX and the cell(s) will be highlighted in red in the table. Invalid values are obviously not saved to the database.
+In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), cell(s) will be highlighted in orange in the table. Invalid values are obviously not saved to the database.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/200494830-7d34f8a1-43fb-423a-9bfa-735cc32ec3e6.gif" width="798px">
+  <img src="https://user-images.githubusercontent.com/19908801/216622978-a1a53162-6db2-4ea0-8fe8-f2257728054d.gif">
 </p>
-
-⚠ As long as the **Edit vector source** tool has not been closed, it is possible to undo/redo all the changes using the dedicated buttons (located at the bottom of the panel).
 
 ⚠ Numeric values must be formatted with a `.` as a decimal separator.
 
+As long as the **Edit vector source** tool has not been closed, it is possible to undo/redo all the changes using the dedicated buttons (located at the bottom of the panel).
+
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/200344486-57a5245c-2520-4510-9030-1a9cd2932427.gif" width="798px">
+  <img src="https://user-images.githubusercontent.com/19908801/216620913-24d236d4-38f5-444c-a2f6-46466ca58266.gif">
 </p>
+
 
 ### Advanced tools
 
@@ -76,7 +78,7 @@ Four advanced tools are available from the dedicated button at the bottom of the
   <i>Advanced tools</i>
 </p>
 
-1. **Add a new column**: allows to add a new empty column to the source. Available types are `text`, `numeric` and `boolean`. Naming rules are as follows:
+1. **Add a new column**: allows to add a new empty column to the source. Naming rules are as follows:
    - cannot start with a number
    - spaces, special characters and [reserved keywords](https://www.postgresql.org/docs/current/sql-keywords-appendix.html) are prohibited
    - length should be more than 3 and less than 50 characters
