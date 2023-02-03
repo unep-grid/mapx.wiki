@@ -90,10 +90,11 @@ Users can save their data catalog organization in their web browser without affe
 The toolbox offers users a series of tools for creating and editing content in MapX, managing projects and members, and perform some basic analysis on their data. Depending on the user's role in the project, the list of available tools varies. The tools presented in this section are those available to users with a public role. Advanced tools are presented and described in the Advanced tools chapter.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/192716785-4998dcc5-5202-4a02-9741-51829a2d2590.PNG" width=500>
+  <img src="https://user-images.githubusercontent.com/19908801/216624916-10db234d-8b31-4a0f-9ab7-6e2f943874cb.png" width=450>
   <br>
   <i>Toolbox basic tools</i>
 </p>
+
 
 1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e., https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
 2. **Clear cached data**: This tool allows to remove all cached data set by MapX, including map tiles, GeoJSON layers, drafts, WMS responses, summaries and custom scripts. This tool will only impact data stored in the user's browser. No data will be removed server side.
@@ -110,10 +111,11 @@ The toolbox offers users a series of tools for creating and editing content in M
 6. **MapX version and changelog**: This tool allows users to consult the version of MapX they are using as well as the change-log of the application listing all the improvements, bug fixes and new functionalities deployed over the versions.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/192717361-40a96d19-4958-4c67-9749-f44d58e0cfe3.PNG" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/216625258-e33eab75-8572-4b6c-bd31-070ec4e7f404.png" width=450>
   <br>
   <i>MapX changelog</i>
 </p>
+
 
 ## Search tool
 
