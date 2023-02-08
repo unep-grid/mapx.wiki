@@ -12,7 +12,12 @@ Users should pay attention that:
 
 **IMPORTANT**: Dates must be stored in one of two formats `YYYY-MM-DD` or `YYYY/MM/DD`. If not, dates will be imported as text into the MapX database.
 
-**IMPORTANT**: If your data has a time component and you want to activate the time-slider in MapX, you will need to preformat your dataset before importing it. To be integrated in a time-slider, dates must be stored in a column named `mx_t0` and time intervals must be stored in columns `mx_t0` (start date) and `mx_t1` (end date). The format of these columns must be [Unix epoch](https://en.wikipedia.org/wiki/Unix_time). Relevant information for converting from and to Unix epoch can be found at this address: [https://www.epochconverter.com/](https://www.epochconverter.com/).
+**IMPORTANT**: If your data has a time component and you want to activate the time-slider in MapX, you will need to preformat your dataset before importing it. To be integrated in a time-slider, dates must be stored in a column named `mx_t0` and time intervals must be stored in columns `mx_t0` (start date) and `mx_t1` (end date). The format of these columns must be [Unix epoch](https://en.wikipedia.org/wiki/Unix_time) (⚠ in seconds). Relevant information for converting from and to Unix epoch can be found at this address: [https://www.epochconverter.com/](https://www.epochconverter.com/). Alternatively, it is possible to perform date <-> epoch conversions using the [Field Calculator](https://docs.qgis.org/3.22/en/docs/user_manual/working_with_vector/attribute_table.html?using-the-field-calculator#using-the-field-calculator) in [QGIS](https://www.qgis.org/en/site/).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/217478734-3e08a358-e55e-4088-8b14-c2c42d88c441.png" width=800>
+  <br>
+</p>
 
 
 ### Supported formats
