@@ -125,29 +125,13 @@ At the end of the upload process, a new view is automatically created in the dat
   <img src="https://user-images.githubusercontent.com/30286565/186212500-f1e74f2a-e3b2-43a0-bd01-899335696269.png" width=200>
 </p>
 
-5. A pop-up appears. You must specify a name for your dataset and click on **Upload**.
+5. The **Upload tool** automatically opens in the MapX interface with your dataset (**Local GeoJSON**) included. See the **Upload tool** section above for the rest of the operations.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/30286565/186212445-fe49444a-cd5d-4eb1-9d22-9f83717252b7.png" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/222697815-706a691f-19fe-484d-a3ae-ab6150ec8061.png" width=400>
 </p>
 
-6. You will be notified in two different ways when the upload process is completed:
-
-    1. a message will be sent to you in the MapX interface
-    2. an email will be sent to your inbox
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/30286565/186212409-f5e10708-b491-4968-983a-89a0df313614.png" width=450>
-</p>
-
-7. A new view is automatically created in the data catalog. It comes pre-configured with the data source you just added to the project.
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/216613136-2b58f3f2-2ef9-4200-b103-7c4fdfac261e.png" width=800>
-</p>
-
-
-8. Now that your dataset has been added to the MapX database and to avoid duplicates, you can delete the **Local GeoJSON** (orange circle) by clicking on **Delete**.
+6. Once your dataset has been added to the MapX database and to avoid duplicates, you can delete the **Local GeoJSON** (orange circle) by clicking on **Delete**.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/30286565/186212387-3c690a7a-1215-4e58-bac9-e6c9eaabcec9.png" width=225>
