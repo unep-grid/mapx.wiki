@@ -23,22 +23,22 @@ Users should pay attention that:
 ### Supported formats
 
 Here is a list of formats supported by MapX for importing and exporting data:
-
-Format | Import: drag and drop | Import: module | Export
--- | -- | -- | --
-GeoJSON | yes | yes | yes
-GeoPackage *(vector only)* | no<sup>3</sup>  | yes | yes
-SQLite | no<sup>3</sup> | yes | yes
-KML | yes<sup>1</sup> | yes<sup>1</sup>  | yes<sup>1</sup>
-ESRI Shapefile | yes<sup>1</sup>| yes<sup>1</sup> | yes
-DXF | no<sup>3</sup> | yes<sup>1,</sup><sup>4</sup>  | yes<sup>1</sup>
-CSV *(tabular only)* | no<sup>3</sup> | yes<sup>1</sup>  | yes<sup>1</sup>
-GPX | yes<sup>1</sup> | yes<sup>1</sup> | no<sup>2</sup>
+| Format                     | Import: module               | Import: drag and drop | Export          |
+|----------------------------|------------------------------|-----------------------|-----------------|
+| GeoPackage *(vector only)* | yes                          | no                    | yes             |
+| GeoJSON                    | yes                          | yes                   | yes             |
+| ESRI Shapefile             | yes<sup>1</sup>              | yes<sup>1</sup>       | yes<sup>1</sup> |
+| SQLite                     | yes                          | no                    | yes             |
+| KML                        | yes<sup>1</sup>              | yes<sup>1</sup>       | yes<sup>1</sup> |
+| GML                        | yes<sup>1</sup>              | no                    | yes<sup>1</sup> |
+| GPX                        | yes<sup>1</sup>              | yes<sup>1</sup>       | no<sup>2</sup>  |
+| CSV *(tabular only)*       | yes<sup>1</sup>              | no                    | yes<sup>1</sup> |
+| DXF                        | yes<sup>1,</sup><sup>3</sup> | no                    | no<sup>2</sup>  |
+| PostgreSQL SQL Dump        | no                           | no                    | yes             |
 
 <sup>1</sup> partial support, data could be altered, missing attribute, missing geometry<br>
 <sup>2</sup> driver error<br>
-<sup>3</sup> not yet available<br>
-<sup>4</sup> need SRS assignation
+<sup>3</sup> need SRS assignation
 
 #### Types of geometry
 - Geometry primitives: Point, LineString & Polygon
