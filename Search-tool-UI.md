@@ -44,7 +44,7 @@ To perform a search, enter a series of keywords in the search field separated by
   3. **Activate this view**: displays the view in the map. If this option is activated, the view is added temporarily to the views catalog of the current project. In the project's catalog, views shared from the **Search tool** (called temporary views in MapX) are indicated with a badge (orange circle in the image below). Temporary views can be removed from the project's catalog by clicking on the **Remove / unlink this temporary view** button (red circle in the image below).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/176606355-dfd68e74-9512-495c-a035-48febcfde4d4.png" width=400>
+  <img src="https://user-images.githubusercontent.com/19908801/222653788-a0761456-c68f-4c03-8c21-d9474d504685.png" width=400>
   <br>
   <i>Shared view from the search tool (temporary views)</i>
 </p>
@@ -89,4 +89,14 @@ In the example below, a click on "Water quality" triggers a filter equal to `key
   <img src="https://user-images.githubusercontent.com/19908801/176611577-6b5ebeb3-54e7-466a-8cfe-29695adb6dd9.gif" width=450>
   <br>
   <i>Filter from the list of results</i>
+</p>
+
+### How can I import a view into my project from the search tool?
+
+First, temporarily add the view to the project's data catalog by clicking the **Activate this view** option in the search tool. Then, to add it to the project permanently, click on the **Import as external view** button in the view toolbar. Views imported like this are handled from the **Manage external views** tool in the toolbox.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/222655950-4f9445e6-af27-43d0-af69-3577ebd0de92.png" width=450>
+  <br>
+  <i>Import a temporary view to the current project</i>
 </p>
