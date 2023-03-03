@@ -57,46 +57,58 @@ There are two different ways to upload datasets to a project in MapX:
 1. the **Add a source layer** tool (also called **Upload tool**)
 2. the **drag and drop** method
 
-The **drag and drop** method only allows to upload spatial datasets with a Spatial Reference System (SRS) equal to [WGS 84](https://epsg.io/4326) (EPSG:4326).
-
-For its part, the **Add a source layer** module offers a **reprojection option** which allows users to specify the SRS of their spatial dataset at upload time.
-
 #### Upload tool
 
-Click on the **Add a source layer** button in the **Toolbox** and, then:
+1. Click on the **Add a source layer** button in the **Toolbox** to load the **Upload tool** in the MapX UI.
 
-1. specify a name for your dataset
-2. set its EPSG code _[optional]_
-3. click on **Browse…**
-4. select the file to upload to the MapX database
-5. click on **Open**
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222718982-4a3a0c1e-03c4-4339-b11d-cf6743c48b6d.png" width=450>
+   </p>
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/30286565/186213288-eeaad01c-8655-4796-b6f5-622b55aab357.png" width=400>
-  <br>
-</p>
+2. Add the dataset(s) you want to import into MapX. For this, two methods are available (they can be combined):
+   1. drag and drop your file(s) from your computer
+   2. click on **Add files...** to open your device file browser and select your chosen file(s)
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/30286565/186213358-ebef2f90-8c2c-41c0-b5b5-b4ac055b1f2f.png" width=600>
-</p>
+3. By default, the name of the dataset is assigned to the source that will be created in MapX. If required, you can edit it before the import.
 
-You will be notified in two different ways when the upload process is completed:
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222720479-a50c5c28-0268-4c66-b4b3-67497f191914.png" width=450>
+   </p>
 
-1. a message will be sent to you in the MapX interface
-2. an email will be sent to your inbox
+4. The import of each dataset can be configured by expanding its **Settings** section:
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/30286565/186213415-58adab05-da44-45ea-9ad9-ae6a8b7e1c19.png" width=450>
-</p>
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222720801-24286b5b-716e-47f2-8b7b-d24f7d635de1.png" width=450>
+   </p>
 
-At the end of the upload process, a new view is automatically created in the data catalog. It comes pre-configured with the data source you just added to the project.
+   - **Automatically create a view**: creates a preconfigured view during the upload process using the data source. The view will automatically be added at the top of the data catalog.
+   - **Enable WMS services**: In a public project, if public views are created using this source, enabling WMS service will automatically create a layer and a style (SLD) in the [MapX GeoServer](https://geoserver.mapx.org/geoserver/web/?0).
+   - **Allow this source to be downloaded**: If the data license allows for redistribution, enabling this option will activate the [Download tool](https://github.com/unep-grid/map-x-mgl/wiki/Download-tool) for this data source for all users.
+   - **Assign the SRS**: The upload tool will automatically retrieve the Spatial Reference System (SRS) of the dataset and will reproject it to [WGS 84](https://epsg.io/4326) (EPSG:4326), the SRS used to store all data in the MapX database. If you want to bypass this behavior, you can enable this option and manually select the SRS corresponding to your dataset.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/216613136-2b58f3f2-2ef9-4200-b103-7c4fdfac261e.png" width=800>
-</p>
+5. If needed, you can remove a dataset from the **Upload tool** by clicking on the **X** button located in its upper left corner. Moreover, it is possible to empty the entire **Upload tool** by clicking on the **Reset** button.
 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222730208-00bc37b3-6586-4ccd-b14b-90ca4a5bd7ea.png" width=450>
+   </p>
+
+6. Once configured, datasets can be imported into MapX one by one by clicking on the **Send** button located in their upper right corner or in bulk mode by clicking on the **Upload** button.
+
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222728074-53b810b2-aa06-4416-a8ee-723f10d4006c.png" width=450>
+   </p>
+
+   The import status can be consulted from the MapX notification panel:
+
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/19908801/222729187-cf41291a-acb0-44e7-bac3-54c3285b5b21.png" width=450>
+   </p>
+
+7. Once the upload process is completed, you will be notified by email. In the event of failure, the error is returned in the body of the email.
 
 #### Drag and drop
+
+_⚠ The **drag and drop** method only allows to upload spatial datasets with a SRS equal to [WGS 84](https://epsg.io/4326) (EPSG:4326)._
 
 1. Drag and drop your file from your computer to the map in MapX.
 
