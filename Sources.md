@@ -23,22 +23,25 @@ Users should pay attention that:
 ### Supported formats
 
 Here is a list of formats supported by MapX for importing and exporting data:
-| Format                     | Import: module               | Import: drag and drop | Export          |
-|----------------------------|------------------------------|-----------------------|-----------------|
-| GeoPackage *(vector only)* | yes                          | no                    | yes             |
-| GeoJSON                    | yes                          | yes                   | yes             |
-| ESRI Shapefile             | yes<sup>1</sup>              | yes<sup>1</sup>       | yes<sup>1</sup> |
-| SQLite                     | yes                          | no                    | yes             |
-| KML                        | yes<sup>1</sup>              | yes<sup>1</sup>       | yes<sup>1</sup> |
-| GML                        | yes<sup>1</sup>              | no                    | yes<sup>1</sup> |
-| GPX                        | yes<sup>1</sup>              | yes<sup>1</sup>       | no<sup>2</sup>  |
-| CSV *(tabular only)*       | yes<sup>1</sup>              | no                    | yes<sup>1</sup> |
-| DXF                        | yes<sup>1,</sup><sup>3</sup> | no                    | no<sup>2</sup>  |
-| PostgreSQL SQL Dump        | no                           | no                    | yes             |
+
+| Format                     | Import: module               | Import: drag and drop        | Export          |
+|----------------------------|------------------------------|------------------------------|-----------------|
+| GeoPackage *(vector only)* | yes                          | no                           | yes             |
+| GeoJSON                    | yes                          | yes                          | yes             |
+| ESRI Shapefile             | yes<sup>1</sup>              | yes<sup>1,</sup><sup>Z</sup> | yes<sup>1</sup> |
+| SQLite                     | yes                          | no                           | yes             |
+| KML                        | yes<sup>1</sup>              | yes<sup>1</sup>              | yes<sup>1</sup> |
+| GML                        | yes<sup>1</sup>              | no                           | yes<sup>1</sup> |
+| GPX                        | yes<sup>1</sup>              | yes<sup>1</sup>              | no<sup>2</sup>  |
+| CSV *(tabular only)*       | yes<sup>1</sup>              | no                           | yes<sup>1</sup> |
+| DXF                        | yes<sup>1,</sup><sup>3</sup> | no                           | no<sup>2</sup>  |
+| PostgreSQL SQL Dump        | no                           | no                           | yes             |
+
 
 <sup>1</sup> partial support, data could be altered, missing attribute, missing geometry<br>
 <sup>2</sup> driver error<br>
-<sup>3</sup> need SRS assignation
+<sup>3</sup> need SRS assignation<br>
+<sup>Z</sup> ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded with the drag and drop method. The files (at least: `.shp`, `.shx`, `.dbf` & `.prj`) should be located at the first level of the archive.
 
 #### Types of geometry
 - Geometry primitives: Point, LineString & Polygon
@@ -152,26 +155,18 @@ At the end of the upload process, a new view is automatically created in the dat
 
 ### Tips & tricks
 
-#### ESRI Shapefiles import 
+#### ESRI Shapefiles import: column format might not be respected
 
-1. Structure for a successful import
+In a ESRI Shapefile, the column format in the dbf file may not be respected in the data. This can be problematic during the upload process in MapX. In PostgreSQL, the table will be created according to what is specified in the dbf headers. If the data stored in the dbf doesn't respect the format, the upload will most certainly fail.
 
-    ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded in MapX. The files (at least: `.shp`, `.shx`, `.dbf` & `.prj`) should be located at the first level of the archive.
+**Example**
+- header: Shape_Area,N,19,11
+- value found in the dbf: 62124125000.00000000000
 
-    If the files are not at the top level of the zip archive, the importation process will end up with an error that will be forwarded to you by email and in MapX's interface.
-
-2. Column format might not be respected
-
-    In a ESRI Shapefile, the column format in the dbf file may not be respected in the data. This can be problematic during the upload process in MapX. In PostgreSQL, the table will be created according to what is specified in the dbf headers. If the data stored in the dbf doesn't respect the format, the upload will most certainly fail.
-
-    **Example**
-    - header: Shape_Area,N,19,11
-    - value found in the dbf: 62124125000.00000000000
-
-    **Solutions (user side)**
-    - open & save the dbf in `R`
-    - delete problematic columns for the ESRI Shapefile
-    - save the ESRI Shapefile in another format such as GeoPackage
+**Solutions (user side)**
+- open & save the dbf in `R`
+- delete problematic columns for the ESRI Shapefile
+- save the ESRI Shapefile in another format such as GeoPackage
 
 #### Layer cleaning and simplification
 
