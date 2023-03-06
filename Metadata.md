@@ -19,7 +19,7 @@ The **MapX Metadata Standard** is composed of:
       - Geographic Keywords<SUP><i>m</i></SUP> (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
       - GEneral Multilingual Environmental Thesaurus ([GEMET](https://www.eionet.europa.eu/gemet/en/themes/)) keywords
     - Attribute description (multilingual): description of the attributes contained in the dataset
-    - Alias for attribute names: short names (aliases) for attributes can be defined in this section. It's often valuable to replace technical or truncated attribute names by something clearer. For example, a source using the attribute name `x_1Mp_mean` would be more comprehensive with: "Average monthly precipitation [mm]". Aliases are used when the attribute table is consulted or when an feature is queried in the map. More information [here](https://github.com/unep-grid/map-x-mgl/wiki/Add-alias-to-attributes-names).
+    - Alias for attribute names: short names (aliases) for attributes can be defined in this section. It's often valuable to replace technical or truncated attribute names by something clearer. For example, a source using the attribute name `x_1Mp_mean` would be more comprehensive with: "Average monthly precipitation [mm]". Aliases are used when the attribute table is consulted or when an feature is queried in the map. More information [here](https://github.com/unep-grid/mapx/wiki/Add-alias-to-attributes-names).
     - Language: language(s) used in dataset content
 
 2. Temporal: description of the dataset using temporal references

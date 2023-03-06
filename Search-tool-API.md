@@ -1,6 +1,6 @@
 The **MapX Search tool API** was built on top of [MeiliSearch](https://www.meilisearch.com/), an open source ([MIT License](https://github.com/meilisearch/MeiliSearch/blob/release-v0.21.0/LICENSE)) search-engine.
 
-The [configuration](https://github.com/unep-grid/map-x-mgl/blob/master/api/modules/search/config.js) of MeiliSearch specific to MapX as well as an example of `API` usage are described in this document.
+The [configuration](https://github.com/unep-grid/mapx/blob/master/api/modules/search/config.js) of MeiliSearch specific to MapX as well as an example of `API` usage are described in this document.
 
 ⚠️ Take a few minutes to read the [MeiliSearch documentation](https://docs.meilisearch.com/), you'll find everything you need to learn about the search-engine and its use.
 
@@ -34,7 +34,7 @@ curl '<search engine host>/indexes/<index>/search' \
 
 ## Indexes
 
-Indexes referencing MapX public views are updated hourly using a automatic [routine](https://github.com/unep-grid/map-x-mgl/blob/master/api/routines.js). This means that a newly created view will appear in the **MapX Search tool** only after the execution of the next routine. The same reasoning applies to view deletion.
+Indexes referencing MapX public views are updated hourly using a automatic [routine](https://github.com/unep-grid/mapx/blob/master/api/routines.js). This means that a newly created view will appear in the **MapX Search tool** only after the execution of the next routine. The same reasoning applies to view deletion.
 
 An index is generated per language supported by MapX thus allowing users to specify the language when searching. When generating indexes from the database, if a field in the view or source metadata is not filled in for a given language, the fallback is English.
 
@@ -189,12 +189,12 @@ Dedicated page in [MeiliSearch documentation](https://docs.meilisearch.com/refer
 |source_end_at        |End date if the data has a temporal component                                                                                                                          |integer  |
 |source_released_at   |Creation date of the source                                                                                                                                            |integer  |
 |source_modified_at   |Last modified date of the source                                                                                                                                       |integer  |
-|range_start_at       |Start date of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                    |integer  |
-|range_end_at         |End date of the time range (see [Searchable attributes](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API/_edit#searchable-attributes))                       |integer  |
+|range_start_at       |Start date of the time range (see [Searchable attributes](https://github.com/unep-grid/mapx/wiki/Search-tool-API/_edit#searchable-attributes))                    |integer  |
+|range_end_at         |End date of the time range (see [Searchable attributes](https://github.com/unep-grid/mapx/wiki/Search-tool-API/_edit#searchable-attributes))                       |integer  |
 |range_start_at_year  |Start year of the time range                                                                                                                                           |integer  |
 |range_end_at_year    |End year of the time range                                                                                                                                             |integer  |
 |range_years          |List of years between `range_start_at_year`and `range_end_at_year`                                                                                                     |[integer]|
-|projects_data        |Information on projects where the view is present (see [projects_data structure](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API#projects_data-structure)) |object   |
+|projects_data        |Information on projects where the view is present (see [projects_data structure](https://github.com/unep-grid/mapx/wiki/Search-tool-API#projects_data-structure)) |object   |
 |projects_id          |List of project ids where the view is present                                                                                                                          |[string] |
 |_formatted           |Fields formatted for use in the MapX UI                                                                                                                                |object   |
 

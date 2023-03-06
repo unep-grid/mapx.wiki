@@ -8,7 +8,7 @@
 - No programming capacity is required for accessing geospatial data, conducting basic data analysis, and building story maps.
 - MapX has been optimized for low Internet bandwidths and connectivity.
 - MapX has been developed following interoperability standards.
-- A [Software Development Kit](https://github.com/unep-grid/map-x-mgl/tree/master/app/src/js/sdk/) (SDK) has been developed to ease the integration of MapX into a webpage and to allow user interface customization.
+- A [Software Development Kit](https://github.com/unep-grid/mapx/tree/master/app/src/js/sdk/) (SDK) has been developed to ease the integration of MapX into a webpage and to allow user interface customization.
 - The source code is provided under [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) license.
 
 ## MapX key concepts

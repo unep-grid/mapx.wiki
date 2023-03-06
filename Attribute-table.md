@@ -37,7 +37,7 @@ Click on the button **Export CSV** located at the bottom of the modal panel to e
 
 ### How can I edit the content of the attribute table?
 
-If you have editing rights on the data source, the **Edit** button located at the bottom of the panel will be active and by clicking on it, you will automatically load the current data source into the **Edit vector source** tool. Please refer to section [5.3 Editing sources](https://github.com/unep-grid/map-x-mgl/wiki/Attribute-table-edition) for more information.
+If you have editing rights on the data source, the **Edit** button located at the bottom of the panel will be active and by clicking on it, you will automatically load the current data source into the **Edit vector source** tool. Please refer to section [5.3 Editing sources](https://github.com/unep-grid/mapx/wiki/Attribute-table-edition) for more information.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199990579-aeb74181-389b-4be9-bd17-2916e62ef644.png" width="500px">

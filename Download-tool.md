@@ -14,7 +14,7 @@ The **Download tool** is accessible from each view but is not necessarily active
 
 To export a dataset from a vector view, you must:
 
-1. Select the output file format. The MapX team recommends exporting data in GeoPackage (GPKG) format. Details on the file formats supported by MapX are available in the section [5.1.2 Supported formats](https://github.com/unep-grid/map-x-mgl/wiki/Sources#supported-formats).
+1. Select the output file format. The MapX team recommends exporting data in GeoPackage (GPKG) format. Details on the file formats supported by MapX are available in the section [5.1.2 Supported formats](https://github.com/unep-grid/mapx/wiki/Sources#supported-formats).
 2. Select the Spatial Reference System (SRS) of the export. By default the data is exported in [WGS 84](https://epsg.io/4326) (EPSG:4326), the SRS in which spatial data is stored in the MapX database. By specifying another SRS, the **Download tool** will project the data during the export.
 3. Select a list of countries for clipping the export *[optional]*. If left blank, the entire dataset will be exported. National administrative boundaries come from [GAUL 2015](https://data.apps.fao.org/map/catalog/srv/eng/catalog.search?id=12691#/metadata/9c35ba10-5649-41c8-bdfc-eb78e9e65654).
 

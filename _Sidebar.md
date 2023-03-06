@@ -80,5 +80,5 @@
 - 9.2 [Upgrade Docker images](Upgrade-Docker-images)
 - 9.3 [Search tool API](Search-tool-API)
 - 9.4 [URL parameters](URL-parameters)
-- 9.5 [SDK documentation](https://github.com/unep-grid/map-x-mgl/blob/main/app/src/js/sdk/README.md)
+- 9.5 [SDK documentation](https://github.com/unep-grid/mapx/blob/main/app/src/js/sdk/README.md)
 - 9.6 [SDK usage examples](SDK-usage-examples)

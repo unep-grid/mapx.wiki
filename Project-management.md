@@ -4,7 +4,7 @@ Tools for managing projects and users are described in the following sections.
 
 ## Data catalog organization
 
-Administrators can define the default organization of the data catalog in their project. This includes sorting of views and grouping in categories and subcategories (detailed explanations [here](https://github.com/unep-grid/map-x-mgl/wiki/MapX-user-interface#sorting-views)). To do so, administrators must first organize the data catalog as they wish and then save its state using the **Save views list state** tool available in the **Toolbox**. Thus, users connecting to the project will see the organization as thought by the administrators but will still have the possibility of modifying it for their personal session in MapX (see [§2.1.5](https://github.com/unep-grid/map-x-mgl/wiki/MapX-user-interface#sorting-views)).
+Administrators can define the default organization of the data catalog in their project. This includes sorting of views and grouping in categories and subcategories (detailed explanations [here](https://github.com/unep-grid/mapx/wiki/MapX-user-interface#sorting-views)). To do so, administrators must first organize the data catalog as they wish and then save its state using the **Save views list state** tool available in the **Toolbox**. Thus, users connecting to the project will see the organization as thought by the administrators but will still have the possibility of modifying it for their personal session in MapX (see [§2.1.5](https://github.com/unep-grid/mapx/wiki/MapX-user-interface#sorting-views)).
 
 ## Project configuration
 
@@ -51,7 +51,7 @@ Administrators can invite users to join their project from the **Invite a new me
   <br>
 </p>
 
-Administrators can define the roles of each project member from the **Define Roles** tool. Please note that users must first be added as members before being able to upgrade their role. The different types of roles available in MapX are described in section 1.2 [MapX key concepts](https://github.com/unep-grid/map-x-mgl/wiki/Introduction#roles).
+Administrators can define the roles of each project member from the **Define Roles** tool. Please note that users must first be added as members before being able to upgrade their role. The different types of roles available in MapX are described in section 1.2 [MapX key concepts](https://github.com/unep-grid/mapx/wiki/Introduction#roles).
 
 Only administrators can define the roles of other members, publishers, and administrators. If more administrators exist, each of them oversees the management of the project and has equal full power. An administrator must be designated as **Contact person** to receive membership requests that are sent by public users - if the service has been enabled in the project configuration.
 

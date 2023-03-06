@@ -83,7 +83,7 @@ There are two different ways to upload datasets to a project in MapX:
 
    - **Automatically create a view**: creates a preconfigured view during the upload process using the data source. The view will automatically be added at the top of the data catalog.
    - **Enable WMS services**: In a public project, if public views are created using this source, enabling WMS service will automatically create a layer and a style (SLD) in the [MapX GeoServer](https://geoserver.mapx.org/geoserver/web/?0).
-   - **Allow this source to be downloaded**: If the data license allows for redistribution, enabling this option will activate the [Download tool](https://github.com/unep-grid/map-x-mgl/wiki/Download-tool) for this data source for all users.
+   - **Allow this source to be downloaded**: If the data license allows for redistribution, enabling this option will activate the [Download tool](https://github.com/unep-grid/mapx/wiki/Download-tool) for this data source for all users.
    - **Assign the SRS**: The upload tool will automatically retrieve the Spatial Reference System (SRS) of the dataset and will reproject it to [WGS 84](https://epsg.io/4326) (EPSG:4326), the SRS used to store all data in the MapX database. If you want to bypass this behavior, you can enable this option and manually select the SRS corresponding to your dataset.
 
 5. If needed, you can remove a dataset from the **Upload tool** by clicking on the **X** button located in its upper left corner. Moreover, it is possible to empty the entire **Upload tool** by clicking on the **Reset** button.

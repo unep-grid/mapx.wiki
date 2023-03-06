@@ -99,7 +99,7 @@ The toolbox offers users a series of tools for creating and editing content in M
 1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e., https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
 2. **Clear cached data**: This tool allows to remove all cached data set by MapX, including map tiles, GeoJSON layers, drafts, WMS responses, summaries and custom scripts. This tool will only impact data stored in the user's browser. No data will be removed server side.
 3. **Reset default panel sizes**: Panels and menu bars can be resized in MapX. All modifications made by the users are cached in their browser to keep them from session to session. This tool simply allows users to reset the interface of MapX.
-4. **Get search API key and configuration**: All the information to use the MapX search tool API is provided in this tool. The API technical documentation is available [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-API).
+4. **Get search API key and configuration**: All the information to use the MapX search tool API is provided in this tool. The API technical documentation is available [here](https://github.com/unep-grid/mapx/wiki/Search-tool-API).
 5. **Theme configuration**: The MapX user interface as well as the basemap can be customized from this tool. For each element, users can enable/disable its display, and change its color and/or opacity. These modifications are only effective during the current session and will therefore not be preserved if MapX is reloaded.
 
 <p align="center">
@@ -127,7 +127,7 @@ The **Search tool** enables users to do a full-text search on the MapX public ca
   <i>Search tool</i>
 </p>
 
-The **Search tool** and its use are documented in detail [here](https://github.com/unep-grid/map-x-mgl/wiki/Search-tool-UI).
+The **Search tool** and its use are documented in detail [here](https://github.com/unep-grid/mapx/wiki/Search-tool-UI).
 
 ## Menu bar
 
@@ -156,10 +156,10 @@ In addition to the navigation buttons, some interactions with the map can also b
 
 |Button                                                                                                    |Description                                                                                          |Link to the specific documentation                                 |
 |----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|
-|![](https://user-images.githubusercontent.com/19908801/192738448-dfc2cab9-c3dc-42f3-8e60-31393b1e4725.png)|Map composer                                                                                         |[link](https://github.com/unep-grid/map-x-mgl/wiki/Map-composer)   |
-|![](https://user-images.githubusercontent.com/19908801/192738455-657b2f83-bebe-470b-9ec0-c5be48e73314.png)|Draw tool                                                                                            |[link](https://github.com/unep-grid/map-x-mgl/wiki/Draw-tool)      |
-|![](https://user-images.githubusercontent.com/19908801/192738456-9ab68d3d-9c19-4af5-82b1-56c93515e2fa.png)|Sharing manager                                                                                      |[link](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager)|
-|![](https://user-images.githubusercontent.com/19908801/192738450-cf09b822-cce9-419c-ba5a-14a21c30a3ec.png)|Highlight vector features                                                                            |[link](https://github.com/unep-grid/map-x-mgl/wiki/Highlight-vector-features)                                                           |
+|![](https://user-images.githubusercontent.com/19908801/192738448-dfc2cab9-c3dc-42f3-8e60-31393b1e4725.png)|Map composer                                                                                         |[link](https://github.com/unep-grid/mapx/wiki/Map-composer)   |
+|![](https://user-images.githubusercontent.com/19908801/192738455-657b2f83-bebe-470b-9ec0-c5be48e73314.png)|Draw tool                                                                                            |[link](https://github.com/unep-grid/mapx/wiki/Draw-tool)      |
+|![](https://user-images.githubusercontent.com/19908801/192738456-9ab68d3d-9c19-4af5-82b1-56c93515e2fa.png)|Sharing manager                                                                                      |[link](https://github.com/unep-grid/mapx/wiki/Sharing-Manager)|
+|![](https://user-images.githubusercontent.com/19908801/192738450-cf09b822-cce9-419c-ba5a-14a21c30a3ec.png)|Highlight vector features                                                                            |[link](https://github.com/unep-grid/mapx/wiki/Highlight-vector-features)                                                           |
 
 ### Others
 

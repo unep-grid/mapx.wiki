@@ -56,7 +56,7 @@ Here are the specific terms you will find in the story map editing tool:
 
 ## Creating a story map view
 
-Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in [§3.5 Publication of new views](https://github.com/unep-grid/map-x-mgl/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
+Story maps are a special type of view in MapX. Their creation and configuration is similar to that of vector views which is described in detail in [§3.5 Publication of new views](https://github.com/unep-grid/mapx/wiki/Views#publication-of-new-views). Please refer to this chapter for full details.
 
 
 ## Adding content to a story map
@@ -234,7 +234,7 @@ The **Map animation** section lets you choose the transition from one step to th
 
 ## Sharing a story map
 
-You can use the **Sharing manager** to generate a link and share it on social media or by email. The use of this tool is described in details in [§2.4.4 Sharing manager](https://github.com/unep-grid/map-x-mgl/wiki/Sharing-Manager). We recommend that you share story maps in static mode (default mode) which allows them to be read automatically when the link is opened.
+You can use the **Sharing manager** to generate a link and share it on social media or by email. The use of this tool is described in details in [§2.4.4 Sharing manager](https://github.com/unep-grid/mapx/wiki/Sharing-Manager). We recommend that you share story maps in static mode (default mode) which allows them to be read automatically when the link is opened.
 
 The **Sharing manager** is also available in the menu bar when the story map is played. This way, readers can either share the story map itself or share the views displayed in the map for a given step.
 
