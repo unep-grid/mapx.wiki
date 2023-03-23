@@ -198,3 +198,17 @@
 * @example `app.mapx.org/?language=fr`
 */
 ```
+
+* useMaxBounds
+
+```js
+/**
+* Restrict map movement according to current project bbox or using n,e,s,w params
+* 
+* @param {Boolean|String} <closePanels> true|false.
+* @example `app.mapx.org?useMaxBounds=false` to overwrite existing bounds limitation
+*/
+```
+
+
+
