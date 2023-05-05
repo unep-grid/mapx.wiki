@@ -86,13 +86,38 @@ This tool allows to add a new empty column to the source. Naming rules are as fo
    - length should be more than 3 and less than 50 characters
    - no duplicates
 
-By default, news columns are added at the last position of the attribute table. They can be ordred using the **Set columns order** tool (see below).
+By default, news columns are added at the last position of the source but it is possible to move them using the **Set columns order** tool (see below).
    
 ⚠ New columns are not automatically added to secondary attributes of views. Therefore, the view settings need to be updated to use them in a dashboard or visualize them (i.e., attributes table, pop-up) (more details [here](https://github.com/unep-grid/mapx/wiki/Views#configuring-a-view)).
 
 #### Remove column
 
-This tool allows to remove a specific column (that is not used as primary or secondary attributes in views) from the source. The deletion will be performed in the database and all interactive tables. It is not possible to undo this operation. As MapX does not offer a recovery service, data will be permanently deleted.
+This tool allows to remove a specific column from the source. The deletion will be performed in the database and all interactive tables. It is not possible to undo this operation. As MapX does not offer a recovery service, data will be permanently deleted.
+
+⚠ It is not possible to delete a column that is used as a primary and/or secondary attribute in views.
+
+##### Remane column
+
+This tool allows to rename a column from the source (see **Add a new column** for naming rules). 
+
+In the event that some code uses data from the source, the tool is blocked to avoid breaking publicly available content. Code may be
+- custom code views
+- vector views with a custom style
+- dashboards (which can be associated with any type of views)
+
+In the tool interface, a table lists all views with code that depends on the source. The views title is a clickable link allowing easy access to publishers for editing.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/19908801/236460105-52fc7398-5395-46e9-9389-4e8f69664e9f.png" width="400px">
+  <br>
+  <i>List of references in code</i>
+</p>
+
+In such a scenario, to rename a column follow these steps:
+1. duplicate the desired column (a shortcut is available at the bottom of the panel)
+2. update the code for the views listed in the table using the new column/name defined in point 1
+3. update the views settings so that only the new column is listed in the primary and/or secondary attributes
+4. delete the original column now that it is no longer used anywhere
 
 ##### Duplicate column
 
@@ -110,7 +135,7 @@ This tool repairs the invalid geometries present in the source. Polygons (rememb
 
 ##### Statitics 
 
-This tool allows to get basic statitics for a given attribute as well as the number of null values it has. `numeric` type attributes are automatically classified according to the Jenks method using 5 classes. A frequency table of distinct values is displayed for `boolean` and `string` type attributes.
+This tool allows to get basic statitics for a given attribute as well as the number of missing values it has. `numeric` type attributes are automatically classified in 5 bins/classes using the Jenks method. A frequency table of distinct values is displayed for `boolean` and `string` type attributes.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/236443956-30fd26a5-6672-43d8-94f6-e43ca3a0bb7a.png" width="400px">
