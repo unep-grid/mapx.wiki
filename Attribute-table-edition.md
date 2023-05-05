@@ -96,6 +96,8 @@ This tool allows to remove a specific column from the source. The deletion will 
 
 ⚠ It is not possible to delete a column that is used as a primary and/or secondary attribute in views.
 
+⚠ A publisher may not have editing rights on all the views using the column to be deleted. In such a case, the list of views using the source is available from the **Manage sources** tool and the email address of the view's last editor is available in the view's metadata. If deletion is mandatory, please contact the publishers in question to request an update to these views or the MapX team at [info@mapx.org](mailto:info@mapx.org).
+
 #### Rename column
 
 This tool allows to rename a column from the source (see **Add column** for naming rules). 
