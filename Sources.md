@@ -41,7 +41,7 @@ Here is a list of formats supported by MapX for importing and exporting data:
 <sup>1</sup> partial support, data could be altered, missing attribute, missing geometry<br>
 <sup>2</sup> driver error<br>
 <sup>3</sup> need SRS assignation<br>
-<sup>Z</sup> ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded with the drag and drop method. The files (at least: `.shp`, `.shx`, `.dbf` & `.prj`) should be located at the first level of the archive.
+<sup>Z</sup> ESRI Shapefiles being composed of multiple files, it's necessary to zip them in an archive to be uploaded with the drag and drop method. The files (at least: `.shp`, `.shx`, `.dbf`, `.cpg` & `.prj`) should be located at the first level of the archive.
 
 #### Types of geometry
 - Geometry primitives: Point, LineString & Polygon
