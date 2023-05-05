@@ -96,7 +96,7 @@ This tool allows to remove a specific column from the source. The deletion will 
 
 ⚠ It is not possible to delete a column that is used as a primary and/or secondary attribute in views.
 
-##### Remane column
+##### Rename column
 
 This tool allows to rename a column from the source (see **Add a new column** for naming rules). 
 
