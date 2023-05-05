@@ -17,7 +17,7 @@ Administrators can access the **Project configuration** tool from the **Toolbox*
 
 - **Title** (multilingual)
 - **Description** (multilingual): brief summary of the project content
-- **Initial map position**: default map position when the project is loaded by a user
+- **Initial map position**: default map position when the project is loaded by a user. In addition, it is possible to limit the map panning to the defined position, thus limiting what users will be able to see when exploring the project (e.g., a project can be limited to the Mediterranean region and only display its extent).
 - **Map projection**: since the end of 2021, administratos have the option of using a projection other than Web Mercator to display data in the map. It is to be noted that this functionality is still experimental.
 - **Countries to be highlighted on the map**
 - **Default theme**: default MapX theme when the project is loaded by a user
