@@ -57,10 +57,16 @@ When reading a story map, it is possible to use the sharing manager to either sh
 
     ⚠ When this option is enabled, it is also possible to activate the **3D terrain mode** and/or the **Aerial theme** from the menu bar located in the top-right corner of the application.
 
-3. Zoom to all views extent, starting from initial position.
+3. Limit map panning to current extent
+
+   When this option is enabled, the map will be constrained to its current extent thereby limiting what users viewing the link will see.
+
+   ⚠ For projections other than *Web Mercator*, only the center will be kept within bounds.
+
+4. Zoom to all views extent, starting from initial position.
 
     The extent of all views displayed in the map will be computed. A zoom will be made from the initial position of the map (project defaults or user defined) to the views extent. If no view is selected, this option is ignored.
 
-4. Hide categories
+5. Hide categories
 
     When enabled, categories will be hidden if the complete catalog is consulted.
