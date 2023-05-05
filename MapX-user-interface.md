@@ -100,10 +100,10 @@ The toolbox offers users a series of tools for creating and editing content in M
 2. **Clear cached data**: This tool allows to remove all cached data set by MapX, including map tiles, GeoJSON layers, drafts, WMS responses, summaries and custom scripts. This tool will only impact data stored in the user's browser. No data will be removed server side.
 3. **Reset default panel sizes**: Panels and menu bars can be resized in MapX. All modifications made by the users are cached in their browser to keep them from session to session. This tool simply allows users to reset the interface of MapX.
 4. **Get search API key and configuration**: All the information to use the MapX search tool API is provided in this tool. The API technical documentation is available [here](https://github.com/unep-grid/mapx/wiki/Search-tool-API).
-5. **Theme configuration**: The MapX user interface as well as the basemap can be customized from this tool. For each element, users can enable/disable its display, and change its color and/or opacity. These modifications are only effective during the current session and will therefore not be preserved if MapX is reloaded.
+5. **Theme configuration**: The MapX user interface as well as the basemap can be customized from this tool. For each element, users can enable/disable its display, and change its color and/or opacity. If the element is a text/label, its font can also be changed. These modifications are only effective during the current session and will therefore not be preserved if MapX is reloaded. However, if you want to keep your custom theme for future sessions, it is possible to export it in `JSON` format on your computer and then import it as needed.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/192717097-f5418c86-1144-4ce6-b688-72bd78f73514.PNG" width=450>
+  <img src="https://user-images.githubusercontent.com/19908801/236398889-623006db-18d5-4a11-af1b-4aa811ad3ef3.png"  width=400>
   <br>
   <i>Theme configuration</i>
 </p>
