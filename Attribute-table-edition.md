@@ -98,7 +98,7 @@ This tool allows to remove a specific column from the source. The deletion will 
 
 #### Rename column
 
-This tool allows to rename a column from the source (see **Add a new column** for naming rules). 
+This tool allows to rename a column from the source (see **Add column** for naming rules). 
 
 In the event that some code uses data from the source, the tool is blocked to avoid breaking publicly available content. Code may be
 - custom code views
@@ -121,7 +121,7 @@ In such a scenario, to rename a column follow these steps:
 
 #### Duplicate column
 
-This tool allows to duplicate a column of the attribute table with its content. As a new column is added, the same restrictions as **Add a new column** apply (see above).
+This tool allows to duplicate a column of the attribute table with its content. As a new column is added, the same restrictions as **Add column** apply (see above).
 
 #### Validate the geometry
 
