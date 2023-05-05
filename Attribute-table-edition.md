@@ -2,12 +2,12 @@
 
 ## General description
 
-The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically (i.e update values, add/remove columns, validate/repair geometries). It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/mapx/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
+The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically (i.e., update values, add/remove columns, validate/repair geometries). It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/mapx/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
 
-For the moment, only attributes can be edited as the **Edit vector source** tool does not offer drawing functions (e.g. reshape, merge, split, trim) to manually modify the shape of geometries as in GIS software (e.g. [QGIS](https://www.qgis.org/en/site/), [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
+For the moment, only attributes can be edited as the **Edit vector source** tool does not offer drawing functions (e.g., reshape, merge, split, trim) to manually modify the shape of geometries as in GIS software (e.g., [QGIS](https://www.qgis.org/en/site/), [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/216618242-78e1ee22-5bb5-4e8f-ac88-e986a32a5987.png" width="1000px">
+  <img src="https://user-images.githubusercontent.com/19908801/236425622-db66be85-a175-45dd-aeaf-53f6f776ec20.png" width="800px">
   <br>
   <i>Edit vector source tool layout</i>
 </p>
@@ -18,7 +18,7 @@ For the moment, only attributes can be edited as the **Edit vector source** tool
 ### Selecting the source to edit
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/200317892-e372e844-7061-4774-80d8-17cefc9e2050.png" width="500px">
+  <img src="https://user-images.githubusercontent.com/19908801/236426212-348a1939-cdeb-4892-bccf-a9b00749ba3a.png" width="400px">
   <br>
   <i>Selection of the source to edit</i>
 </p>
@@ -34,7 +34,7 @@ Once the tool is opened from the **Toolbox**, a drop-down list presents all the 
 A search can be performed on the list by entering text in the interactive field. All the information listed above are parsed and matching texts are underlined.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/200328177-ae8690df-94e7-4562-838e-a6750b7f0f4a.gif" width="550px">
+  <img src="https://user-images.githubusercontent.com/19908801/236428709-8279104b-7913-44d4-b234-a9fb0660a564.gif" width="400px">
 </p>
 
 ⚠ In order not to compromise the user experience and to avoid any performance problem, editing is limited to sources having less than 10,000 rows and 1,000 columns. Beyond these dimensions, the source is grayed out in the list and cannot be selected.
@@ -42,18 +42,18 @@ A search can be performed on the list by entering text in the interactive field.
 ### Editing the content of the attribute table
 
 As several users can edit the same source in parallel, two editing modes have been developed:
-1. auto-save `ON (default)`: all edits are automatically pushed to the database and dynamically transmitted to all users viewing/editing the same source. Parallel edits are allowed in this mode. This behavior is similar to what other spreadsheet applications offer (e.g. Google Sheets, Microsoft Excel online).
+1. auto-save `ON (default)`: all edits are automatically pushed to the database and dynamically transmitted to all users viewing/editing the same source. Parallel edits are allowed in this mode. This behavior is similar to what other spreadsheet applications offer (e.g., Google Sheets, Microsoft Excel online).
 2. auto-save `OFF`: table editing is blocked for everyone except the active user. Parallel edits are therefore not allowed in this mode. Changes are not automatically saved to the database. The **Save** button must be clicked to push all changes to the database and to all users viewing/editing the source. The number of modifications that have not been saved in the database is indicated in the **Save** button.
 
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/216621390-11c9fa0c-3280-4b25-91e2-f1141b5419b6.png" width="600px">
+     <img src="https://user-images.githubusercontent.com/19908801/236429824-2356bdeb-57bf-4862-ac8a-87f928c19de3.png" width="600px">
      <br>
      <i>Blocked user when auto-save is deactivated</i>
    </p>
 
 By default, auto-save is `ON`. The MapX team advises users to use this mode when editing sources.
 
-In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e. the data type does not match), cell(s) will be highlighted in orange in the table. Invalid values are obviously not saved to the database.
+In either mode, editing is straightforward. First, select the cell(s) to edit and then enter or paste the new value(s). If invalid values are entered during this operation (i.e., the data type does not match), cell(s) will be highlighted in orange in the table. Invalid values are obviously not saved to the database.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/216622978-a1a53162-6db2-4ea0-8fe8-f2257728054d.gif">
