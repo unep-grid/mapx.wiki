@@ -110,7 +110,7 @@ In the event that some code uses data from the source, the tool is blocked to av
 In the tool interface, a table lists all views with code that depends on the source. The views title is a clickable link allowing easy access to publishers for editing.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/236460105-52fc7398-5395-46e9-9389-4e8f69664e9f.png" width="400px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/9492e8d4-0e2a-419d-89a8-c39bb69d1378" width="450px">
   <br>
   <i>List of references in code</i>
 </p>
