@@ -203,6 +203,26 @@ The view is now configured. The selected source variable is displayed on the map
    8. Custom style (advanced users - requires knowledge of Mapbox style specifications): creating a style by directly editing the view code. More information in Mapbox documentation.
    9. Legend title *[multilingual]*: title you want to give the legend.
 
+***
+
+**Classification methods**
+
+- **Equal interval** divides the range of values into equal-sized classes. MapX determines automatically where the breaks should be depending on the number of classes you specified. This type of classification is best used for continuous data such as precipitation or temperature.
+
+- **Quantile** divides the range of values into classes containing an equal number of features. It is best used for data that is evenly distributed across its range.
+
+- **Natural breaks (Jenks)** generates classes based on natural groupings inherent in the data. Breaks are calculated in a way that best groups similar values together and maximizes the differences between classes. It is best used for data that is unevenly distributed but not skewed toward either end of the distribution.
+
+- **Head/tail breaks** is a classification scheme for grouping data with a heavy-tailed distribution that is characterized by a majority of small values in the tail and a minority of large values in the head (i.e., heavily right skewed). Heavy tailed distributions are commonly characterized by a power law, a lognormal or an exponential function.
+
+For more information and examples, see the sources on which this section is based:
+
+- [ArcGIS Pro Help](https://pro.arcgis.com/en/pro-app/latest/help/mapping/layer-properties/data-classification-methods.htm)
+- [Essentials of Geographic Information Systems v1.0](https://saylordotorg.github.io/text_essentials-of-geographic-information-systems/s10-03-data-classification.html) by Saylor Academy
+- [Head/tail breaks](https://en.wikipedia.org/wiki/Head/tail_breaks) on Wikipedia
+
+***
+
 Once the style is defined, it will be applied to the layer automatically when it is consulted from the data catalog.
 
 <p align="center">
@@ -214,7 +234,6 @@ If the vector view contains polygon type features, an additional option is prese
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/216604724-38bcf470-3898-4319-be1f-803d0ce115c9.png" width="500px">
 </p>
-
 
 ## Raster views
 
