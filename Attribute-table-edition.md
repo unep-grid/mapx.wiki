@@ -46,7 +46,7 @@ As several users can edit the same source in parallel, two editing modes have be
 2. auto-save `OFF`: table editing is blocked for everyone except the active user. Parallel edits are therefore not allowed in this mode. Changes are not automatically saved to the database. The **Save** button must be clicked to push all changes to the database and to all users viewing/editing the source. The number of modifications that have not been saved in the database is indicated in the **Save** button.
 
    <p align="center">
-     <img src="https://user-images.githubusercontent.com/19908801/236429824-2356bdeb-57bf-4862-ac8a-87f928c19de3.png" width="600px">
+     <img src="https://github.com/unep-grid/mapx/assets/19908801/7f4b8e4b-fd86-4cdb-95f0-be61c5cf600e" width="600px">
      <br>
      <i>Blocked user when auto-save is deactivated</i>
    </p>
