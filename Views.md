@@ -205,7 +205,7 @@ The view is now configured. The selected source variable is displayed on the map
 
 ***
 
-**Classification methods**
+##### Classification methods
 
 - **Equal interval** divides the range of values into equal-sized classes. MapX determines automatically where the breaks should be depending on the number of classes you specified. This type of classification is best used for continuous data such as precipitation or temperature.
 
