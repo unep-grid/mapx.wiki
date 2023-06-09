@@ -192,9 +192,14 @@ The view is now configured. The selected source variable is displayed on the map
       - Label: labels will be displayed in the view’s legend in the left panel.
       - Color, opacity & size: each class can be set independently of each other.
       - Symbol: additional symbol can be added to each class feature.
-   3. The Auto style tool automatically classifies data according to a **Number of bins** and **Binning method** (user-defined). From this tool, it is also possible to choose a color ramp to apply to the generated classes. A click on **Update rules** transfers all generated rules to the main **Edit style** panel.
+   3. The **Auto style** tool automatically classifies data according to a **Number of bins** and **Binning method** (user-defined). Two visualization modes are available:
+      1. **Colors**: a color ramp is selected by the user and from this, a color is assigned to each class automatically. In addition, it is  possible to define a size (points and lines only) and an opacity which will be attributed to all classes.
+      2. **Sizes**: a size is automatically calculated for each class between a start and end value defined by the user. In addition, it is possible to define a color and an opacity which will be attributed to all classes.
+
+      A click on **Update rules** transfers all generated rules to the main **Edit style** panel.
+
       <p align="center">
-        <img src="https://user-images.githubusercontent.com/19908801/201605857-08b2549d-3724-4b49-9a8e-11166ddbca56.png" width="400px">
+        <img src="https://github.com/unep-grid/mapx/assets/19908801/afd6e718-80db-429e-9f3c-ca7af304bbd2">
       </p>
    4. Include upper bound in interval: if checked, the intervals will include the upper bound. Whatever option is selected, the minimum and maximum value are always included in the first and last intervals.
    5. Reverse displayed layers order: if checked, the layer stack will be reversed (the top rule will draw a layer at the bottom of the stack).
