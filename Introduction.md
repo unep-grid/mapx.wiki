@@ -3,7 +3,7 @@
 ## MapX highlights
 
 - Most of MapX content (tools or data) is publicly available without the need to register in the application.
-- As of May 5, 2023, more than 1,700 public data layers have been published in MapX
+- As of June 9, 2023, more than 1,800 public data layers have been published in MapX
 - It is currently available in all the UN's six official languages (Arabic, Chinese, English, French, Russian, Spanish) and in German, Bengali, Dari/Persian and Pashto.
 - No programming capacity is required for accessing geospatial data, conducting basic data analysis, and building story maps.
 - MapX has been optimized for low Internet bandwidths and connectivity.
