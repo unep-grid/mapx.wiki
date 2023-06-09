@@ -3,7 +3,7 @@
 MapX is a web application constituted by an interactive map where geospatial layers can be displayed, a data catalog environment, and a set of functionalities (tools) to, among other things, interrogate, interact, export the data displayed in the map.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/191913361-0273ae98-9225-4cf7-bf55-ffa2b71ab0f6.png" width=1000>
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/93db165d-1cb6-42e8-a84a-2de6e399dd4b">
   <br>
   <i>MapX user interface elements</i>
 </p>
@@ -11,7 +11,7 @@ MapX is a web application constituted by an interactive map where geospatial lay
 The MapX user interface is made up of 4 distinct elements which complete the interactive map and which are:
 
 1. The **Work environment** contains several key elements of MapX: the **Data catalog** which allows users to select views to display on the map, the **Toolbox** and the **Search tool**. This environment also allows users to register in the application, select a project to explore and change the interface language.
-2. The **Menu bar** contains the **Navigation buttons** that allow interaction with the map (e.g. zoom, rotation, theme) and provides access to some of the MapX tools such as the **Map composer** or the **Sharing tool**.
+2. The **Menu bar** contains the **Navigation buttons** that allow interaction with the map (e.g. zoom, rotation, theme, globe mode) and provides access to some of the MapX tools such as the **Map composer** or the **Sharing tool**.
 3. The **Notification panel** informs users if an error has occurred in MapX. In addition, some tools (e.g. download) send information to users via the notification system.
 4. The scale of the map as well as the coordinates of the pointer are displayed in this area.
 
@@ -135,16 +135,17 @@ The right-side **Menu bar** contains the **Navigation buttons** that allow inter
 
 ### Navigation buttons
 
-|Button                                                                                                    |Description                                                                                          |
-|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-|![](https://user-images.githubusercontent.com/19908801/192723136-e42c0bea-8ea1-4660-8683-8eb23402eca9.png)|Restore default map northing and tilting                                                             |
-|![](https://user-images.githubusercontent.com/19908801/192728411-74d9b63c-ad2e-4afc-b51f-c2742c6ed5d8.png)|Zoom in                                                                                              |
-|![](https://user-images.githubusercontent.com/19908801/192729630-354499a8-b900-4262-b67e-4ba44e9f2f99.png)|Zoom out                                                                                             |
-|![](https://user-images.githubusercontent.com/19908801/192728420-e5a14b8d-4989-4879-b1e8-ffc9f51b6509.png)|Rotate the map to the left                                                                           |
-|![](https://user-images.githubusercontent.com/19908801/192728421-e4465951-d54c-4a56-8416-0bdfc732aad0.png)|Rotate the map to the right                                                                          |
-|![](https://user-images.githubusercontent.com/19908801/192728430-6f2a923d-5748-44c1-8d05-b9c83df85c07.png)|Enable/disable 3D terrain mode in the map                                                            |
-|![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png)|Enable/disable the aerial photography theme                                                          |
-|![](https://user-images.githubusercontent.com/19908801/192728440-d2d0cb9a-fb24-4f6e-9d3f-ccc0bb36627b.png)|Change MapX theme. This will change the appearance of the basemap as well as the MapX user interface.|
+| Button                                                                                                     | Description                                                                                           |
+|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| ![](https://user-images.githubusercontent.com/19908801/192723136-e42c0bea-8ea1-4660-8683-8eb23402eca9.png) | Restore default map northing and tilting                                                              |
+| ![](https://user-images.githubusercontent.com/19908801/192728411-74d9b63c-ad2e-4afc-b51f-c2742c6ed5d8.png) | Zoom in                                                                                               |
+| ![](https://user-images.githubusercontent.com/19908801/192729630-354499a8-b900-4262-b67e-4ba44e9f2f99.png) | Zoom out                                                                                              |
+| ![](https://user-images.githubusercontent.com/19908801/192728420-e5a14b8d-4989-4879-b1e8-ffc9f51b6509.png) | Rotate the map to the left                                                                            |
+| ![](https://user-images.githubusercontent.com/19908801/192728421-e4465951-d54c-4a56-8416-0bdfc732aad0.png) | Rotate the map to the right                                                                           |
+| ![](https://user-images.githubusercontent.com/19908801/192728430-6f2a923d-5748-44c1-8d05-b9c83df85c07.png) | Enable/disable 3D terrain mode in the map                                                             |
+| ![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png) | Enable/disable the aerial photography theme                                                           |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/8afb48ec-3f6a-4daa-9f05-320fa12cdd2e)                | Enable/disable the globe mode                                                                         |
+| ![](https://user-images.githubusercontent.com/19908801/192728440-d2d0cb9a-fb24-4f6e-9d3f-ccc0bb36627b.png) | Change MapX theme. This will change the appearance of the basemap as well as the MapX user interface. |
 
 In addition to the navigation buttons, some interactions with the map can also be done via mouse and keyboard:
 - Dragging through the map can be performed by clicking the left button of the mouse and moving the pointer. 
@@ -166,6 +167,5 @@ In addition to the navigation buttons, some interactions with the map can also b
 |Button                                                                                                    |Description                                                                                          |
 |----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
 |![](https://user-images.githubusercontent.com/19908801/192728425-6a463947-2428-42b1-a89b-0e0ae84cf9b8.png)|Enable/disable fullscreen mode                                                                       |
-|![](https://user-images.githubusercontent.com/19908801/192728438-143cd675-94a1-4067-b1cd-27742b1ebb31.png)|Geolocalize tool (zoom to user location)                                                             |
 |![](https://user-images.githubusercontent.com/19908801/192728443-ee333ecd-45ba-4802-80a9-884f80fcb234.png)|Terms of use                                                                                         |
 |![](https://user-images.githubusercontent.com/19908801/192728446-ce622239-1733-4a53-b957-61cb7cda42cf.png)|Report a bug / feature request (link to the MapX GitHub repository)                                  |
