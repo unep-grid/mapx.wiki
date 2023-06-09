@@ -7,7 +7,7 @@ The **Sharing manager** enables users to create and customize links to MapX cont
 Users regardless of their privileges can access the **Sharing manager** from the tool bar located in the top-right corner of the application.
 
 <p align="center">
-  <img width="600" src="https://user-images.githubusercontent.com/19908801/176602739-b03a9831-2bdb-46a6-976a-250fe5f4b9ce.png">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/7d42ce21-cf8c-4926-90c4-dffba76ca092">
   <br>
   <i>Location of the Sharing manager in the tool bar</i>
 </p>
