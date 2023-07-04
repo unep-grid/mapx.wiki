@@ -205,8 +205,19 @@
 /**
 * Restrict map movement according to current project bbox or using n,e,s,w params
 * 
-* @param {Boolean|String} <closePanels> true|false.
-* @example `app.mapx.org?useMaxBounds=false` to overwrite existing bounds limitation
+* @param {Boolean} true|false.
+* @example `app.mapx.org?useMaxBounds=false` 
+*/
+```
+
+* globe
+
+```js
+/**
+* Enable globe mode
+* 
+* @param {Boolean} true|false.
+* @example `app.mapx.org?globe=false` Enable globe mode
 */
 ```
 
