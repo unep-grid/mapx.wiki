@@ -15,7 +15,7 @@ The **Map Composer** is an interactive workspace allowing to define the dimensio
 The **Map Composer** can be accessed from the menu located on the right-side of your screen.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/20695832-3521-4d9a-b327-1a7346a02761">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/db2345cc-926f-4b24-ab3c-7b74df23a492" width=450>
   <br>
   <i>Map Composer icon in the menu bar</i>
 </p>
