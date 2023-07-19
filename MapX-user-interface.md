@@ -3,7 +3,7 @@
 MapX is a web application constituted by an interactive map where geospatial layers can be displayed, a data catalog environment, and a set of functionalities (tools) to, among other things, interrogate, interact, export the data displayed in the map.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/93db165d-1cb6-42e8-a84a-2de6e399dd4b">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/88289b15-c6b4-4920-b4cf-79a4b317e2e5">
   <br>
   <i>MapX user interface elements</i>
 </p>
@@ -90,28 +90,20 @@ Users can save their data catalog organization in their web browser without affe
 The toolbox offers users a series of tools for creating and editing content in MapX, managing projects and members, and perform some basic analysis on their data. Depending on the user's role in the project, the list of available tools varies. The tools presented in this section are those available to users with a public role. Advanced tools are presented and described in the Advanced tools chapter.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/216624916-10db234d-8b31-4a0f-9ab7-6e2f943874cb.png" width=450>
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/39440a62-d037-427f-9b63-f1af8f29644b" width="450px">
   <br>
   <i>Toolbox basic tools</i>
 </p>
-
 
 1. **URL Mirror helper**: MapX requires that the connection to external resources (e.g. web services, APIs) be secure (i.e., https) and that [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) be enabled. To bypass this restriction, a system has been developed by the MapX team which allows to generate a valid link from any URL.
 2. **Clear cached data**: This tool allows to remove all cached data set by MapX, including map tiles, GeoJSON layers, drafts, WMS responses, summaries and custom scripts. This tool will only impact data stored in the user's browser. No data will be removed server side.
 3. **Reset default panel sizes**: Panels and menu bars can be resized in MapX. All modifications made by the users are cached in their browser to keep them from session to session. This tool simply allows users to reset the interface of MapX.
 4. **Get search API key and configuration**: All the information to use the MapX search tool API is provided in this tool. The API technical documentation is available [here](https://github.com/unep-grid/mapx/wiki/Search-tool-API).
 5. **Theme configuration**: The MapX user interface as well as the basemap can be customized from this tool. For each element, users can enable/disable its display, and change its color and/or opacity. If the element is a text/label, its font can also be changed. These modifications are only effective during the current session and will therefore not be preserved if MapX is reloaded. However, if you want to keep your custom theme for future sessions, it is possible to export it in `JSON` format on your computer and then import it as needed.
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/236398889-623006db-18d5-4a11-af1b-4aa811ad3ef3.png"  width=400>
-  <br>
-  <i>Theme configuration</i>
-</p>
-
 6. **MapX version and changelog**: This tool allows users to consult the version of MapX they are using as well as the change-log of the application listing all the improvements, bug fixes and new functionalities deployed over the versions.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/216625258-e33eab75-8572-4b6c-bd31-070ec4e7f404.png" width=450>
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/0c9857a9-7d0d-4dc4-a4fa-184016090769" width=400>
   <br>
   <i>MapX changelog</i>
 </p>
