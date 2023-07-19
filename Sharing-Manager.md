@@ -7,7 +7,7 @@ The **Sharing manager** enables users to create and customize links to MapX cont
 Users regardless of their privileges can access the **Sharing manager** from the tool bar located in the top-right corner of the application.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/7d42ce21-cf8c-4926-90c4-dffba76ca092">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/42e03f81-2a20-449f-8816-e93fafe40130" width=450>
   <br>
   <i>Location of the Sharing manager in the tool bar</i>
 </p>
@@ -61,7 +61,7 @@ When reading a story map, it is possible to use the sharing manager to either sh
 
    When this option is enabled, the map will be constrained to its current extent thereby limiting what users viewing the link will see.
 
-   ⚠ For projections other than *Web Mercator*, only the center will be kept within bounds.
+   ⚠ When this option is enabled, the globe mode is automatically disabled as it cannot be constrained by an extent.
 
 4. Zoom to all views extent, starting from initial position.
 
