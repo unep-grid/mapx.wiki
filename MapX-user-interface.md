@@ -127,17 +127,19 @@ The right-side **Menu bar** contains the **Navigation buttons** that allow inter
 
 ### Navigation buttons
 
-| Button                                                                                                     | Description                                                                                           |
-|------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| ![](https://user-images.githubusercontent.com/19908801/192723136-e42c0bea-8ea1-4660-8683-8eb23402eca9.png) | Restore default map northing and tilting                                                              |
-| ![](https://user-images.githubusercontent.com/19908801/192728411-74d9b63c-ad2e-4afc-b51f-c2742c6ed5d8.png) | Zoom in                                                                                               |
-| ![](https://user-images.githubusercontent.com/19908801/192729630-354499a8-b900-4262-b67e-4ba44e9f2f99.png) | Zoom out                                                                                              |
-| ![](https://user-images.githubusercontent.com/19908801/192728420-e5a14b8d-4989-4879-b1e8-ffc9f51b6509.png) | Rotate the map to the left                                                                            |
-| ![](https://user-images.githubusercontent.com/19908801/192728421-e4465951-d54c-4a56-8416-0bdfc732aad0.png) | Rotate the map to the right                                                                           |
-| ![](https://user-images.githubusercontent.com/19908801/192728430-6f2a923d-5748-44c1-8d05-b9c83df85c07.png) | Enable/disable 3D terrain mode in the map                                                             |
-| ![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png) | Enable/disable the aerial photography theme                                                           |
-| ![](https://github.com/unep-grid/mapx/assets/19908801/8afb48ec-3f6a-4daa-9f05-320fa12cdd2e)                | Enable/disable the globe mode                                                                         |
-| ![](https://user-images.githubusercontent.com/19908801/192728440-d2d0cb9a-fb24-4f6e-9d3f-ccc0bb36627b.png) | Change MapX theme. This will change the appearance of the basemap as well as the MapX user interface. |
+| Button                                                                                                     | Description                                      |
+|------------------------------------------------------------------------------------------------------------|--------------------------------------------------|
+| ![](https://user-images.githubusercontent.com/19908801/192723136-e42c0bea-8ea1-4660-8683-8eb23402eca9.png) | Restore default map northing and tilting         |
+| ![](https://user-images.githubusercontent.com/19908801/192728411-74d9b63c-ad2e-4afc-b51f-c2742c6ed5d8.png) | Zoom in                                          |
+| ![](https://user-images.githubusercontent.com/19908801/192729630-354499a8-b900-4262-b67e-4ba44e9f2f99.png) | Zoom out                                         |
+| ![](https://user-images.githubusercontent.com/19908801/192728420-e5a14b8d-4989-4879-b1e8-ffc9f51b6509.png) | Rotate the map to the left                       |
+| ![](https://user-images.githubusercontent.com/19908801/192728421-e4465951-d54c-4a56-8416-0bdfc732aad0.png) | Rotate the map to the right                      |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/8afb48ec-3f6a-4daa-9f05-320fa12cdd2e)                | Enable/disable the globe mode                    |
+| ![](https://user-images.githubusercontent.com/19908801/192728430-6f2a923d-5748-44c1-8d05-b9c83df85c07.png) | Enable/disable 3D terrain mode in the map        |
+| ![](https://user-images.githubusercontent.com/19908801/192728435-a1782cf0-2c67-4583-a33d-a4cd49ab3f64.png) | Enable/disable the aerial photography theme      |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/01d15ccc-d39c-49f8-b747-567e0f27328c)                | Change between dark and light theme              |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/d41324b0-5672-48f5-a597-0516b594d7ee)                | Enable/disable vegetation cover in the basemap   |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/599d70b0-4847-4870-afa8-6b9de6af27be)                | Enable/disable water highlighting in the basemap |
 
 In addition to the navigation buttons, some interactions with the map can also be done via mouse and keyboard:
 - Dragging through the map can be performed by clicking the left button of the mouse and moving the pointer. 
