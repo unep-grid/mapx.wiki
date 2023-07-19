@@ -5,7 +5,7 @@ The **Draw tool** enables users to create new datasets by drawing features on th
 Users regardless of their privileges can access the **Draw tool** from the tool bar located in the top-right corner of the application.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/a5c246e6-b1c8-44ad-913b-4f2e6883e4e3">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/2916a166-e11e-488f-85b2-f0d094ef2a06" width=450>
   <br>
   <i>Location of the Draw tool in the menu bar</i>
 </p>
