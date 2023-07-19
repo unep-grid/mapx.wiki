@@ -7,7 +7,7 @@ This **Highlight vector features** tool enables users to identify areas where se
 Before activating the tool from the **Menu bar**, define the “highlight mode” - minimum number of overlapping layers to be highlighted - in the **Toolbox** and activate the views that you want to overlap.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/f0685fb3-1efa-424e-b7cc-e4de8e4d94ee">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/81c1fa1d-a56a-4c0d-9abb-aa4761dffaf2" width=450>
   <br>
   <i>Highlight vector features tool.</i>
 </p>
