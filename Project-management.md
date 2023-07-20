@@ -9,7 +9,7 @@ Administrators can define the default organization of the data catalog in their 
 ## Project configuration
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/198288539-8723e8ff-bf5d-45ad-aa4c-01d408bfda55.png" width=600>
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/becc9ee9-2f96-4aa0-9367-60f785105269" width=500>
   <br>
 </p>
 
@@ -18,10 +18,10 @@ Administrators can access the **Project configuration** tool from the **Toolbox*
 - **Title** (multilingual)
 - **Description** (multilingual): brief summary of the project content
 - **Initial map position**: default map position when the project is loaded by a user. In addition, it is possible to limit the map panning to the defined position, thus limiting what users will be able to see when exploring the project (e.g., a project can be limited to the Mediterranean region and only display its extent).
-- **Map projection**: administrators have the option of using the Web Mercator projection or the globe mode to display data in the map.
 - **Countries to be highlighted on the map**
 - **Default theme**: default MapX theme when the project is loaded by a user
 - **Alias of the project**: a human readable name with which the project is identified and that can be used in the URL for accessing the project
+- **Enable globe mode**: administrators have the option to default to the globe mode to display data in the map instead of the Web Mercator projection. ⚠ Enabling the **Use extent to limit map panning** setting (in the **Initial map position** section) will automatically disable the globe mode.
 
 In addition to the settings above, there are two options for defining the degree of openness of the project:
 
