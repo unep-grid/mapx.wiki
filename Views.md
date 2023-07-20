@@ -109,7 +109,7 @@ Data can also be filtered from the interactive legend of vector views by clickin
 Other data filter tools (e.g. time-slider) are available to users from the dedicated tool (see the above section).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/201345297-23836fb2-1d2b-4211-bf35-7275f3d65666.gif" width="900px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/a8a0fa5e-a603-47c1-bb9b-6fe725feb2ac" width="900px">
 </p>
 
 ## Publication of new views
