@@ -1,6 +1,6 @@
 ### MapX list of url parameters
 
-* closePanels
+#### closePanels
 
 ```js
 /**
@@ -10,7 +10,8 @@
 * @example `app.mapx.org?closePanels=true`
 */
 ```
-* showProjectsListByRole
+
+#### showProjectsListByRole
 
 ```js
 /**
@@ -21,7 +22,7 @@
 */
 ```
 
-* showProjectsListByTitle
+#### showProjectsListByTitle
 
 ```js
 /**
@@ -32,7 +33,7 @@
 */
 ```
 
-* project
+#### project
 
 ```js
 /**
@@ -44,7 +45,7 @@
 ```
 
 
-* views
+#### views
 
 ```js
 /**
@@ -55,7 +56,7 @@
 */
 ```
 
-* viewsListFilterActivated
+#### viewsListFilterActivated
 
 ```js
 /**
@@ -66,7 +67,7 @@
 */
 ```
 
-* viewsListFlatMode
+#### viewsListFlatMode
 
 ```js
 /**
@@ -77,7 +78,7 @@
 */
 ```
 
-* zoomToViews
+#### zoomToViews
 
 ```js
 /**
@@ -88,7 +89,7 @@
 */
 ```
 
-* lockProject
+#### lockProject
 
 ```js
 /**
@@ -99,7 +100,7 @@
 */
 ```
 
-* noViews
+#### noViews
 
 ```js
 /**
@@ -110,7 +111,7 @@
 */
 ```
 
-* storyAutoStart
+#### storyAutoStart
 
 ```js
 /**
@@ -121,7 +122,7 @@
 */
 ```
 
-* lat
+#### lat
 
 ```js
 /**
@@ -132,7 +133,7 @@
 */
 ```
 
-* lng
+#### lng
 
 ```js
 /**
@@ -143,7 +144,7 @@
 */
 ```
 
-* zoom
+#### zoom
 
 ```js
 /**
@@ -154,7 +155,7 @@
 */
 ```
 
-* zoomMin
+#### zoomMin
 
 ```js
 /**
@@ -165,7 +166,7 @@
 */
 ```
 
-* zoomMax
+#### zoomMax
 
 ```js
 /**
@@ -177,7 +178,7 @@
 ```
 
 
-* action
+#### action
 
 ```js
 /**
@@ -188,7 +189,7 @@
 */
 ```
 
-* language
+#### language
 
 ```js
 /**
@@ -199,7 +200,7 @@
 */
 ```
 
-* useMaxBounds
+#### useMaxBounds
 
 ```js
 /**
@@ -210,7 +211,7 @@
 */
 ```
 
-* globe
+#### globe
 
 ```js
 /**
@@ -221,7 +222,7 @@
 */
 ```
 
-* panels
+#### panels
 
 ```js
 /**
