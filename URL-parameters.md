@@ -4,9 +4,9 @@
 
 ```js
 /**
-* Close all panels at init time.
+* Closes all panels upon initialization.
 * 
-* @param {Boolean|String} <closePanels> true|false.
+* @param {Boolean|String} true|false.
 * @example `app.mapx.org?closePanels=true`
 */
 ```
@@ -15,9 +15,9 @@
 
 ```js
 /**
-* Display a modal dialog at the beginning of a session with filtered project
+* Displays a modal dialog at the start of a session with projects filtered by role.
 *
-* @param {string} <showProjectsListByRole> One of ['any','member','publisher','admin']
+* @param {string} One of ['any', 'member', 'publisher', 'admin'].
 * @example `app.mapx.org?showProjectsListByRole=member`
 */
 ```
@@ -26,9 +26,9 @@
 
 ```js
 /**
-* Display a modal dialog at the beginning of a session with filtered project
+* Displays a modal dialog at the start of a session with projects filtered by title.
 *
-* @param {string} <showProjectsListByTitle> project title in english
+* @param {string} Project title in English.
 * @example `app.mapx.org?showProjectsListByTitle=WESR*`
 */
 ```
@@ -37,9 +37,9 @@
 
 ```js
 /**
-* Loads a specific project page in MapX. If not specified, MapX loads the "World" project page by default, or the last project that was visualized by the logged user.
+* Loads a specific project page in MapX. If unspecified, MapX defaults to loading the "World" project page or the last project viewed by the logged-in user.
 *
-* @param {string} <project> The ID of one project.
+* @param {string} Project ID.
 * @example `app.mapx.org?project=YYY`
 */
 ```
@@ -49,9 +49,9 @@
 
 ```js
 /**
-* Filter the views in the panel according to their ID. It accepts multiple IDs. It requires the parameter "project" to be stated.
+* Filters the views in the panel by ID. Supports multiple IDs. The "project" parameter must be specified.
 *
-* @param {string} <views> The ID of a number of views, separated by a comma.
+* @param {string} IDs of one or multiple views, separated by a comma.
 * @example `app.mapx.org?project=YYY&views=XXX`
 */
 ```
@@ -60,9 +60,9 @@
 
 ```js
 /**
-* Hide other views than those specified in `views`. Same effect as if the button "Filter Activated Views" was active.
+* Hides views other than those specified in `views`. Has the same effect as if the "Filter Activated Views" button was active.
 *
-* @param {boolean} <viewsListFilterActivated> 
+* @param {boolean} true|false
 * @example `app.mapx.org?project=YYY&views=XXX&viewsListFilterActivated=true`
 */
 ```
@@ -71,9 +71,9 @@
 
 ```js
 /**
-* Display the views list outside the categories tree structure, if any. Everything will be on the base level.  
+* Lists views outside of any category tree structure. All views are displayed at the base level.
 *
-* @param {boolean} <viewsListFlatMode> 
+* @param {boolean} true|false
 * @example `app.mapx.org?project=YYY&views=XXX&viewsListFlatMode=true`
 */
 ```
@@ -82,9 +82,9 @@
 
 ```js
 /**
-* Automatically zoom on the views extent after everything is loaded
+* Automatically zooms to the extent of the specified views after loading.
 *
-* @param {boolean} <zoomToViews> 
+* @param {boolean} true|false
 * @example `app.mapx.org?project=YYY&views=XXX&zoomToViews=true`
 */
 ```
@@ -93,9 +93,9 @@
 
 ```js
 /**
-* Disable the click function on the project button. The consequence is that the user can't change project from the MapX page. Requires the "project" parameter to be stated.
+* Disables the projects button, preventing users from changing projects within the MapX page. Requires the "project" parameter to be specified.
 *
-* @param {Boolean|String} <lockProject> true|false.  
+* @param {Boolean|String} true|false
 * @example `app.mapx.org?lockProject=true`
 */
 ```
@@ -104,9 +104,9 @@
 
 ```js
 /**
-* Loads a specific project in MapX with no views displayed on the views panel. This parameter stands above the filtering process operated through other parameters such as "collections", "collectionsSelectOperator", "views". Requires the "project" parameter to be stated.
+* Loads a MapX project without displaying any views on the views panel. This parameter takes precedence over any filtering parameters like "collections", "collectionsSelectOperator", or "views". The "project" parameter must be specified.
 * 
-* @param {Boolean|String} <noViews> true|false.  
+* @param {Boolean|String} true|false
 * @example `app.mapx.org?noViews=true`
 */
 ```
@@ -115,9 +115,9 @@
 
 ```js
 /**
-* Loads a specific storymap without the usual interface and directly plays it.
+* Automatically starts a specified story map without the usual interface.
 * 
-* @param {Boolean|String} <storyAutoStart> true|false. It must be associated to the parameter "views", which should be equal to 1 only view of story map type.  
+* @param {Boolean|String} true|false. Must be associated with the "views" parameter, which should only specify one view of the story map type.
 * @example `app.mapx.org?views=XXX&storyAutoStart=true`
 */
 ```
@@ -126,10 +126,10 @@
 
 ```js
 /**
-* Defines the latitude of the centroid of the map when MapX is loaded (in EPSG:4326). It overwrites the default spatial parameters associated to a project for the specific session.
+* Sets the latitude for the map's center when MapX loads (in EPSG:4326). Overrides any default spatial parameters tied to a project for the current session.
 * 
-* @param {numeric} <lat>  min: -90, max: 90. Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
-* @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
+* @param {numeric} Latitude value; min: -90, max: 90. All spatial parameters (lat, lng, zoom) must be specified in the URL, or none will be used.
+* @example `https://app.mapx.org?lat=-9.52&lng=18.41&zoom=6`
 */
 ```
 
@@ -137,9 +137,9 @@
 
 ```js
 /**
-* Defines the longitude of the centroid of the map when MapX is loaded (in EPSG:4326). It overwrites the default spatial parameters associated to a project for the specific session.
+* Sets the longitude for the map's center when MapX loads (in EPSG:4326). Overrides any default spatial parameters tied to a project for the current session.
 * 
-* @param {numeric} <lng> min: -180, max: 180.  Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
+* @param {numeric} Longitude value; min: -180, max: 180. All spatial parameters (lat, lng, zoom) must be specified in the URL, or none will be used.
 * @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
 */
 ```
@@ -148,9 +148,9 @@
 
 ```js
 /**
-* Defines the zoom level of the map when MapX is loaded. It overwrites the default spatial parameters associated to a project for the specific session.
+* Sets the map's zoom level when MapX loads. Overrides any default spatial parameters tied to a project for the current session.
 * 
-* @param {numeric} <zoom>  min: 0, max: 22.  Spatial parameters (lat, lng, zoom) are either all required in the URL or none of them is used.
+* @param {numeric} Zoom level; min: 0, max: 22. All spatial parameters (lat, lng, zoom) must be specified in the URL, or none will be used.
 * @example `https://app.mapx.org/?lat=-9.52&lng=18.41&zoom=6`
 */
 ```
@@ -159,9 +159,9 @@
 
 ```js
 /**
-* Defines the minimum zoom level for the session.
+* Sets the minimum zoom level for the session.
 * 
-* @param {numeric} <zoomMin>  min: 0, max: 22
+* @param {numeric} Zoom level; min: 0, max: 22
 * @example `https://app.mapx.org/?zoomMin=10`
 */
 ```
@@ -170,9 +170,9 @@
 
 ```js
 /**
-* Defines the maximum zoom level for the session.
+* Sets the maximum zoom level for the session.
 * 
-* @param {numeric} <zoomMax>  min: 0, max: 22
+* @param {numeric} Zoom level; min: 0, max: 22
 * @example `https://app.mapx.org/?zoomMax=10`
 */
 ```
@@ -182,9 +182,9 @@
 
 ```js
 /**
-* Internal method for passing encrypted actions
+* Internal method for passing encrypted actions.
 *
-* @param {string} <action> Encrypted string
+* @param {string} Encrypted string
 * @example `app.mapx.org?action=xxxxx`
 */
 ```
@@ -193,9 +193,9 @@
 
 ```js
 /**
-* Loads the app on a specific language. Content that does not exist in the selected language will be displayed in english. If not specified, the default language "english" is used.
+* Loads MapX in a specified language. Content unavailable in the chosen language defaults to English.
 *
-* @param {string} <language> 2 digits code among "en", "fr, "es", "de", "ru", "fa", "ps", "bn", "zh". 
+* @param {string} A 2-character code among "en", "fr", "es", "de", "ru", "fa", "ps", "bn", "zh".
 * @example `app.mapx.org/?language=fr`
 */
 ```
@@ -204,10 +204,10 @@
 
 ```js
 /**
-* Restrict map movement according to current project bbox or using n,e,s,w params
+* Restricts map movement based on the current project bounding box or using n,e,s,w parameters.
 * 
-* @param {Boolean} true|false.
-* @example `app.mapx.org?useMaxBounds=false` 
+* @param {Boolean} true|false
+* @example `app.mapx.org?useMaxBounds=false`
 */
 ```
 
@@ -215,10 +215,10 @@
 
 ```js
 /**
-* Enable globe mode
+* Enables globe mode.
 * 
-* @param {Boolean} true|false.
-* @example `app.mapx.org?globe=false` Enable globe mode
+* @param {Boolean} true|false
+* @example `app.mapx.org?globe=false`
 */
 ```
 
@@ -226,10 +226,10 @@
 
 ```js
 /**
-* Applies a batch state to panels based on the provided URL configuration.
-* The configuration is a JSON string that maps panel IDs to their desired state. 
+* Specifies panel states upon load through a URL configuration. 
+* The configuration is a JSON string that defines the state of each panel by its ID.
 * 
-* @param {string} panels JSON representation of panel configuration.
+* @param {string} JSON string representing panel configuration.
 * @example `app.mapx.org?panels={"controls_panel":{"open":false}}`
 */
 ```
