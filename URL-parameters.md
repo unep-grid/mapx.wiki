@@ -221,5 +221,14 @@
 */
 ```
 
+* panels
 
-
+```js
+/**
+* Applies a batch state to panels based on the provided URL configuration.
+* The configuration is a JSON string that maps panel IDs to their desired state. 
+* 
+* @param {string} panels JSON representation of panel configuration.
+* @example `app.mapx.org?panels={"controls_panel":{"open":false}}`
+*/
+```
