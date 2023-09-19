@@ -5,10 +5,11 @@ MapX enables users to create, customize and download maps on the platform throug
 The **Map Composer** is an interactive workspace allowing to define the dimensions and spatial extent of the data frame as well as the layout of other cartographic elements (title, legend(s), abstract(s)). Menu bars are present on each side of the window and allow to manage the dimensions and the resolution of the final product (left-side bar) and the style of text elements (right-side bar). The part of the workspace that will be exported as a map is highlighted with a red border and a white background.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/199951034-2e454cfc-f666-4999-bfb3-b97e0b344835.png" width="800px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/f712fcaa-5c8f-434b-ac85-bf20fa924f76">
   <br>
   <i>Map composer layout</i>
 </p>
+
 
 ## How do I use the map composer?
 
@@ -26,7 +27,11 @@ Before using the tool, activate all the views that will be exported on the map a
 
 You can modify and adjust the size of the map using two different methods:
 1. Using the left-side bar:
-   1. Manual input (default):	
+   1. Predefined dimensions (default): to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the resolution, height, width and physical measurement of the map will automatically be set.	
+      <p align="center">
+        <img src="https://user-images.githubusercontent.com/19908801/199974045-e923e620-72c3-4d52-afa6-0702c6672e7f.gif" width="700px">
+      </p>
+   2. Manual input:	
       1. Define the size of your map by choosing the height and width in pixel. This option can be useful if your map is viewed on a digital device (computer, tablet, phone).
          <p align="center">
            <img src="https://user-images.githubusercontent.com/19908801/199973922-9730cc48-186e-482b-ae28-f4116b0776e9.gif" width="700px">
@@ -35,10 +40,6 @@ You can modify and adjust the size of the map using two different methods:
          <p align="center">
            <img src="https://user-images.githubusercontent.com/19908801/199973986-6767cfec-7438-49cd-bd17-e8fbcfa48f91.gif" width="700px">
          </p>
-   2. Predefined dimensions: to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the resolution, height, width and physical measurement of the map will automatically be set.	
-      <p align="center">
-        <img src="https://user-images.githubusercontent.com/19908801/199974045-e923e620-72c3-4d52-afa6-0702c6672e7f.gif" width="700px">
-      </p>
 2. Adjusting manually the size of the page: drag the sides of the background page of your map using the handles. The values in the left side bar will be updated accordingly.
    <p align="center">
     <img src="https://user-images.githubusercontent.com/19908801/199975241-5f1127a4-7f98-4598-b393-a402bb0ce4cb.gif" width="700px">
