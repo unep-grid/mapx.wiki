@@ -72,7 +72,7 @@ You can edit the following components of the map:
 - **Legends:** legends containing many classes can be re-organized in multiple columns using the **Legend columns** parameters located on the left-side bar.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/199979197-710a647b-a016-4c2d-9eeb-b8ba95767304.gif" width="800px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/1ca94cb7-c7d5-42c8-b4bf-10e3e8d3ad5d">
 </p>
 
 **NB:** _not_ all elements must appear on the map. If you don’t want to use one of the elements displayed in your workspace, move it off the page (delimited by red border) to the darker area of the workspace using the center-handle.
