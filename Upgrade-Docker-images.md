@@ -8,26 +8,26 @@
 
    ```sh
    # Stop all services to avoid write on pg
-   docker-compose down
+   docker compose down
    
    # Optionally, set 'maintenance mode' on app ( env file ) and restart it
-   # docker-compose up -d app
+   # docker compose up -d app
    ```
 
 2. Export dump
 
    ```sh
    # Start pg service and wait for the service to be listening ~ 1 min
-   docker-compose up -d pg
+   docker compose up -d pg
    
    # Dump PostgreSQL entire cluster ( -c = clean db instruction, used at re-import time ) 
-   docker-compose exec pg pg_dumpall -U postgres -c | gzip > {filename}.gz
+   docker compose exec pg pg_dumpall -U postgres -c | gzip > {filename}.gz
    
    # Alternative with uncompressed output
-   # docker-compose exec pg pg_dumpall -U postgres -c  > {filename}.sql
+   # docker compose exec pg pg_dumpall -U postgres -c  > {filename}.sql
    
    # Shut down pg
-   docker-compose stop pg
+   docker compose stop pg
    ```
 
 3. Move the `postgres` data folder
@@ -56,19 +56,19 @@
 
    ```sh
    # Instantiate pg & wait for the db to be ready ~1 min
-   docker-compose up -d pg
+   docker compose up -d pg
    
    # Import archive file (-T = no TTY)
-   gunzip < {filename}.gz | docker-compose exec -T pg psql -U postgres -d mapx
+   gunzip < {filename}.gz | docker compose exec -T pg psql -U postgres -d mapx
    
    # Import uncompressed sql file 
-   # cat {filename}.sql | docker-compose exec -T pg psql -U postgres -d mapx
+   # cat {filename}.sql | docker compose exec -T pg psql -U postgres -d mapx
    ```
 
 6. Restart all services
 
    ```sh
-   docker-compose up
+   docker compose up
    ```
 
 ### Known Issues / Errors
@@ -83,8 +83,8 @@ HINT: Make sure the configuration parameter "track_commit_timestamp" is set.
 Run:
 
 ```sh
-docker-compose exec pg psql -U postgres
+docker compose exec pg psql -U postgres
 > ALTER SYSTEM SET track_commit_timestamp = 'on';
 > \q
-docker-compose restart
+docker compose restart
 ```
