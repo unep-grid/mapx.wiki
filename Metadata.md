@@ -15,7 +15,7 @@ The **MapX Metadata Standard** is composed of:
     - Abstract<SUP><i>m</i></SUP> (multilingual): detailed description of the dataset
     - Additional notes (multilingual): any other relevant information to be provided to MapX users (processing performed on the data, modifications, disclaimer, citation, etc.)
     - Keywords: keywords (or tags) help users discover your data. Please include terms that can be used by a technical and non-technical audience.
-      - Keywords<SUP><i>m</i></SUP> (user-defined)
+      - Keywords<SUP><i>r</i></SUP> (user-defined)
       - Geographic Keywords<SUP><i>m</i></SUP> (based on [Standard country or area codes for statistical use (M49)](https://unstats.un.org/unsd/methodology/m49/)) 
       - GEneral Multilingual Environmental Thesaurus ([GEMET](https://www.eionet.europa.eu/gemet/en/themes/)) keywords
     - Attribute description (multilingual): description of the attributes contained in the dataset
