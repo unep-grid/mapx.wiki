@@ -29,20 +29,20 @@ You can modify and adjust the size of the map using two different methods:
 1. Using the left-side bar:
    1. Predefined dimensions (default): to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the height, width, resolution and physical measurement of the map will automatically be set.	
       <p align="center">
-        <img src="https://github.com/unep-grid/mapx/assets/19908801/bf2a2945-b8d7-4bf8-83c5-0c67269cce7e">
+        <img src="https://github.com/unep-grid/mapx/assets/19908801/f0636785-9c3f-44f7-8863-053f2f5abb79">
       </p>
    2. Manual input:	
       1. Define the size of your map by choosing the height and width in pixel. This option can be useful if your map is viewed on a digital device (computer, tablet, phone).
          <p align="center">
-           <img src="https://github.com/unep-grid/mapx/assets/19908801/7f52a164-69f3-40e1-8ccd-def775dfef35">
+           <img src="https://github.com/unep-grid/mapx/assets/19908801/f3c88f75-290d-42f0-9e44-0185ef709a06">
          </p>
       2. Define the size of your map by choosing the height and width in physical measurement (inches or millimeters). When this option is selected, the tool automatically calculates the size of the export in pixels to satisfy the parameters you entered at a print resolution of 300 dpi. Once the paper settings are selected, the page will be automatically resized in the workspace.
          <p align="center">
-           <img src="https://github.com/unep-grid/mapx/assets/19908801/46d13a05-2b3c-4a5e-b4e9-a8475b1ad2ac">
+           <img src="https://github.com/unep-grid/mapx/assets/19908801/46165cc7-da2b-49c9-a327-8d25f815d051">
          </p>
 2. Adjusting manually the size of the page: drag the sides of the background page of your map using the handles. The values in the left-side bar will be updated accordingly.
    <p align="center">
-    <img src="https://github.com/unep-grid/mapx/assets/19908801/737f3670-cd06-4fb3-899b-10dc3317909f">
+    <img src="https://github.com/unep-grid/mapx/assets/19908801/c70027f8-ac61-4205-86c5-399b8de10b15">
    </p>
 
 Whatever the method used to define the size of the export, it is possible to switch from portrait to landscape orientation by clicking on the dedicated button.
