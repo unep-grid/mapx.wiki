@@ -26,7 +26,7 @@ Before using the tool, activate all the views that will be exported on the map a
 
 You can modify and adjust the size of the map using two different methods:
 1. Using the left-side bar:
-   1. Predefined dimensions (default): to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the height, width, resolution and physical measurement of the map will automatically be set.	
+   1. Predefined dimensions (default): to facilitate the map export in a standard print format or for a specific screen size, presets are available. By selecting a format from the **Predefined dimensions** drop-down list, the height, width, resolution and physical measurement of the map will automatically be set. The printing resolution is automatically set to 300 dpi when a standard print format is selected.
       <p align="center">
         <img src="https://github.com/unep-grid/mapx/assets/19908801/f0636785-9c3f-44f7-8863-053f2f5abb79">
       </p>
