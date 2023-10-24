@@ -73,7 +73,7 @@ You can edit the following components of the map:
 - **Text boxes:** additional text boxes can be added to the map from the right-side bar to add any important information that is not included in the preloaded elements.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/1ca94cb7-c7d5-42c8-b4bf-10e3e8d3ad5d">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/20886976-cb92-48a3-8311-e61c9d8814de">
 </p>
 
 **NB:** _not_ all elements must appear on the map. If you don’t want to use one of the elements displayed in your workspace, move it off the page (delimited by red border) to the darker area of the workspace using the center-handle. Alternatively, you can permanently delete an element from the **Map Composer** by clicking the **X** button located in its upper-right corner.
