@@ -5,11 +5,10 @@ MapX enables users to create, customize and download maps on the platform throug
 The **Map Composer** is an interactive workspace allowing to define the dimensions and spatial extent of the data frame as well as the layout of other cartographic elements (title, legend(s), abstract(s)). Menu bars are present on each side of the window and allow to manage the dimensions and the resolution of the final product (left-side bar) and the style of text elements (right-side bar). The part of the workspace that will be exported as a map is highlighted with a red border and a white background.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/f712fcaa-5c8f-434b-ac85-bf20fa924f76">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/c0254825-91ff-4318-90ba-7d9989e14dfc">
   <br>
   <i>Map composer layout</i>
 </p>
-
 
 ## How do I use the map composer?
 
