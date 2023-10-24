@@ -82,7 +82,7 @@ You can edit the following components of the map:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/199979671-f990181b-2499-4172-8e41-86634241b487.png" width="600px">
   <br>
-  <i>Hide cartographic element(s) from the export</i>
+  <i>Hiding cartographic element(s) from the export</i>
 </p>
 
 <p align="center">
