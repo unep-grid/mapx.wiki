@@ -205,7 +205,10 @@ In MapX, it is possible to define for each source:
 1. which types of users can use the source layer to create views within the project
 2. which type of users can edit the source layer (i.e., attribute table, metadata, settings)
 
-Editors can also allow the dataset to be downloaded from the MapX interface (e.g. activation of the **Download** tool in all views using the source) and/or published in the GeoServer instance of MapX from which the dataset will be available through web services in compliance with the Open GeoConsortium (OGC) Standards. 
+Editors can also allow the dataset to be downloaded from the MapX interface (e.g. activation of the **Download** tool in all views using the source) and/or published in the GeoServer instance of MapX from which the dataset will be available through web services in compliance with the Open GeoConsortium (OGC) Standards.
+
+
+Editors also have the option to enable global mode, allowing their vector data source to be accessible across all MapX projects. This enables publishers from other projects to utilize the source for creating vector views in their projects or as a component of a join-type source.
 
 Here are the steps to follow to configure a source:
 
@@ -215,19 +218,22 @@ Here are the steps to follow to configure a source:
   <img src="https://user-images.githubusercontent.com/19908801/194057210-5f10bb32-6844-4f98-88d6-7aaf46659543.png">
 </p>
 
-2. A window appears and allows you to manage all sources for which you have editing rights:
-    1. select the desired source
-    2. select the type of users that can use or edit the source and the services you want to enable (allow download, publication in GeoServer)
-    3. save your edits by clicking on **Update**.
+2. A window appears, enabling you to manage all sources for which you have editing rights:
+    1. Select the desired source.
+    2. Configure the source as necessary:
+       - Specify the types of users who can utilize or edit the source.
+       - Activate any required services (e.g., allow download, publish in GeoServer).
+       - Enable global mode to make the source accessible in all MapX projects.
+    3. Save your edits by clicking on **Update**.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/216616778-d3366fe4-4687-446b-8605-4170322f7de2.png" width="400px">
 </p>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194057213-4db585d4-f4fa-4407-8d75-2258a6d09bc4.png" width="400px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/02b0b1cd-18e8-477b-bab2-5fd4292f6e1e" width="400px">
 </p>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194057216-f18ba9f0-02e6-4e7f-b498-b5b0fe62f9f1.png" width="400px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/cadd7524-a7de-45f8-8425-cd2be561b551" width="400px">
 </p>
 
-You can erase a source from the database by clicking on Delete, but be careful this action is irreversible. A source can only be deleted if no view is based on it. At the bottom of the form, a table indicates all views based on the selected source with their editor email address.
+You can erase a source from the database by clicking on **Delete**, but be careful this action is irreversible. A source can only be deleted if it has no dependencies (e.g., views, joins). At the bottom of the panel, a table indicates all its dependencies in detail.
