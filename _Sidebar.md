@@ -50,6 +50,9 @@
   - 5.1.4 [Tips & tricks](Sources#tips--tricks)
 - 5.2 [Managing sources](Sources#managing-sources)
 - 5.3 [Editing sources](Attribute-table-edition)
+- 5.4 [Table join tool](Table-join-tool)
+  - 5.4.1 [SQL joins](Table-join-tool#sql-joins)
+  - 5.4.2 [The table join tool in MapX](Table-join-tool#the-table-join-tool-in-mapx)
 
 #### 6. [Story maps](Story-maps)
 
