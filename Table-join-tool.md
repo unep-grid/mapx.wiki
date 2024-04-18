@@ -48,7 +48,7 @@ The following sections will guide you through the process of creating/editing a 
 
 Here are some key concepts related to table join tools in MapX:
 
-1. **Base source**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source. 
+1. **Source base**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source. 
 
 2. **Join item(s)**: Tabular or vector sources whose attributes are joined to the base source. Multiple join items can be joined to the base source.
 
@@ -77,10 +77,27 @@ To create a join-type source, follow these steps:
 2. Provide a name for the join-type source you wish to add to your project. Once you've entered the name, click on the **Create New Join** button to continue.
 
 <p align="center">
-  <img src="https://github.com/unep-grid/mapx/assets/19908801/c21d1d94-97bb-4a26-a2f4-0850166cf6e8" width="300px">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/1dd55449-76de-4d06-a1a8-d5fa638811c3" width="300px">
 </p>
 
-3. 
+<p align="center">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/1dd3cbfc-cd00-441f-b574-100d28d7911a" width="400px">
+</p>
+
+3. Configure the **Base**:
+   - **Source base**: Choose the vector source containing the geometry column for the join.
+   - **Columns to display**: Specify the columns to integrate into the join.
+
+4. Configure one or more **Join item(s)**:
+   - **Join source**: Select the vector or tabular source to join with the base source.
+   - **Columns to display**: Choose the columns from the join source to include in the join.
+   - **Base column**: Indicate the column from the source base used for joining.
+   - **Type**: Define the type of join to execute (refer to above for more information).
+   - **Join column**: Specify the column from the join source for joining purposes.
+
+5. Once the join is configured, you can preview the table that will be published to the MapX database by clicking the **Preview table** button. If the join is valid, the **Save** button becomes active, completing the creation process.
+
+6. Once the new join-type source is published in the MapX database, it will automatically appear in other MapX tools, and the data can be visualized through a vector-type view.
 
 #### Validation system
 
