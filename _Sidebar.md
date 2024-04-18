@@ -52,7 +52,7 @@
 - 5.3 [Editing sources](Attribute-table-edition)
 - 5.4 [Table join tool](Table-join-tool)
   - 5.4.1 [SQL joins](Table-join-tool#sql-joins)
-  - 5.4.2 [The table join tool in MapX](Table-join-tool#the-table-join-tool-in-mapx)
+  - 5.4.2 [Create/edit a table join](Table-join-tool#the-table-join-tool-in-mapx)
 
 #### 6. [Story maps](Story-maps)
 
