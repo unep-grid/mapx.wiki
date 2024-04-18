@@ -26,39 +26,39 @@ There are several types of joins in SQL, each with its specific use cases. Four 
 
 ### Why joins are useful
 
-- **Combining Data**: Joins allow you to combine data from different tables into a single result set, providing a more comprehensive view of your data.
+- **Combining data**: Joins allow you to combine data from different tables into a single result set, providing a more comprehensive view of your data.
 
 - **Flexibility**: By using different types of joins, you can control which data is included in the final result set, tailoring the output to your specific needs.
 
-- **Data Integrity**: Joins enable you to maintain relationships between tables, which is important for ensuring data integrity and consistency.
+- **Data integrity**: Joins enable you to maintain relationships between tables, which is important for ensuring data integrity and consistency.
 
-- **Avoiding Data Duplication**: By using joins with a set of reference tables for geometry (e.g., countries, regions, administrative units at level 1 and 2), you can avoid duplicating data in the database. This approach saves storage space and helps maintain data integrity by having a single source of truth for each geometry reference.
+- **Avoiding data duplication**: By using joins with a set of reference tables for geometry (e.g., countries, regions, administrative units at level 1 and 2), you can avoid duplicating data in the database. This approach saves storage space and helps maintain data integrity by having a single source of truth for each geometry reference.
 
-- **Adding Geometry Columns**: In a cartographic application such as MapX, you may want to join a tabular dataset with a geospatial dataset to add a geometry column. This allows you to visualize tabular datasets in the map and/or to integrate additional attributes into your geospatial data, making it richer and more informative.
+- **Adding geometry columns**: In a cartographic application such as MapX, you may want to join a tabular dataset with a geospatial dataset to add a geometry column. This allows you to visualize tabular datasets in the map and/or to integrate additional attributes into your geospatial data, making it richer and more informative.
 
 ## The table join tool in MapX
 
-In MapX, users can now generate new vector data sources by performing joins between two or more existing data sources, whether they are vector or tabular. These join-type sources are stored within the MapX database and function like any other vector source once published in your project. The management of source settings, including access and editing rights, downloading permissions, metadata, and the creation of vector views based on join-type sources, follows identical procedures. However, two important points require attention:
-
-1. Activation of downloading for a join-type source is contingent upon enabling the download option for all sources comprising it.
-
-2. To modify the attribute table of a join-type source, edits must be made on the tabular/vector sources that constitute the join. Any changes made to these sources will be automatically propagated to the join-type source.
+In MapX, users can now generate new vector data sources by performing joins between two or more existing data sources, whether they are vector or tabular. These join-type sources are stored within the MapX database and function like any other vector source once published in your project. The management of source settings, including access and editing rights, downloading permissions, metadata, and the creation of vector views based on join-type sources, follow identical procedures.
 
 ### Create/edit a table join
 
-The following section will guide you through the process of creating/editing a join-type source, along with providing key insights into their functionality.
+The following sections will guide you through the process of creating/editing a join-type source, along with providing key insights into their functionality.
 
-⚠ Access to these tools is restricted to users with at least publisher rights within the project.
+#### Key concepts
 
-#### Base source vs join item(s)
+Here are some key concepts related to table join tools in MapX:
 
-Before delving into the details, it's crucial to grasp a fundamental concept of this tool: the distinction between **Base Source** and **Join Item(s)**:
+1. **Base source**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source. 
 
-1. **Base Source**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source. Notably, only one geometry column can be integrated, so it's imperative to choose the base source wisely.
+2. **Join item(s)**: Tabular or vector sources whose attributes are joined to the base source. Multiple join items can be joined to the base source.
 
-2. **Join Item(s)**: These encompass tabular or vector sources, whereby some or all attributes are joined to the base source. If a vector source is chosen, its geometry column will be automatically disregarded in the join process. Importantly, multiple join items can be joined to the base table.
+3. **Validation**: Ensures that all necessary fields are filled out correctly and any errors or mandatory fields are addressed before proceeding.
 
-Understanding these distinctions is essential for using the tool accurately and achieving the desired join effectively.
+4. **Permissions**: The tool is accessible only to publishers and utilizes vector or tabular sources from within the project, respecting their reading rights, along with global sources that are public across all MapX projects.
+
+5. **Join-type sources**: These are sources created via the tool, essentially functioning as vector sources in MapX. They share similar characteristics such as configuration settings, metadata, and view creation. However, two essential points to note:
+   1. Activation of downloading for a join-type source relies on enabling the download option for all sources involved in the join.
+   2. Modifying the attribute table of a join-type source necessitates edits to the tabular/vector sources constituting the join. Any changes made to these sources will be automatically reflected in the join-type source.
 
 #### Step-by-step instructions
 
