@@ -70,11 +70,17 @@ The tools for creating/editing a join-type source can be found in the MapX toolb
 
 Since both tools share the same interface, only the creation process is presented here. Editing follows the same procedure, adhering to the same validity rules.
 
-To begin, please provide a name for the join type source you intend to add to your project. Once you've entered the name, click on the **Create New Join** button to proceed:
+To create a join-type source, follow these steps:
+
+1. Open the **Create New Table Join** tool from the toolbox.
+
+2. Provide a name for the join-type source you wish to add to your project. Once you've entered the name, click on the **Create New Join** button to continue.
 
 <p align="center">
   <img src="https://github.com/unep-grid/mapx/assets/19908801/c21d1d94-97bb-4a26-a2f4-0850166cf6e8" width="300px">
 </p>
+
+3. 
 
 #### Validation system
 
@@ -83,10 +89,3 @@ Validation within the interface ensures that all necessary fields are filled out
 <p align="center">
   <img src="https://github.com/unep-grid/mapx/assets/19908801/a9a2dce3-a39b-4dd7-bffa-775376673ebe" width="400px">
 </p>
-
-
-
-
-
-
-
