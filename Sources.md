@@ -207,8 +207,7 @@ In MapX, it is possible to define for each source:
 
 Editors can also allow the dataset to be downloaded from the MapX interface (e.g. activation of the **Download** tool in all views using the source) and/or published in the GeoServer instance of MapX from which the dataset will be available through web services in compliance with the Open GeoConsortium (OGC) Standards.
 
-
-Editors also have the option to enable global mode, allowing their vector data source to be accessible across all MapX projects. This enables publishers from other projects to utilize the source for creating vector views in their projects or as a component of a join-type source.
+Additionally, superusers have the option to enable global mode, allowing vector data sources to be accessible across all MapX projects. This enables publishers from all projects to utilize key data sources (e.g., UNMap, EEZ) for creating vector views in their projects or as a component of a join-type source.
 
 Here are the steps to follow to configure a source:
 
@@ -223,7 +222,7 @@ Here are the steps to follow to configure a source:
     2. Configure the source as necessary:
        - Specify the types of users who can utilize or edit the source.
        - Activate any required services (e.g., allow download, publish in GeoServer).
-       - Enable global mode to make the source accessible in all MapX projects.
+       - Enable global mode to make the source accessible in all MapX projects (superusers only).
     3. Save your edits by clicking on **Update**.
 
 <p align="center">
