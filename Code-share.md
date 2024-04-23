@@ -22,7 +22,7 @@ The **Code share** tool allows users to export the style in several formats whic
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/176633846-666702d3-1d39-4b55-8792-55c900f4d68b.png" width="1100px">
   <br>
-  <i>JSFiddle integration example [<a href="https://jsfiddle.net/zorgdevalmont/p45rnkod/" target="_blank">link</a>]</i>
+  <i>JSFiddle integration example</i>
 </p>
 
 2. **Mapbox style (layers only)**: this option allows to copy the code of all [Mapbox](https://www.mapbox.com/) layers composing the view knowing that each rule defined in the style of the view corresponds to a layer. Link to the Mapbox documentation:  https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/
