@@ -158,8 +158,11 @@ In addition to the navigation buttons, some interactions with the map can also b
 
 ### Others
 
-|Button                                                                                                    |Description                                                                                          |
-|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-|![](https://user-images.githubusercontent.com/19908801/192728425-6a463947-2428-42b1-a89b-0e0ae84cf9b8.png)|Enable/disable fullscreen mode                                                                       |
-|![](https://user-images.githubusercontent.com/19908801/192728443-ee333ecd-45ba-4802-80a9-884f80fcb234.png)|Terms of use                                                                                         |
-|![](https://user-images.githubusercontent.com/19908801/192728446-ce622239-1733-4a53-b957-61cb7cda42cf.png)|Report a bug / feature request (link to the MapX GitHub repository)                                  |
+| Button                                                                                                     | Description                                                         |
+|------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------|
+| ![](https://user-images.githubusercontent.com/19908801/192728425-6a463947-2428-42b1-a89b-0e0ae84cf9b8.png) | Enable/disable fullscreen mode                                      |
+| ![](https://user-images.githubusercontent.com/19908801/192728443-ee333ecd-45ba-4802-80a9-884f80fcb234.png) | Terms of use                                                        |
+| ![](https://github.com/unep-grid/mapx/assets/19908801/f7c5777e-8cfa-42af-b095-74da4f163651)                | Access to MapX documentation                                        |
+| ![](https://user-images.githubusercontent.com/19908801/192728446-ce622239-1733-4a53-b957-61cb7cda42cf.png) | Report a bug / feature request (link to the MapX GitHub repository) |
+
+
