@@ -1,6 +1,6 @@
 ## Introduction
 
-The MapX join tool, developed in 2024, addresses a specific user requirement: the ability to seamlessly integrate tabular statistical data with map visuals using reference geometries such as UNMap, which offers authoritative administrative boundaries recognized by the UN. By leveraging joins within MapX, users can efficiently combine datasets without duplicating information, thus optimizing database storage space and maintenance. This approach ensures data integrity while empowering users to enrich their geospatial datasets with additional attributes from tabular sources.
+The MapX join tool, developed in 2024, addresses a specific user requirement: the ability to seamlessly integrate tabular statistical data with map visuals using reference geometries such as UNMap, which offers authoritative administrative boundaries recognized by the United Nations. By leveraging joins within MapX, users can efficiently combine datasets without duplicating information, thus optimizing database storage space and maintenance. This approach ensures data integrity while empowering users to enrich their geospatial datasets with additional attributes from tabular sources.
 
 ## SQL joins
 
@@ -48,9 +48,9 @@ The following sections will guide you through the process of creating/editing a 
 
 Here are some key concepts related to table join tools in MapX:
 
-1. **Source base**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source. 
+1. **Source base**: This serves as the foundational data source whose geometry column is utilized in the creation of the join-type source. The geometry column from the base source is seamlessly integrated into the join-type source.
 
-2. **Join item(s)**: Tabular or vector sources whose attributes are joined to the base source. Multiple join items can be joined to the base source.
+2. **Join item(s)**: Tabular or vector sources whose attributes are joined to the base source. Multiple join items can be joined to the base source. Please note that the geometry column of the join items is not included in the process. Only one geometry column will be available in the join-type source, which comes from the base source.
 
 3. **Validation**: Ensures that all necessary fields are filled out correctly and any errors or mandatory fields are addressed before proceeding.
 
@@ -85,15 +85,17 @@ To create a join-type source, follow these steps:
 </p>
 
 3. Configure the **Base**:
-   - **Source base**: Choose the vector source containing the geometry column for the join.
-   - **Columns to display**: Specify the columns to integrate into the join.
+   - **Source base**: Select the vector source containing the geometry column for the join.
+   - **Columns to display**: Specify the columns from the base source to integrate into the join.
 
 4. Configure one or more **Join item(s)**:
    - **Join source**: Select the vector or tabular source to join with the base source.
-   - **Columns to display**: Choose the columns from the join source to include in the join.
+   - **Columns to display**: Specify the columns from the join item (source) to include in the join.
    - **Base column**: Indicate the column from the source base used for joining.
    - **Type**: Define the type of join to execute (refer to above for more information).
    - **Join column**: Specify the column from the join source for joining purposes.
+
+   ⚠ The columns used to join sources are not automatically included in the join-type source. Be sure to add them to the columns to display if you want them included.
 
 5. Once the join is configured, you can preview the table that will be published to the MapX database by clicking the **Preview table** button. If the join is valid, the **Save** button becomes active, completing the creation process.
 
