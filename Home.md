@@ -18,8 +18,6 @@ A PDF version of the training material can be downloaded by clicking [here](http
   <i>MapX allows to visualize the temporal evolution of cartographic and statistical data.</i>
 </p>
 
-A complete Frequently Asked Questions (FAQ) section is available on the MapX website and can be accessed from this link: <https://www.mapx.org/faq/>.
-
 We wish you an excellent reading!
 
 The MapX team
