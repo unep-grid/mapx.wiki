@@ -4,7 +4,9 @@
 
 The **Edit vector source** is an interactive workspace allowing to access the tabular data of a vector source and edit its content dynamically (i.e., update values, add/remove columns, validate/repair geometries). It is available to publishers from the **Toolbox** or directly from vector views (more details in [3.3.3 Attribute table](https://github.com/unep-grid/mapx/wiki/Attribute-table#how-can-i-edit-the-content-of-the-attribute-table)).
 
-For the moment, only attributes can be edited as the **Edit vector source** tool does not offer drawing functions (e.g., reshape, merge, split, trim) to manually modify the shape of geometries as in GIS software (e.g., [QGIS](https://www.qgis.org/en/site/), [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
+Currently, only attributes can be edited. The **Edit vector source** tool doesn't _yet_ include drawing functions like reshape, merge, split, or trim to modify geometry shapes manually, as you would find in GIS software like [QGIS](https://www.qgis.org/en/site/) or [ArcGIS Pro](https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview)).
+
+This feature becomes particularly valuable when paired with the [Join Editor](https://github.com/unep-grid/mapx/wiki/Table-join-tool), allowing you to seamlessly join custom tables to existing geometries, such as country boundaries.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/236425622-db66be85-a175-45dd-aeaf-53f6f776ec20.png" width="800px">
