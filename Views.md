@@ -44,21 +44,23 @@ To display the data associated with a view on the map, simply click the button n
 Each view is coupled with a series of badges giving users key information about the view. These badges are displayed to the right of the view title.
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/194006680-30a7984c-bb4e-4775-af2e-1eb29385e77e.png">
+  <img src="https://github.com/unep-grid/mapx/assets/19908801/d498e421-01b9-4664-a306-766c9ecc799b" height="120px">
   <br>
   <i>Badges of a view</i>
 </p>
 
 The badges that can be displayed in a view are the following:
 
-|Badge                                                                                                     |Description                                                                                                                                                             |
-|----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://user-images.githubusercontent.com/19908801/194005143-01e7dc32-5a20-47b7-9a72-500521fd31b1.png)|This view is temporarily associated with the current project. If MapX is reloaded, it will no longer be displayed.                                                      |
-|![](https://user-images.githubusercontent.com/19908801/194005250-9717469c-ffc7-4bff-9b14-6ca70d7471e5.png)                                                                                                     |By clicking on this badge, users can consult the metadata of the view as well as that of the data source.                                                               |
-|![](https://user-images.githubusercontent.com/19908801/194005251-9ad333e7-e20d-4d9f-b9bc-8012ba2d7a01.png)                                                                                                     |This badge indicates to the user whether or not they can edit the view. ⚠ Views shared from other projects cannot be edited outside of the main project.|
-|![](https://user-images.githubusercontent.com/19908801/194005252-6e96dcdc-ec7d-45a9-ba9b-8ae9f6102c20.png)                                                                                                     |This view was shared from another project.                                                                                                                              |
-|![](https://user-images.githubusercontent.com/19908801/194005254-02360111-2e54-4754-a394-27cee314e52a.png)                                                                                                     |This view is public and can be visualized by all MapX users regardless of their role.                                                                                   |
-|![](https://user-images.githubusercontent.com/19908801/194005256-be784cf0-4b1c-49f4-9491-7de02b79fd7f.png)                                                                                                     |This view is public but some metadata fields have not been filled in. To find out which fields are missing, just click on the badge.                                    |
+| Badge                                                                                                                  | Description                                                                                                                                              |
+|------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](https://user-images.githubusercontent.com/19908801/194005143-01e7dc32-5a20-47b7-9a72-500521fd31b1.png)             | This view is temporarily associated with the current project. If MapX is reloaded, it will no longer be displayed.                                     |
+| ![](https://user-images.githubusercontent.com/19908801/194005250-9717469c-ffc7-4bff-9b14-6ca70d7471e5.png)             | By clicking on this badge, users can consult the metadata of the view as well as that of the data source.                                              |
+| <img src="https://github.com/unep-grid/mapx/assets/19908801/3372825a-ef54-4507-a816-25f9f4e403a6" height="20px">       | By clicking on this badge, users can consult the view visualization statistics.                                                                       |
+| ![](https://user-images.githubusercontent.com/19908801/194005251-9ad333e7-e20d-4d9f-b9bc-8012ba2d7a01.png)             | This badge indicates to the user whether or not they can edit the view. ⚠ Views shared from other projects cannot be edited outside of the main project. |
+| ![](https://user-images.githubusercontent.com/19908801/194005252-6e96dcdc-ec7d-45a9-ba9b-8ae9f6102c20.png)             | This view was shared from another project.                                                                                                               |
+| ![](https://user-images.githubusercontent.com/19908801/194005254-02360111-2e54-4754-a394-27cee314e52a.png)             | This view is public and can be visualized by all MapX users regardless of their role.                                                                    |
+| ![](https://user-images.githubusercontent.com/19908801/194005256-be784cf0-4b1c-49f4-9491-7de02b79fd7f.png)             | This view is public but some metadata fields have not been filled in. To find out which fields are missing, just click on the badge.                   |
+
 
 ## Tools
 
