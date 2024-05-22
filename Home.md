@@ -10,8 +10,6 @@ Finally, as it is not possible to code links to open in a new tab in a Github wi
 - Windows and Linux: `CTRL` + click
 - MacOS: `CMD` + click
 
-A PDF version of the training material can be downloaded by clicking [here](https://owncloud.unepgrid.ch/index.php/s/dKBG0DCC9pyu1Qt). ⚠ Some links point to online pages and GIFs are converted into images.
-
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19908801/204815581-6aeffde4-9617-41d4-b8e9-157a0102b7e7.gif">
   <br>
