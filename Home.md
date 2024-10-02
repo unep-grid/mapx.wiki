@@ -1,21 +1,3 @@
-# **Welcome to the MapX Wiki!**
+The MapX application documentation has been relocated to [https://docs.mapx.org](https://docs.mapx.org).
 
-If you are looking for training material, we advise you to refer to the table of contents located on the right side of this page. It contains all the pages developed by the MapX team to learn and master MapX concepts and tools. 
-
-The training material has not been optimized for mobile devices. Some images, tables or GIFs may not be suitable for this kind of device. Therefore, we recommend that you consult its content from a laptop or a desktop computer.
-
-For the best experience, we recommend using the latest version of a Chromium based browser and disabling browser extensions when using MapX (e.g. ad-blockers can prevent MapX from loading external content such as data, images, videos).
-
-Finally, as it is not possible to code links to open in a new tab in a Github wiki, we recommend using the following shortcuts to do so:
-- Windows and Linux: `CTRL` + click
-- MacOS: `CMD` + click
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/19908801/204815581-6aeffde4-9617-41d4-b8e9-157a0102b7e7.gif">
-  <br>
-  <i>MapX allows to visualize the temporal evolution of cartographic and statistical data.</i>
-</p>
-
-We wish you an excellent reading!
-
-The MapX team
+Our wiki now focuses exclusively on technical documentation for essential tools such as the MapX SDK, the Search tool API and URL parameters.
