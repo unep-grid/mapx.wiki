@@ -233,3 +233,13 @@
 * @example `app.mapx.org?panels={"controls_panel":{"open":false}}`
 */
 ```
+
+#### Privacy modal
+
+/**
+ * Hides the privacy/GDPR information modal.
+ * 
+ * @param {Boolean} true|false
+ * @example `app.mapx.org?hidePrivacyModal=true`
+ */
+
