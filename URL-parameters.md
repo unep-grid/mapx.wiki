@@ -236,10 +236,11 @@
 
 #### Privacy modal
 
+```js
 /**
  * Hides the privacy/GDPR information modal.
  * 
  * @param {Boolean} true|false
  * @example `app.mapx.org?hidePrivacyModal=true`
  */
-
+```
