@@ -234,6 +234,17 @@
 */
 ```
 
+### Tabs 
+
+```js
+/**
+ * Default tab to display in app mode
+ * 
+ * @param {String} views | tools | search
+ * @example `app.mapx.org?tab=search`
+ */
+```
+
 #### Privacy modal
 
 ```js
